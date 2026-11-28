@@ -380,6 +380,7 @@
     root.style.setProperty("--radius", `${s.radius}px`);
     root.style.setProperty("--radius-sm", `${Math.max(0, s.radius - 2)}px`);
     root.style.setProperty("--anim-dur", `${s.animDur}ms`);
+    root.classList.toggle("no-motion", Number(s.animDur) === 0);
 
     const themeMeta = document.querySelector('meta[name="theme-color"]');
     if (themeMeta) {
@@ -498,14 +499,11 @@
 
     if ((direction !== "forward" && direction !== "backward") || animDur <= 0 || !oldPane) {
       stageEl.classList.remove("is-transitioning");
-      stageEl.style.height = "";
       stageEl.innerHTML = `<div class="${paneClass} is-incoming is-settled">${incomingHtml}</div>`;
       onMount();
       return;
     }
 
-    // Measure current height before mounting off-canvas new slide
-    const prevHeight = oldPane.offsetHeight;
     const vec = getSlideVectors(styleMode, direction);
 
     oldPane.classList.remove("is-incoming", "is-settled", "slide-transition");
@@ -524,8 +522,8 @@
     // Mount event handlers immediately so interaction feels instant
     onMount();
 
-    const nextHeight = newPane.offsetHeight;
-    stageEl.style.height = `${prevHeight}px`;
+    // Force layout flush for incoming pane before frame 1 without animating height
+    void newPane.offsetWidth;
     stageEl.classList.add("is-transitioning");
 
     const tState = { raf1: 0, raf2: 0, timer: 0 };
@@ -540,7 +538,6 @@
         oldPane.style.opacity = vec.outEnd.opacity;
         newPane.style.transform = "translate3d(0, 0, 0)";
         newPane.style.opacity = "1";
-        stageEl.style.height = `${nextHeight}px`;
 
         tState.timer = setTimeout(() => {
           oldPane.remove();
@@ -549,7 +546,6 @@
           newPane.style.transform = "";
           newPane.style.opacity = "";
           stageEl.classList.remove("is-transitioning");
-          stageEl.style.height = "";
           activeTransitions.delete(stageEl);
         }, animDur + 40);
       });
@@ -603,16 +599,22 @@
     });
   }
 
+  let czGlideTimer = null;
   function updateCustomizePill(animate) {
     const czPill = document.getElementById("cz-liquid-pill");
     const activeSub = document.querySelector("#cz-subtabs .subtab-btn.active");
     if (czPill && activeSub && activeSub.offsetWidth > 0) {
       if (!animate) czPill.style.transition = "none";
-      czPill.style.transform = `translate3d(${activeSub.offsetLeft}px, 0, 0)`;
+      czPill.style.transform = `translate3d(${activeSub.offsetLeft}px, ${activeSub.offsetTop}px, 0)`;
       czPill.style.width = `${activeSub.offsetWidth}px`;
+      czPill.style.height = `${activeSub.offsetHeight}px`;
       if (!animate) {
         void czPill.offsetWidth;
         czPill.style.transition = "";
+      } else {
+        clearTimeout(czGlideTimer);
+        czPill.classList.add("is-gliding");
+        czGlideTimer = setTimeout(() => czPill.classList.remove("is-gliding"), 260);
       }
     }
   }
@@ -652,7 +654,7 @@
     updateLiquidPills(true);
     closeMobileMenu();
     if (window.scrollY > 8) {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo({ top: 0, behavior: "instant" });
     }
     render(dir);
   }

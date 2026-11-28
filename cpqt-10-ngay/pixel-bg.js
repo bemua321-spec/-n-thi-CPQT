@@ -63,6 +63,7 @@
   let staticKey = "";
   let rafId = null;
   let lastFrame = 0;
+  let lastDraw = 0;
 
   const config = {
     preset: "sunset",
@@ -209,7 +210,16 @@
 
   function renderFrame(ts) {
     if (!ctx) return;
-    const dt = lastFrame ? Math.min(0.05, (ts - lastFrame) / 1000) : 0.016;
+    if (document.hidden) {
+      rafId = null;
+      return;
+    }
+    if (config.animated && lastDraw && ts - lastDraw < 32) {
+      rafId = requestAnimationFrame(renderFrame);
+      return;
+    }
+    lastDraw = ts;
+    const dt = lastFrame ? Math.min(0.08, (ts - lastFrame) / 1000) : 0.032;
     lastFrame = ts;
     const t = ts / 1000;
 
@@ -279,9 +289,17 @@
       canvas.height = H;
       ctx = canvas.getContext("2d", { alpha: false });
       ctx.imageSmoothingEnabled = false;
+      document.addEventListener("visibilitychange", () => {
+        if (!document.hidden && config.animated && !rafId) {
+          lastFrame = 0;
+          lastDraw = 0;
+          rafId = requestAnimationFrame(renderFrame);
+        }
+      });
     }
     if (rafId) cancelAnimationFrame(rafId);
     lastFrame = 0;
+    lastDraw = 0;
     rafId = requestAnimationFrame(renderFrame);
   }
 
