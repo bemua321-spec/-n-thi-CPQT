@@ -1,4 +1,4 @@
-﻿window.CPQT_STUDY_PACK = {
+window.CPQT_STUDY_PACK = {
     "meta":  {
                  "sourceTitle":  "Đề thi Kết thúc Học phần (Vấn đáp) — Môn Công pháp quốc tế (ĐH Luật Hà Nội)",
                  "totalQuestions":  91,
@@ -185,10 +185,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 1: Nêu định nghĩa và đặc trưng của LQT",
                           "outline":  [
-                                          "Định nghĩa : Công pháp Quốc tế (hay Luật Quốc tế) là hệ thống các nguyên tắc và quy phạm pháp luật, được cá...",
-                                          "Khái niệm: Đối tượng điều chỉnh của LQT: Là các quan hệ giữa các quốc gia hay các chủ thể khác như Tổ chức ...",
-                                          "Khái niệm: thực thi Luật Quốc Tế là quá trình các chủ thể áp dụng cơ chế hợp pháp, phù hợp đảm bảo các quy ...",
-                                          "2.4. Cơ chế xây dựng :"
+                                          "Định nghĩa: Hệ thống nguyên tắc, quy phạm pháp luật do quốc gia và chủ thể khác của LQT thỏa thuận xây dựng trên cơ sở tự nguyện, bình đẳng, điều chỉnh quan hệ giữa họ.",
+                                          "Chủ thể: Thực thể độc lập, tham gia quan hệ PLQT, có quyền, nghĩa vụ riêng và tự chịu trách nhiệm pháp lý quốc tế; gồm quốc gia (cơ bản), tổ chức liên chính phủ, dân tộc tự quyết.",
+                                          "Đối tượng điều chỉnh: Các quan hệ phát sinh giữa các quốc gia, tổ chức quốc tế liên chính phủ và dân tộc đang đấu tranh giành quyền tự quyết trong mọi lĩnh vực đời sống quốc tế.",
+                                          "Cơ chế xây dựng: Hình thành trên cơ sở tự thỏa thuận (rõ ràng minh bạch hoặc ngầm định) giữa các chủ thể độc lập, bình đẳng và tự nguyện tham gia.",
+                                          "Cơ chế thực thi: Mang tính tự thực thi và tự cưỡng chế (riêng lẻ hoặc tập thể); không tồn tại bộ máy hành pháp hay tư pháp chung đứng trên các chủ thể."
                                       ],
                           "keywords":  [
                                            "Tổ chức quốc tế liên chính phủ"
@@ -204,8 +205,12 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 2: Trình bày các quy phạm pháp luật quốc tế. Lấy Ví Dụ",
                           "outline":  [
-                                          "Định nghĩa: Quy phạm pháp luật quốc tế là quy tắc xử sự , được tạo bởi sự thỏa thuận của các chủ thể luật q...",
-                                          "2.1. Theo giá trị hiệu lực"
+                                          "Định nghĩa: Quy tắc xử sự do các chủ thể LQT thỏa thuận tạo dựng, có giá trị ràng buộc về quyền, nghĩa vụ và trách nhiệm pháp lý quốc tế khi tham gia quan hệ PLQT.",
+                                          "Theo hiệu lực — Quy phạm mệnh lệnh chung (jus cogens): Được toàn thể cộng đồng quốc gia chấp thuận, giá trị tối cao, không thể bị làm trái hay tự ý thay đổi trừ quy phạm cùng tính chất.",
+                                          "Theo hiệu lực — Quy phạm tùy nghi: Quy phạm cho phép các chủ thể tham gia tự thỏa thuận, xác định phạm vi quyền và nghĩa vụ qua lại giữa các bên.",
+                                          "Theo hình thức biểu hiện: Gồm quy phạm điều ước (ghi nhận trong điều ước quốc tế) và quy phạm tập quán (hình thành từ thực tiễn được thừa nhận có giá trị bắt buộc).",
+                                          "Theo phạm vi tác động: Gồm quy phạm đa phương (áp dụng cho nhiều chủ thể) và quy phạm song phương (áp dụng giữa hai chủ thể ký kết).",
+                                          "Ví dụ: Jus cogens (cấm đe dọa, sử dụng vũ lực); tùy nghi (hiệp ước ưu đãi thuế quan); điều ước (UNCLOS); tập quán (ưu đãi miễn trừ); đa phương (Hiến chương ASEAN) và song phương (Hiệp định thương mại Việt - Mỹ 2000)."
                                       ],
                           "keywords":  [
                                            "Công ước Viên 1969",
@@ -223,8 +228,12 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 3: Trình bày định nghĩa, hình thức, và phương pháp công nhận quốc gia.",
                           "outline":  [
-                                          "Định nghĩa: Công nhận quốc tế có thể được quan niệm là hành vi chính trị pháp lý của quốc gia công nhận dựa...",
-                                          "3. Các phương pháp công nhận quốc tế:"
+                                          "Định nghĩa: Hành vi chính trị - pháp lý dựa trên động cơ chính trị, kinh tế, quốc phòng nhằm xác định sự tồn tại của thành viên mới và ý định thiết lập quan hệ bình thường, ổn định.",
+                                          "Hình thức De jure: Công nhận quốc tế chính thức, được thực hiện ở mức độ đầy đủ nhất và trong phạm vi toàn diện nhất.",
+                                          "Hình thức De facto: Công nhận thực tế ở mức độ không đầy đủ, hạn chế và không toàn diện; khác với De jure chủ yếu về mặt chính trị.",
+                                          "Hình thức Ad hoc: Hình thức công nhận đặc biệt, chỉ làm phát sinh quan hệ trong phạm vi nhất định nhằm giải quyết một số công vụ cụ thể.",
+                                          "Phương pháp minh thị: Ý định công nhận được quốc gia công nhận thể hiện công khai, rõ ràng thông qua một hành vi cụ thể, rõ rệt.",
+                                          "Phương pháp mặc thị: Ý định công nhận thể hiện kín đáo, ngấm ngầm, cần dựa vào quy phạm tập quán hoặc nguyên tắc suy diễn trong sinh hoạt quốc tế để làm sáng tỏ."
                                       ],
                           "keywords":  [
                                            "De jure",
@@ -242,7 +251,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 4: Phân tích các thể loại công nhận quốc tế và hệ quả pháp lý của hành vi công nhận quốc gia. (3 điểm)",
                           "outline":  [
-                                          "Định nghĩa: Công nhận quốc tế có thể được quan niệm là hành vi chính trị pháp lý của quốc gia công nhận dựa..."
+                                          "Công nhận quốc gia mới: Áp dụng khi quốc gia xuất hiện qua con đường cổ điển, cách mạng xã hội hoặc chia tách, hợp nhất; chỉ mang vai trò tuyên bố sự tồn tại.",
+                                          "Công nhận chính phủ mới: Là công nhận người đại diện hợp pháp cho quốc gia có chủ quyền, dựa trên nguyên tắc hiện hữu.",
+                                          "Tiêu chí nguyên tắc hiện hữu: Chính phủ mới được đông đảo nhân dân tự nguyện ủng hộ, duy trì quyền lực lâu dài và kiểm soát độc lập toàn bộ hoặc phần lớn lãnh thổ.",
+                                          "Thể loại công nhận khác: Bao gồm công nhận các dân tộc đang đấu tranh giành quyền tự quyết và công nhận các bên đang tham chiến.",
+                                          "Hệ quả pháp lý: Thể hiện quan điểm chính trị - pháp lý để thiết lập quan hệ, không tạo ra quyền năng chủ thể LQT cho thực thể được công nhận."
                                       ],
                           "keywords":  [
 
@@ -258,9 +271,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 5: Phân tích cơ sở và nội dung của mối quan hệ giữa luật quốc tế và luật quốc gia? Lấy ví dụ minh họa(3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Cơ sở hình thành: Gắn bó giữa chức năng đối nội - đối ngoại và vai trò xây dựng luật của Nhà nước; thống nhất về chức năng hai hệ thống; nguyên tắc Pacta sunt servanda.",
+                                          "Tác động từ LQG tới LQT: LQG định hướng, ảnh hưởng quyết định đến quá trình xây dựng và phát triển LQT từ lợi ích quốc gia và bản chất pháp lý tiến bộ.",
+                                          "Vai trò đảm bảo của LQG: LQG là bảo đảm pháp lý quan trọng, quy định cụ thể cách thức tổ chức thực thi các nguyên tắc, quy phạm LQT trong lãnh thổ quốc gia.",
+                                          "Tác động từ LQT tới LQG: LQT thúc đẩy hoàn thiện, phát triển nội luật thông qua truyền tải quy định tiến bộ và tạo điều kiện giải quyết các vấn đề toàn cầu.",
+                                          "Ví dụ: Công ước về quyền trẻ em thúc đẩy Việt Nam ban hành Luật Trẻ em; tiến trình gia nhập WTO dẫn đến Luật Thương mại 2005 và Bộ luật Dân sự 2005."
                                       ],
                           "keywords":  [
                                            "Pacta sunt servanda"
@@ -276,9 +291,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 6: Phân tích các dấu hiệu nhận biết một thực thể là quốc gia?",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Cơ sở pháp lý: Theo Điều 1 Công ước Montevideo 1933 về Quyền và nghĩa vụ của các quốc gia, một quốc gia phải hội tụ đủ 4 yếu tố cấu thành.",
+                                          "Dân cư thường xuyên: Tập hợp những người sinh sống, cư trú ổn định trên lãnh thổ và chịu sự điều chỉnh của pháp luật quốc gia đó, gồm công dân và người nước ngoài.",
+                                          "Lãnh thổ xác định: Một bộ phận của Trái Đất thuộc chủ quyền quốc gia, được cấu thành từ bốn bộ phận là vùng đất, vùng nước, vùng trời và vùng trong lòng đất.",
+                                          "Chính phủ hoạt động hiệu quả: Bộ máy đại diện có năng lực quản lý, điều hành độc lập công việc đất nước và thực hiện quyền lực trên lãnh thổ.",
+                                          "Khả năng tham gia quan hệ quốc tế: Năng lực tham gia các quan hệ quốc tế một cách độc lập, tự quyết định việc tham gia hay không tham gia quan hệ đó."
                                       ],
                           "keywords":  [
 
@@ -294,7 +311,12 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 7: Phân tích các loại quy phạm pháp luật quốc tế. Lấy ví dụ minh hoạ. (3 điểm)",
                           "outline":  [
-                                          "2.1. Theo giá trị hiệu lực"
+                                          "Khái niệm chung: Quy tắc xử sự do các chủ thể LQT thỏa thuận xây dựng, có giá trị ràng buộc về quyền, nghĩa vụ hoặc trách nhiệm pháp lý quốc tế.",
+                                          "Quy phạm mệnh lệnh chung (jus cogens): Quy phạm bắt buộc chung được cộng đồng quốc gia chấp thuận, có giá trị tối cao, mọi hành vi làm trái đều vô hiệu ngay từ đầu.",
+                                          "Quy phạm tùy nghi: Cho phép các chủ thể tự quyết định, thỏa thuận xác định phạm vi quyền và nghĩa vụ qua lại giữa các bên tham gia.",
+                                          "Theo hình thức biểu hiện: Phân thành quy phạm điều ước (ghi nhận trong văn bản điều ước quốc tế) và quy phạm tập quán (hình thành từ thực tiễn được thừa nhận bắt buộc).",
+                                          "Theo phạm vi tác động: Phân thành quy phạm đa phương (ràng buộc nhiều chủ thể) và quy phạm song phương (chỉ điều chỉnh quan hệ giữa hai chủ thể).",
+                                          "Ví dụ minh họa: Jus cogens (cấm sử dụng vũ lực); tùy nghi (hiệp ước ưu đãi thuế quan); điều ước (VCLT 1969); tập quán (ưu đãi miễn trừ); đa phương (Hiến chương ASEAN) và song phương (Hiệp định thương mại Việt - Mỹ 2000)."
                                       ],
                           "keywords":  [
                                            "Công ước Viên 1969",
@@ -312,7 +334,12 @@
                           "type":  "So sánh",
                           "title":  "Câu 8: Phân tích điểm giống và khác nhau giữa quy phạm mệnh lệnh và quy phạm tùy nghi. Lấy ví dụ minh hoạ. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Phạm vi/Đối tượng áp dụng • Giá trị pháp lý • Tính ổn định • Số lượng • Lĩnh vực • Ví Dụ"
+                                          "Giống nhau: Đều là quy phạm pháp luật quốc tế, cùng quy định quyền và nghĩa vụ liên quan giữa các bên và đều có thể bị thay đổi hoặc hủy bỏ.",
+                                          "Khác nhau về chủ thể và lĩnh vực: Quy phạm mệnh lệnh ít về số lượng nhưng áp dụng cho mọi chủ thể ở mọi lĩnh vực; quy phạm tùy nghi chiếm đa số, áp dụng cho bên thỏa thuận ở lĩnh vực cụ thể.",
+                                          "Khác nhau về giá trị pháp lý: Quy phạm mệnh lệnh có giá trị tối cao, không quy phạm nào được trái; quy phạm tùy nghi có giá trị pháp lý thấp hơn.",
+                                          "Khác nhau về tính ổn định: Quy phạm mệnh lệnh ổn định lâu dài, chỉ bị thay đổi hoặc xóa bỏ bởi một quy phạm mệnh lệnh khác cùng tính chất.",
+                                          "Khác nhau về cơ chế hủy bỏ của quy phạm tùy nghi: Có thể bị sửa đổi, xóa bỏ theo thỏa thuận giữa các bên hoặc tự động bị loại bỏ nếu trái jus cogens mới.",
+                                          "Ví dụ: Quy phạm mệnh lệnh là nguyên tắc cấm sử dụng hoặc đe dọa dùng vũ lực; quy phạm tùy nghi là thỏa thuận về chính sách miễn thuế quan giữa các quốc gia."
                                       ],
                           "keywords":  [
 
@@ -328,9 +355,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 9: Trình bày cơ sở pháp lý, nội dung và các ngoại lệ của nguyên tắc cấm đe doạ sử dụng hay sử dụng vũ lực trong quan hệ quốc tế. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Cơ sở pháp lý: Thành viên Liên hợp quốc không được đe dọa hoặc sử dụng vũ lực chống lại toàn vẹn lãnh thổ, độc lập chính trị của quốc gia khác hay trái mục đích của LHQ.",
+                                          "Nội dung khái niệm: Bao gồm dùng sức mạnh quân sự (mở rộng sang chính trị, kinh tế) hoặc tuyên bố sẽ sử dụng để ép buộc quốc gia khác, trực tiếp hay thông qua chủ thể khác.",
+                                          "Các hành vi bị cấm: Xâm chiếm lãnh thổ, trấn áp vũ lực, cho mượn lãnh thổ xâm lược nước thứ ba, giúp đỡ nội chiến, khủng bố hoặc lính đánh thuê xâm nhập nước khác.",
+                                          "Ba ngoại lệ: Quyền tự vệ hợp pháp; biện pháp trừng phạt theo nghị quyết của Hội đồng Bảo an LHQ; và dân tộc đấu tranh vũ trang giành độc lập, tự do dân tộc.",
+                                          "Điều kiện tự vệ hợp pháp: Mang tính tình thế, đòi hỏi phải bị tấn công vũ trang trước, tự vệ tương xứng, báo ngay cho Hội đồng Bảo an và dừng khi HĐBA can thiệp."
                                       ],
                           "keywords":  [
                                            "Tự vệ chính đáng"
@@ -346,12 +375,12 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 10: Trình bày định nghĩa và các loại nguồn của Luật Quốc Tế",
                           "outline":  [
-                                          "Định nghĩa: Nguồn của Luật Quốc Tế những hình thức chứa đựng hoặc biểu hiện những nguyên tắc, quy phạm pháp...",
-                                          "2.1. Điều ước quốc tế",
-                                          "a) Khái niệm: Điều ước quốc tế là thỏa thuận quốc tế được ký kết bằng văn bản giữa các quốc gia và các chủ ...",
-                                          "b) Hiệu lực pháp lí",
-                                          "2.2. Tập quán quốc tế",
-                                          "3. Các nguyên tắc PL chung"
+                                          "Định nghĩa: Hình thức chứa đựng, biểu hiện nguyên tắc, quy phạm PLQT và các căn cứ giúp làm sáng tỏ nội dung, chứng minh sự tồn tại hoặc làm cơ sở hình thành quy phạm.",
+                                          "Nguồn cơ bản — Điều ước quốc tế: Thỏa thuận bằng văn bản giữa các chủ thể LQT và do LQT điều chỉnh; chỉ ràng buộc các bên thành viên, không ràng buộc bên thứ ba.",
+                                          "Nguồn cơ bản — Tập quán quốc tế: Thực tiễn chung được chấp nhận như luật (opinio juris); ràng buộc mọi quốc gia trừ quốc gia phản đối liên tục từ đầu và tập quán khu vực.",
+                                          "Nguyên tắc pháp luật chung và Hành vi đơn phương: Nguyên tắc pháp luật chung giúp lấp khoảng trống tránh non liquet và ràng buộc không ngoại lệ; hành vi đơn phương tạo nghĩa vụ dựa trên ý định chịu ràng buộc và thiện chí.",
+                                          "Án lệ và Học thuyết luật gia: Án lệ chỉ ràng buộc các bên tranh chấp (Điều 59 Quy chế ICJ), giúp xác định và giải thích quy phạm; học thuyết luật gia uy tín không có hiệu lực ràng buộc.",
+                                          "Nghị quyết tổ chức liên chính phủ: Có thể mang tính bắt buộc (như Hội đồng Bảo an) hoặc khuyến nghị (như Đại hội đồng), phản ánh ý chí chung và là bằng chứng tập quán."
                                       ],
                           "keywords":  [
                                            "Hiến chương Liên Hợp Quốc",
@@ -372,9 +401,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 11: Trình bày định nghĩa và đặc điểm của điều ước quốc tế theo quy định của luật quốc tế? (3 điểm)",
                           "outline":  [
-                                          "Định nghĩa: Điều ước quốc tế là thỏa thuận quốc tế được ký kết bằng văn bản giữa các quốc gia và các chủ th...",
-                                          "2.1. Hình thức",
-                                          "2.2. Nội Dung"
+                                          "Định nghĩa: Thỏa thuận bằng văn bản giữa các chủ thể LQT và do LQT điều chỉnh, không phụ thuộc việc ghi nhận trong một hay nhiều văn kiện liên quan hoặc tên gọi.",
+                                          "Hình thức văn bản và ngoại lệ: Về nguyên tắc phải lập thành văn bản; ngoại lệ duy nhất trong lịch sử là Điều ước Quân tử bất thành văn dựa trên danh dự quốc gia.",
+                                          "Tên gọi không phân cấp hiệu lực: Các bên tự thỏa thuận tên gọi như Hiến chương, Công ước, Hiệp định, Nghị định thư; tên gọi không phản ánh giá trị pháp lý cao hay thấp.",
+                                          "Kết cấu và ngôn ngữ: Thường gồm ba phần là mở đầu, nội dung, kết luận (cá biệt có văn kiện không chia điều khoản như Tuyên bố ASEAN); ngôn ngữ đa phương dùng sáu thứ tiếng.",
+                                          "Nội dung điều ước: Ghi nhận quyền và nghĩa vụ pháp lý của các chủ thể cùng điều khoản về thời điểm phát sinh, chấm dứt hiệu lực, bảo lưu và gia nhập."
                                       ],
                           "keywords":  [
 
@@ -390,7 +421,11 @@
                           "type":  "So sánh",
                           "title":  "Câu 12: Trình bày điểm khác biệt giữa điều ước quốc tế với thỏa thuận quốc tế (được điều chỉnh bởi Luật thỏa thuận quốc tế năm 2020). (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Khái niệm • Chủ thể • Nội dung • Luật điều chỉnh quá trình ký kết và thực hiện • Giá trị pháp lý"
+                                          "Khái niệm và giá trị pháp lý: ĐƯQT làm phát sinh, thay đổi, chấm dứt quyền và nghĩa vụ của nước CHXHCN Việt Nam theo PLQT; thỏa thuận quốc tế chỉ ràng buộc cơ quan ký kết.",
+                                          "Chủ thể ký kết: ĐƯQT do Nhà nước hoặc Chính phủ ký với chủ thể LQT; thỏa thuận quốc tế do cơ quan nhà nước ở trung ương, cấp tỉnh hoặc cơ quan trung ương tổ chức ký.",
+                                          "Phạm vi nội dung: ĐƯQT bao trùm mọi lĩnh vực; thỏa thuận quốc tế không được chứa vấn đề hòa bình, an ninh, biên giới, lãnh thổ, chủ quyền, quyền cơ bản công dân hay gia nhập tổ chức liên chính phủ.",
+                                          "Nội dung loại trừ khác: Thỏa thuận quốc tế cũng không bao gồm hỗ trợ phát triển chính thức (ODA) hoặc các vấn đề khác thuộc quan hệ cấp Nhà nước hay Chính phủ.",
+                                          "Luật điều chỉnh: ĐƯQT chịu sự điều chỉnh của luật quốc tế (như Công ước Viên 1969); thỏa thuận quốc tế phải phù hợp với ĐƯQT Việt Nam tham gia, Hiến pháp và pháp luật các bên."
                                       ],
                           "keywords":  [
                                            "Công ước Viên năm 1969",
@@ -409,7 +444,12 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 13: Trình bày các hành vi xác nhận sự ràng buộc của quốc gia với điều ước quốc tế?",
                           "outline":  [
-                                          "Lưu ý:"
+                                          "Phân biệt Ký và Ký kết: Ký chỉ là một hành vi thuộc giai đoạn xác nhận sự ràng buộc, trong khi ký kết là toàn bộ quy trình gồm cả hai giai đoạn hình thành và ràng buộc ĐƯQT.",
+                                          "Ký tắt và Ký tham chiếu (Ad Referendum): Ký tắt chỉ xác nhận dự thảo, chưa phát sinh hiệu lực; ký tham chiếu chỉ phát sinh hiệu lực khi cơ quan có thẩm quyền chấp thuận tiếp theo.",
+                                          "Ký đầy đủ (ký chính thức): Hình thức ký phổ biến nhất cho cả song phương và đa phương, làm phát sinh hiệu lực ngay trừ trường hợp điều ước yêu cầu phê chuẩn hoặc phê duyệt.",
+                                          "Phê chuẩn và Phê duyệt: Đều xác nhận ràng buộc để quốc gia cân nhắc lại sau khi ký, chỉ cần một thủ tục nhưng khác thẩm quyền (Quốc hội phê chuẩn, Chính phủ phê duyệt).",
+                                          "Tính tùy nghi của phê chuẩn, phê duyệt: Việc ký không tạo nghĩa vụ bắt buộc phải phê chuẩn hay phê duyệt; không phải ĐƯQT nào cũng cần thủ tục này (như VCLT 1986 vẫn chưa đủ phê chuẩn).",
+                                          "Gia nhập điều ước quốc tế: Chỉ áp dụng với ĐƯQT đa phương khi quốc gia không tham gia đàm phán, soạn thảo mà chỉ xác nhận ràng buộc (ví dụ Việt Nam gia nhập WTO năm 2007)."
                                       ],
                           "keywords":  [
                                            "Công ước Viên 1969",
@@ -427,9 +467,10 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 14: Trình bày định nghĩa và cơ sở xác định nguồn của luật quốc tế? (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Định nghĩa theo nghĩa hẹp: Hình thức chứa đựng hay biểu hiện sự tồn tại của nguyên tắc, quy phạm LQT do các chủ thể thỏa thuận tạo dựng trên cơ sở tự nguyện và bình đẳng.",
+                                          "Định nghĩa theo nghĩa rộng: Tổng hợp mọi căn cứ dùng để xây dựng nguyên tắc, quy phạm LQT hoặc giải thích, làm sáng tỏ và áp dụng PLQT vào giải quyết vụ việc thực tế.",
+                                          "Cơ sở pháp lý (Khoản 1 Điều 38 Quy chế Tòa ICJ): Xác định năm loại nguồn gồm điều ước, tập quán quốc tế, nguyên tắc pháp luật chung, phán quyết tài phán quốc tế và học thuyết luật gia.",
+                                          "Cơ sở thực tiễn: Thừa nhận thêm các nguồn ngoài Điều 38 như nghị quyết của tổ chức liên chính phủ (bắt buộc hoặc khuyến nghị) và hành vi pháp lý đơn phương (ví dụ tuyên bố kênh đào Suez)."
                                       ],
                           "keywords":  [
                                            "Quy chế Tòa án Công lý Quốc tế",
@@ -447,8 +488,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 15: Trình bày định nghĩa điều ước quốc tế và các hành vi hình thành văn bản điều ước. (3 điểm)",
                           "outline":  [
-                                          "1. Định nghĩa điều ước quốc tế",
-                                          "2. Các hành vi hình thành văn bản điều ước"
+                                          "Định nghĩa (Công ước Viên 1969): Thỏa thuận bằng văn bản giữa các chủ thể LQT và do LQT điều chỉnh, không phụ thuộc số lượng văn kiện hay tên gọi; là nguồn cơ bản của LQT.",
+                                          "Đàm phán điều ước: Quá trình thương lượng, đấu tranh lợi ích để đạt thỏa thuận chung; có thể dựa trên dự thảo có sẵn hoặc trực tiếp xây dựng, như Hội nghị Luật Biển kéo dài 10 năm.",
+                                          "Soạn thảo văn bản: Thực hiện theo hướng đàm phán - soạn thảo hoặc soạn thảo trước rồi đàm phán; ĐƯQT song phương do đại diện soạn, đa phương thường giao cơ quan chung được thống nhất lập ra.",
+                                          "Nguyên tắc thông qua văn bản: Thể hiện sự nhất trí với dự thảo theo nguyên tắc đa số (quá bán hoặc 2/3), nhất trí (tất cả tán thành) hoặc đồng thuận (không bên nào phản đối).",
+                                          "Hình thức thông qua: Các bên tiến hành thông qua văn bản dự thảo bằng phương thức biểu quyết bỏ phiếu kín hoặc biểu quyết công khai."
                                       ],
                           "keywords":  [
                                            "Công ước Viên 1969"
@@ -464,9 +508,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 16: Trình bày định nghĩa điều ước quốc tế và thẩm quyền ký kết điều ước quốc tế theo quy định của Công ước Viên năm 1969 về luật điều ước quốc tế ký kết giữa các quốc gia. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Định nghĩa điều ước quốc tế: Thỏa thuận bằng văn bản giữa các quốc gia và chủ thể LQT, do LQT điều chỉnh, không phụ thuộc số lượng văn kiện liên quan hay tên gọi văn kiện.",
+                                          "Đại diện đương nhiên toàn quyền (Đ.7 VCLT 1969): Nguyên thủ quốc gia, người đứng đầu Chính phủ và Bộ trưởng Bộ Ngoại giao có thẩm quyền đương nhiên không cần xuất trình giấy ủy quyền.",
+                                          "Đại diện đương nhiên theo phạm vi (Đ.7 VCLT 1969): Trưởng đoàn ngoại giao thông qua văn bản ĐƯQT với nước tiếp nhận; đại diện tại hội nghị hay tổ chức quốc tế thông qua văn bản ĐƯQT tại đó.",
+                                          "Đại diện theo ủy quyền (Đ.7 VCLT 1969): Các chủ thể khác muốn ký kết phải xuất trình giấy ủy quyền hoặc thư ủy nhiệm hợp lệ (như bộ trưởng ký ĐƯQT ngoài lĩnh vực quản lý).",
+                                          "Điều kiện có hiệu lực của ĐƯQT: Được ký kết tự nguyện, bình đẳng (không lừa dối, cưỡng ép); nội dung phù hợp nguyên tắc cơ bản LQT; tuân thủ pháp luật các bên về thẩm quyền, thủ tục."
                                       ],
                           "keywords":  [
                                            "Công ước Viên 1969",
@@ -483,9 +529,12 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 17: Phân tích trình tự ký kết điều ước quốc tế và ý nghĩa của các bước trong quá trình ký kết điều ước quốc tế? (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Tổng quan trình tự: Gồm hai giai đoạn hình thành văn bản và xác nhận ràng buộc; đây là mô hình chung nên không phải mọi ĐƯQT đều bắt buộc trải qua đủ tất cả các bước.",
+                                          "Giai đoạn 1 — Đàm phán và Soạn thảo: Đàm phán giúp các bên thương lượng lợi ích để đạt thỏa thuận chung; soạn thảo nhằm thể thức hóa thỏa thuận thành văn bản dự thảo chính thức.",
+                                          "Giai đoạn 1 — Thông qua văn bản: Xác nhận sự nhất trí của các bên đối với văn bản đã soạn thảo theo nguyên tắc đa số, nhất trí hoặc đồng thuận qua bỏ phiếu kín hay công khai.",
+                                          "Giai đoạn 2 — Ký điều ước: Gồm ký tắt (chốt dự thảo, chưa có hiệu lực), ký tham chiếu (chờ cơ quan thẩm quyền chấp thuận) và ký đầy đủ (phát sinh hiệu lực nếu không cần phê chuẩn, phê duyệt).",
+                                          "Giai đoạn 2 — Phê chuẩn và Phê duyệt: Quốc hội phê chuẩn hoặc Chính phủ phê duyệt để xác nhận ràng buộc chính thức, nhưng việc ký không bắt buộc quốc gia phải thực hiện thủ tục này.",
+                                          "Ý nghĩa xem xét lại của phê chuẩn, phê duyệt: Cho phép quốc gia rà soát lại quyết định ký nhằm phòng ngừa xung đột với Hiến pháp, bối cảnh trong nước hoặc thuần phong mỹ tục."
                                       ],
                           "keywords":  [
                                            "Phê chuẩn",
@@ -502,9 +551,12 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 18: Phân tích các điều kiện có hiệu lực của điều ước quốc tế.? (3 điểm)",
                           "outline":  [
-                                          "Khái niệm:",
-                                          "2. Điều ước quốc tế phát sinh hiệu lực",
-                                          "Lưu ý:"
+                                          "Định nghĩa: Điều ước quốc tế là thỏa thuận bằng văn bản giữa các quốc gia và chủ thể khác của luật quốc tế, được luật quốc tế điều chỉnh, không phụ thuộc số văn kiện hay tên gọi.",
+                                          "Điều kiện hiệu lực: Điều ước có hiệu lực khi được ký kết tự nguyện, bình đẳng; nội dung phù hợp nguyên tắc cơ bản của luật quốc tế; và đúng thủ tục, thẩm quyền theo pháp luật các bên.",
+                                          "Vô hiệu tuyệt đối: Theo Điều 51 đến Điều 53 Công ước Viên 1969, điều ước vi phạm nguyên tắc tự nguyện, bình đẳng hoặc trái nguyên tắc cơ bản luật quốc tế sẽ vô hiệu ngay từ khi ký kết.",
+                                          "Vô hiệu tương đối: Theo Điều 46 đến Điều 50 Công ước Viên 1969, điều ước vi phạm thủ tục, thẩm quyền ký kết vẫn có thể có hiệu lực nếu không ảnh hưởng nghiêm trọng nội dung và các bên nhất trí.",
+                                          "Yếu tố ảnh hưởng: Hiệu lực bị chấm dứt hoặc tạm đình chỉ bởi yếu tố khách quan như mất đối tượng, thay đổi cơ bản hoàn cảnh (khoản 2 Điều 62), hoặc yếu tố chủ quan như hết hạn, vi phạm nghiêm trọng.",
+                                          "Bảo lưu và bên thứ ba: Bảo lưu chỉ áp dụng cho điều ước đa phương ở giai đoạn xác nhận ràng buộc; điều ước chỉ ràng buộc bên thứ ba khi được đồng ý, tạo hoàn cảnh khách quan hoặc quy chế MFN."
                                       ],
                           "keywords":  [
                                            "Công ước Viên 1969",
@@ -524,7 +576,11 @@
                           "type":  "So sánh",
                           "title":  "Câu 19: Phân tích điểm khác nhau giữa điều ước quốc tế với các tuyên bố chính trị trong quan hệ quốc tế? Lấy ví dụ minh hoạ? (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Chủ thể • Phương thức xây dựng • Thời gian hình thành • Nội dung • Tính chất quyền và nghĩa vụ • Giá trị pháp lí"
+                                          "Chủ thể và phương thức: Điều ước do chủ thể luật quốc tế thỏa thuận theo thủ tục luật định nên hình thành lâu; tuyên bố chính trị gồm cả tổ chức phi chính phủ, có thể đơn phương nên nhanh hơn.",
+                                          "Nội dung và tính chất: Điều ước chứa cam kết quyền và nghĩa vụ pháp lý mang tính khuôn mẫu, chuẩn mực, cụ thể; tuyên bố chính trị chỉ thể hiện thiện chí chính trị với định hướng mềm dẻo, linh hoạt.",
+                                          "Giá trị và hậu quả: Điều ước ràng buộc pháp lý nên vi phạm làm phát sinh trách nhiệm pháp lý quốc tế; tuyên bố chính trị không ràng buộc pháp lý, vi phạm không thể khởi kiện mà chỉ ảnh hưởng uy tín.",
+                                          "Hình thức ghi nhận: Điều ước quốc tế có thể được ghi nhận dưới hình thức thành văn hoặc bất thành văn; trong khi đó các tuyên bố chính trị chỉ được ghi nhận dưới dạng thành văn là văn kiện chính trị.",
+                                          "Ví dụ minh họa: Hiệp định Maraket ngày 15/4/1994 thành lập WTO là điều ước quốc tế tuân thủ Công ước Viên 1969; Tuyên bố Rio 1992, DOC 2002 và Tuyên bố hòa hợp Bali 1976 là các tuyên bố chính trị."
                                       ],
                           "keywords":  [
                                            "Công ước Viên năm 1969",
@@ -542,9 +598,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 20: Phân tích mối quan hệ giữa điều ước quốc tế và tập quán quốc tế? Lấy ví dụ minh hoạ? (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Độc lập và ngang hàng: Điều ước và tập quán quốc tế đều là hai nguồn cơ bản có giá trị pháp lý ngang nhau, tồn tại độc lập, song song; việc pháp điển hóa vào điều ước không làm mất hiệu lực tập quán.",
+                                          "Tác động hình thành: Tập quán quốc tế ra đời trước là cơ sở để pháp điển hóa thành điều ước; ngược lại, thực tiễn ký kết và áp dụng điều ước pháp điển hóa hoặc phổ cập cũng hình thành tập quán mới.",
+                                          "Thay đổi và hủy bỏ: Điều ước có thể thay đổi, hủy bỏ tập quán; cá biệt tập quán jus cogens mới cũng làm chấm dứt điều ước trái nó, như nguyên tắc cấm dùng vũ lực xóa bỏ quyền chiến tranh.",
+                                          "Mở rộng hiệu lực: Tập quán giúp mở rộng hiệu lực điều ước quốc tế khi các quốc gia không phải thành viên điều ước vẫn có thể viện dẫn và chịu sự ràng buộc của quy tắc xử sự đó như tập quán.",
+                                          "Ví dụ minh họa: Nguyên tắc tự do biển cả, quyền miễn trừ ngoại giao theo Công ước Viên 1961 hay nguyên tắc cấm can thiệp trong vụ Nicaragua tồn tại song song; Mỹ vẫn viện dẫn UNCLOS 1982 như tập quán."
                                       ],
                           "keywords":  [
                                            "Hiến chương Liên Hợp Quốc",
@@ -565,7 +623,11 @@
                           "type":  "So sánh",
                           "title":  "Câu 21: Phân tích điểm giống và khác nhau giữa điều ước quốc tế và tập quán quốc tế.",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Giống nhau • Khái niệm • Đặc điểm • Cách thức thỏa thuận • Hình thức ghi nhận • Quá trình hình thành"
+                                          "Giống nhau: Đều là nguồn cơ bản chứa quy phạm pháp luật quốc tế từ sự thống nhất ý chí tự thỏa thuận, có giá trị ràng buộc pháp lý và nội dung không trái nguyên tắc cơ bản luật quốc tế.",
+                                          "Khác về hình thức: Điều ước là thỏa thuận công khai, minh bạch, chủ yếu thành văn trừ điều ước quân tử; tập quán là quy tắc ngầm định, bất thành văn hình thành qua thực tiễn và được thừa nhận là luật.",
+                                          "Khác về hình thành: Điều ước hình thành nhanh qua đàm phán, soạn thảo, thông qua, ký kết, phê chuẩn/phê duyệt, gia nhập; tập quán hình thành lâu dài từ thực tiễn quan hệ, nghị quyết, điều ước, phán quyết và học thuyết.",
+                                          "Khác về hiệu lực, bảo lưu: Điều ước có mốc hiệu lực rõ ràng, dễ sửa đổi bổ sung và áp dụng bảo lưu; tập quán không rõ mốc hiệu lực, sửa đổi phức tạp và không áp dụng thủ tục bảo lưu.",
+                                          "Khác về phạm vi: Điều ước có phạm vi chủ thể hẹp, chủ yếu điều chỉnh thành viên nhưng xuất hiện ở hầu hết lĩnh vực; tập quán có phạm vi chủ thể rộng hơn nhưng chỉ tập trung một số lĩnh vực."
                                       ],
                           "keywords":  [
                                            "Phê chuẩn",
@@ -582,9 +644,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 22: Phân tích cách thức thực hiện điều ước quốc tế trong phạm vi lãnh thổ quốc gia. Lấy ví dụ minh họa.",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Nguyên tắc và cơ sở: Thực hiện điều ước quốc tế trong lãnh thổ dựa trên nguyên tắc tận tâm, thiện chí thực hiện cam kết quốc tế Pacta sunt servanda kết hợp cơ sở chủ quyền quốc gia để thành viên tự thực thi.",
+                                          "Áp dụng trực tiếp: Quốc gia thành viên coi điều ước quốc tế như văn bản pháp luật quốc gia có hiệu lực trực tiếp trên lãnh thổ và áp dụng ngay lập tức mà không cần ban hành thêm văn bản trong nước.",
+                                          "Ví dụ áp dụng trực tiếp: Nhiều quốc gia áp dụng trực tiếp các điều ước quốc tế như Công ước CISG, Công ước Luật Biển UNCLOS hay các hiệp định thương mại tự do thế hệ mới EVFTA và CPTPP.",
+                                          "Chuyển hóa điều ước: Quốc gia thành viên ban hành văn bản quy phạm pháp luật trong nước để cụ thể hóa nội dung điều ước; thông thường việc sửa đổi, bổ sung luật diễn ra ngay khi chưa gia nhập, ký kết.",
+                                          "Ví dụ chuyển hóa: Việt Nam ban hành và hoàn thiện Luật Đa dạng sinh học, Bộ luật Lao động, Luật Trẻ em, Luật Thương mại nhằm nội luật hóa và triển khai các quy định từ điều ước quốc tế."
                                       ],
                           "keywords":  [
                                            "Pacta sunt servanda"
@@ -600,10 +664,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 23: Phân tích các yếu tố cấu thành và con đường hình thành tập quán quốc tế? Lấy ví dụ minh hoạ. (3 điểm)",
                           "outline":  [
-                                          "Khái niệm: Tập quán quốc tế (tập quán trong LQT) là hình thức pháp lí chứa đựng quy tắc xử sự chung, hình t...",
-                                          "2. Các yếu tố tạo nên tập quán quốc tế",
-                                          "3. Con đường hình thành tập quán quốc tế",
-                                          "Lưu ý:"
+                                          "Định nghĩa: Tập quán quốc tế là hình thức pháp lý chứa đựng quy tắc xử sự chung, hình thành trong thực tiễn quan hệ quốc tế và được các chủ thể của luật quốc tế thừa nhận là luật.",
+                                          "Yếu tố vật chất: Là quy tắc xử sự áp dụng lặp đi lặp lại liên tiếp, thường xuyên, nhất quán trong thực tiễn quan hệ quốc tế, thể hiện tính phổ biến và đại diện dù không bắt buộc mọi quốc gia.",
+                                          "Yếu tố tinh thần: Là việc các chủ thể tuân thủ và thừa nhận rộng rãi quy tắc xử sự đó có giá trị pháp lý bắt buộc như luật, giúp phân biệt tập quán quốc tế với quy tắc lễ nghi thông thường.",
+                                          "Con đường hình thành: Tập quán hình thành từ thực tiễn quan hệ (công nhận mặc thị), thực tiễn thực hiện nghị quyết tổ chức liên chính phủ, điều ước pháp điển hóa hoặc phổ cập, học thuyết và phán quyết tài phán.",
+                                          "Ví dụ minh họa: Luật gia Grotius khởi xướng nguyên tắc tự do biển cả; phán quyết vụ Anh và Na Uy năm 1951 tạo tập quán đường cơ sở thẳng; Nghị quyết 3314 năm 1974 định nghĩa hành vi xâm lược."
                                       ],
                           "keywords":  [
                                            "Hiến chương LHQ",
@@ -624,9 +689,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 24: Phân tích và lấy ví dụ về mối quan hệ giữa nguồn cơ bản và nguồn bổ trợ của luật quốc tế? (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Phân loại nguồn: Nguồn cơ bản gồm điều ước và tập quán quốc tế; nguồn bổ trợ gồm nguyên tắc pháp luật chung, phán quyết tài phán quốc tế, nghị quyết tổ chức liên chính phủ, hành vi đơn phương và học thuyết.",
+                                          "Nguồn cơ bản tác động: Nguồn cơ bản trực tiếp chứa đựng quy phạm pháp luật nên làm cơ sở pháp lý để xây dựng nguồn bổ trợ và là thước đo đánh giá tính hợp pháp của các nguồn bổ trợ đó.",
+                                          "Hình thành và chứng minh: Nguồn bổ trợ tác động ngược lại bằng cách tạo cơ sở hình thành nguồn cơ bản mới, chứng minh sự tồn tại của nguồn cơ bản và bổ sung nội dung khi thiếu vắng nguồn cơ bản.",
+                                          "Giải thích và xác định: Nguồn bổ trợ góp phần giải thích, làm sáng tỏ nội dung chưa rõ của nguồn cơ bản và giúp các chủ thể viện dẫn để xác định trách nhiệm pháp lý quốc tế liên quan.",
+                                          "Ví dụ minh họa: Phán quyết vụ Anh và Na Uy hình thành tập quán đường cơ sở thẳng; phán quyết Biển Đông năm 2016 làm rõ Điều 121 UNCLOS; vụ Trail Smelter và Đền Preah Vihear củng cố quy phạm và trách nhiệm."
                                       ],
                           "keywords":  [
                                            "ICJ",
@@ -646,9 +713,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 25: Trình bày định nghĩa và các đặc điểm của nguyên tắc cơ bản của luật quốc tế. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Định nghĩa: Nguyên tắc cơ bản của luật quốc tế là hệ thống các tư tưởng chính trị và pháp lý mang tính chỉ đạo, bao trùm và có giá trị bắt buộc chung đối với mọi chủ thể luật quốc tế.",
+                                          "Tính jus cogens: Nguyên tắc có giá trị pháp lý tối cao như mệnh lệnh bắt buộc chung, đóng vai trò thước đo hợp pháp khiến mọi quy phạm luật quốc tế trái với nó đều bị coi là vô hiệu.",
+                                          "Tính bao trùm: Các nguyên tắc tác động xuyên suốt mọi lĩnh vực và tất cả các ngành luật của luật quốc tế, buộc mọi chủ thể luật quốc tế đều phải tuân thủ khi tham gia quan hệ pháp luật.",
+                                          "Tính hệ thống: Nội dung các nguyên tắc gắn kết, bổ sung ý nghĩa và giá trị cho nhau; việc tuân thủ hay vi phạm một nguyên tắc có thể kéo theo việc thực hiện hoặc vi phạm nguyên tắc khác.",
+                                          "Tính phổ cập: Nguyên tắc được các chủ thể luật quốc tế thừa nhận rộng rãi, ghi nhận trong hầu hết các nguồn của luật quốc tế và áp dụng trong nhiều văn kiện có phạm vi khác nhau."
                                       ],
                           "keywords":  [
                                            "Jus cogens"
@@ -664,8 +733,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 26: Trình bày cơ sở pháp lý, nội dung và các ngoại lệ của nguyên tắc bình đẳng về chủ quyền giữa các quốc gia. (3 điểm)",
                           "outline":  [
-                                          "1. Khái niệm",
-                                          "2. Nội dung của nguyên tắc"
+                                          "Khái niệm và cơ sở: Chủ quyền gồm quyền tối cao trong lãnh thổ và độc lập đối ngoại; là nguyên tắc truyền thống ghi nhận tại khoản 1 Điều 2 Hiến chương LHQ về bình đẳng tương xứng quyền và nghĩa vụ.",
+                                          "Nội dung chính: Các quốc gia bình đẳng pháp lý, có chủ quyền hoàn toàn đầy đủ, tôn trọng quyền năng chủ thể, toàn vẹn lãnh thổ, độc lập chính trị, tự chọn chế độ và chung sống hòa bình.",
+                                          "Ví dụ thực tiễn: Theo phán quyết vụ Nicaragua và Mỹ, Mỹ vi phạm chủ quyền khi bay trái phép và đặt thủy lôi; năm ủy viên thường trực Hội đồng Bảo an có quyền phủ quyết nhưng gánh nghĩa vụ đặc biệt.",
+                                          "Ngoại lệ trừng phạt: Quốc gia vi phạm nghiêm trọng luật quốc tế bị hạn chế chủ quyền qua chế tài theo Nghị quyết Liên hợp quốc như Nghị quyết 661 đối với Iraq, không phải lệnh trừng phạt đơn phương.",
+                                          "Ngoại lệ tự hạn chế: Quốc gia tự nguyện hạn chế chủ quyền đối ngoại theo ý chí riêng như Monaco giao Pháp đại diện, Liechtenstein ủy quyền Thụy Sĩ, gia nhập tổ chức quốc tế hoặc tuyên bố trung lập."
                                       ],
                           "keywords":  [
                                            "Hiến chương Liên Hợp Quốc",
@@ -686,7 +758,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 27: Trình bày cơ sở pháp lý, nội dung và các ngoại lệ của nguyên tắc không can thiệp vào công việc nội bộ của quốc gia. (3 điểm)",
                           "outline":  [
-                                          "1. Khái niệm và cơ sở pháp lí"
+                                          "Khái niệm và cơ sở: Công việc nội bộ gồm đối nội và đối ngoại thuộc thẩm quyền chủ quyền nhưng không đồng nhất khái niệm lãnh thổ; nguyên tắc được ghi nhận tại khoản 7 Điều 2 Hiến chương Liên hợp quốc.",
+                                          "Nội dung chính: Cấm can thiệp vũ trang, dùng áp lực kinh tế chính trị ép phụ thuộc, tổ chức khủng bố lật đổ chính quyền hay can thiệp đấu tranh nội bộ; tôn trọng quyền tự chọn chế độ phát triển.",
+                                          "Phân biệt can thiệp: Can thiệp trực tiếp là dùng áp lực quân sự, kinh tế, chính trị khống chế; can thiệp gián tiếp là tổ chức, khuyến khích, giúp đỡ phần tử phá hoại, khủng bố gây bất ổn nước khác.",
+                                          "Ngoại lệ từ LHQ: Chỉ Liên hợp quốc thông qua Hội đồng Bảo an mới được can thiệp khi quốc gia diệt chủng, phân biệt chủng tộc như Apacthai hoặc nội chiến có nguy cơ đe dọa hòa bình quốc tế.",
+                                          "Ngoại lệ khác: Can thiệp hợp pháp khi có lời mời đồng ý của quốc gia sở tại trong giới hạn điều kiện như vụ Công-gô và Uganda, hoặc bảo hộ công dân trên cơ sở thỏa thuận giữa các quốc gia."
                                       ],
                           "keywords":  [
                                            "Hiến chương LHQ",
@@ -705,9 +781,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 28: Trình bày cơ sở pháp lý, nội dung và các ngoại lệ của nguyên tắc tận tâm, thiện chí thực hiện các cam kết quốc tế (Pacta sunt servanda). (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Cơ sở pháp lý: Xuất hiện từ thời La Mã cổ đại, nguyên tắc được ghi nhận chính thức tại khoản 2 Điều 2 Hiến chương LHQ 1945, Công ước Viên 1969 và Tuyên bố về nguyên tắc cơ bản 1970.",
+                                          "Nghĩa vụ chung: Quốc gia phải thực hiện tự nguyện, thiện chí, trung thực và đầy đủ mọi cam kết điều ước và tuyên bố đơn phương, không phụ thuộc thay đổi chính phủ, chế độ, thiên tai hay biểu tình.",
+                                          "Ràng buộc thực thi: Không được viện dẫn pháp luật trong nước để từ chối nghĩa vụ theo Điều 27, không ký điều ước mới mâu thuẫn điều ước hiện hành, không đơn phương ngừng thực hiện hay xem xét lại điều ước.",
+                                          "Quan hệ ngoại giao: Cắt đứt quan hệ ngoại giao hoặc lãnh sự không làm ảnh hưởng đến quan hệ pháp lý theo điều ước giữa các thành viên, trừ trường hợp quan hệ đó cần thiết để thực hiện theo Điều 63.",
+                                          "Các ngoại lệ: Nguyên tắc không áp dụng tuyệt đối trong bốn trường hợp gồm mất đối tượng điều ước, thay đổi cơ bản hoàn cảnh khách quan, một bên vi phạm nghiêm trọng nghĩa vụ và xuất hiện quy phạm jus cogens mới."
                                       ],
                           "keywords":  [
                                            "Hiến chương Liên Hợp Quốc",
@@ -728,9 +806,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 29: Trình bày cơ sở pháp lý, nội dung và các ngoại lệ của nguyên tắc cấm đe dọa sử dụng hay sử dụng vũ lực trong quan hệ quốc tế. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Cơ sở pháp lý: Phát triển từ Công ước Lahay 1899 và 1907, nguyên tắc được ghi nhận tại khoản 4 Điều 2 Hiến chương LHQ, nghiêm cấm cả hành động dùng vũ lực lẫn đe dọa sử dụng vũ lực.",
+                                          "Nội dung chính: Cấm xâm chiếm lãnh thổ, trấn áp vũ lực, cho mượn lãnh thổ xâm lược nước thứ ba, giúp đỡ nội chiến khủng bố, tổ chức lính đánh thuê và dùng sức mạnh phi vũ trang bất hợp pháp.",
+                                          "Ngoại lệ tự vệ: Theo Điều 51 Hiến chương, tự vệ hợp pháp đòi hỏi bị tấn công trước, tương xứng, thực hiện ngay lập tức, báo ngay Hội đồng Bảo an và chấm dứt khi hội đồng can thiệp.",
+                                          "Ngoại lệ khác: Bao gồm dân tộc thuộc địa đấu tranh thực hiện quyền tự quyết, sử dụng vũ lực theo Nghị quyết Hội đồng Bảo an LHQ tại Điều 7 và hiện diện quân sự theo lời mời nước sở tại.",
+                                          "Ví dụ thực tiễn: Tàu chiến Suriname cảnh báo tàu khoan Guyana cấu thành đe dọa vũ lực; vụ Mỹ phóng tên lửa vào Syria năm 2017 vi phạm nguyên tắc vì không phải tự vệ hay quyền trừng phạt hợp pháp."
                                       ],
                           "keywords":  [
                                            "ICJ",
@@ -751,9 +831,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 30: Trình bày định nghĩa và đặc điểm của quốc tịch cá nhân(3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Định nghĩa quốc tịch: Là mối liên hệ pháp lý và chính trị bền vững, thường xuyên giữa cá nhân với quốc gia xác định, thể hiện qua tổng thể quyền và nghĩa vụ được pháp luật bảo đảm.",
+                                          "Tính ổn định bền vững: Gắn bó từ lúc sinh ra đến khi chết trừ trường hợp thôi hoặc tước theo luật, việc di chuyển địa lý ra nước ngoài không làm mất quốc tịch.",
+                                          "Tính cá nhân riêng biệt: Quốc tịch gắn với từng cá nhân cụ thể, không thể mua bán hay chuyển nhượng, việc vợ hoặc chồng thay đổi quốc tịch không làm đổi quốc tịch người kia.",
+                                          "Tính hai chiều và giai cấp: Công dân vừa hưởng quyền vừa gánh nghĩa vụ tương ứng với Nhà nước, đồng thời nội dung quy chế quốc tịch phản ánh sâu sắc ý chí giai cấp thống trị.",
+                                          "Điều chỉnh hai hệ thống luật: Quốc tịch chịu sự điều chỉnh của nội luật lẫn điều ước quốc tế, là cơ sở thực hiện bảo hộ ngoại giao và từ chối dẫn độ công dân."
                                       ],
                           "keywords":  [
                                            "Dẫn độ tội phạm"
@@ -769,12 +851,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 31: Trình bày định nghĩa, cơ sở và các biện pháp bảo hộ công dân. (3 điểm)",
                           "outline":  [
-                                          "1. Định nghĩa",
-                                          "2. Thẩm quyền bảo vệ công dân",
-                                          "3. Điều kiện bảo hộ công dân",
-                                          "Ngoại lệ: Có trường hợp mặc dù mang quốc tịch của quốc gia đó nhưng không được tiến hành bảo hộ (người có h...",
-                                          "4. Biện pháp bảo hộ công dân",
-                                          "Lưu ý: Cư trú chính trị không phải là chế độ pháp lý dành cho người nước ngoài. Bản chất của cư trú chính t..."
+                                          "Định nghĩa rộng và hẹp: Theo nghĩa hẹp là bảo vệ quyền lợi công dân bị xâm hại ở nước ngoài, theo nghĩa rộng bao gồm cả giúp đỡ hành chính như kết hôn, nhận con nuôi.",
+                                          "Thẩm quyền và cơ sở bảo hộ: Trong nước do Bộ Ngoại giao đảm nhiệm, ở nước ngoài do cơ quan lãnh sự hoặc đại sứ quán thực hiện trên cơ sở quan hệ quốc tịch.",
+                                          "Điều kiện tiến hành bảo hộ: Phải là công dân nước bảo hộ (trừ ngoại lệ công dân EU), có quyền lợi bị xâm hại và đã dùng hết biện pháp tự vệ sở tại không kết quả.",
+                                          "Ngoại lệ người hai quốc tịch: Người mang hai hay nhiều quốc tịch không thể được một quốc gia mà mình mang quốc tịch bảo hộ chống lại quốc gia còn lại mà người đó cũng là công dân.",
+                                          "Biện pháp và nguyên tắc thực hiện: Gồm biện pháp hành chính kỹ thuật, tham gia tài phán sở tại hoặc quốc tế và biện pháp ngoại giao hòa bình, tuyệt đối không gắn với sử dụng vũ lực."
                                       ],
                           "keywords":  [
                                            "Bảo hộ công dân",
@@ -791,9 +872,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 32: Phân tích nguyên nhân, hệ quả và biện pháp giải quyết tình trạng người có hai hay nhiều quốc tịch? (3 điểm)",
                           "outline":  [
-                                          "Nguyên nhân:",
-                                          "Hệ quả:",
-                                          "Biện pháp: Cộng đồng quốc tế đã tiến hành soạn thảo và ký kết các ĐƯQT song phương hoặc đa phương để ngăn c..."
+                                          "Khái niệm và nguyên nhân phát sinh: Là tình trạng một người đồng thời là công dân từ hai nước trở lên do xung đột nguyên tắc nơi sinh với huyết thống, chưa thôi quốc tịch cũ, kết hôn hoặc làm con nuôi.",
+                                          "Hệ quả đối với Nhà nước: Giúp thu hút kiều bào và tạo cầu nối hợp tác quốc tế, nhưng gây trở ngại lớn cho thực hiện chủ quyền quản lý dân cư và quan hệ ngoại giao.",
+                                          "Hệ quả đối với cá nhân: Được hưởng quyền lợi và đi lại thuận lợi giữa các quốc gia, song phải gánh nghĩa vụ quân sự song trùng và phát sinh xung đột thẩm quyền tài phán, bảo hộ.",
+                                          "Biện pháp chung và nguyên tắc một quốc tịch: Các nước ký điều ước cho chọn một quốc tịch; khi vi phạm trên lãnh thổ nước mình mang quốc tịch thì áp dụng luật sở tại và nước kia không được bảo hộ.",
+                                          "Nguyên tắc quốc tịch hữu hiệu: Tại nước thứ ba theo Điều 5 Công ước La Haye, người đa quốc tịch được coi mang một quốc tịch gắn bó nhất qua thời gian cư trú, gia đình và công việc."
                                       ],
                           "keywords":  [
                                            "Bảo hộ công dân",
@@ -811,12 +894,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 33: Phân tích cơ sở và nội dung của chế độ đãi ngộ quốc gia và chế độ đãi ngộ đặc biệt. Lấy ví dụ minh hoạ. (3 điểm)",
                           "outline":  [
-                                          "1. Chế độ đãi ngộ quốc gia (NT – National Treatment)",
-                                          "Cơ sở: Đương nhiên áp dụng theo thông lệ quốc tế dựa trên chủ quyền quốc gia và nhu cầu bảo đảm quyền cơ bả...",
-                                          "Nội dung: Người nước ngoài được hưởng các quyền dân sự, kinh tế, lao động, văn hóa cơ bản ngang bằng công d...",
-                                          "2. Chế độ đãi ngộ đặc biệt",
-                                          "Cơ sở: Được xác lập trên cơ sở các điều ước quốc tế đa phương hoặc song phương chuyên biệt (như Công ước Vi...",
-                                          "Nội dung: Đối tượng được hưởng (viên chức ngoại giao, lãnh sự, nhân viên tổ chức quốc tế) được hưởng các qu..."
+                                          "Cơ sở chế độ đãi ngộ quốc gia: Đương nhiên áp dụng theo thông lệ quốc tế dựa trên chủ quyền quốc gia và nhu cầu bảo đảm quyền cơ bản con người mà không cần điều ước riêng.",
+                                          "Nội dung và ví dụ đãi ngộ quốc gia: Người nước ngoài hưởng quyền dân sự, kinh tế, lao động như công dân trừ quyền bầu cử, công chức, quân sự; ví dụ công dân Nhật tại Việt Nam được thuê nhà.",
+                                          "Cơ sở chế độ đãi ngộ đặc biệt: Xác lập bắt buộc dựa trên điều ước quốc tế chuyên biệt như Công ước Viên 1961 và 1963 nhằm tạo điều kiện cho đối tượng thực thi công vụ độc lập.",
+                                          "Nội dung và ví dụ đãi ngộ đặc biệt: Viên chức ngoại giao, lãnh sự, nhân viên tổ chức quốc tế hưởng ưu đãi miễn trừ vượt trên công dân sở tại; ví dụ Đại sứ Pháp được miễn trừ tài phán hình sự.",
+                                          "Điểm đối chiếu hai chế độ: Đãi ngộ quốc gia cân bằng quyền với công dân sở tại trong đời sống dân sự, còn đãi ngộ đặc biệt trao đặc quyền miễn trừ mà ngay công dân cũng không có."
                                       ],
                           "keywords":  [
                                            "Công ước Viên 1961",
@@ -835,12 +917,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 34: Phân tích cơ sở và nội dung của chế độ đãi ngộ quốc gia và chế độ đãi ngộ tối huệ quốc. Lấy ví dụ minh hoạ. (3 điểm)",
                           "outline":  [
-                                          "1. Chế độ đãi ngộ quốc gia (NT – National Treatment)",
-                                          "Cơ sở: Xuất phát từ chủ quyền quốc gia và thông lệ quốc tế; trong thương mại còn được ghi nhận tại các hiệp...",
-                                          "Nội dung: Cân bằng địa vị pháp lý giữa người nước ngoài với công dân nước sở tại trong các quan hệ dân sự, ...",
-                                          "2. Chế độ đãi ngộ tối huệ quốc (MFN – Most-Favoured-Nation)",
-                                          "Cơ sở: Luôn phải dựa trên thỏa thuận trong điều ước quốc tế song phương hoặc đa phương (ví dụ: Điều I GATT/...",
-                                          "Nội dung: Thể nhân, pháp nhân và hàng hóa của nước đối tác được hưởng sự đối xử không kém thuận lợi hơn sự ..."
+                                          "Cơ sở chế độ đãi ngộ quốc gia: Phát sinh từ chủ quyền và thông lệ quốc tế đương nhiên, đồng thời được cụ thể hóa trong thương mại tại Điều III GATT và Điều XVII GATS của WTO.",
+                                          "Nội dung và ví dụ đãi ngộ quốc gia: Cân bằng địa vị giữa người nước ngoài và công dân sở tại trong lĩnh vực dân sự, kinh tế; ví dụ hàng nhập khẩu nộp xong thuế quan chịu thuế nội địa ngang hàng nội.",
+                                          "Cơ sở chế độ tối huệ quốc: Không đương nhiên áp dụng mà luôn đòi hỏi thỏa thuận bằng điều ước song phương hoặc đa phương như Điều I GATT nhằm bảo đảm bình đẳng giữa các đối tác.",
+                                          "Nội dung, ngoại lệ và ví dụ tối huệ quốc: Dành cho đối tác ưu đãi không kém nước thứ ba trừ ngoại lệ FTA khu vực và GSP; ví dụ EU giảm thuế giày da Mỹ phải áp dụng cho nước WTO khác.",
+                                          "So sánh mục đích và phạm vi: Đãi ngộ quốc gia cân bằng người nước ngoài với công dân sở tại trong quan hệ dân sự nghĩa rộng, còn tối huệ quốc cân bằng các nước ngoài nhau trong thương mại."
                                       ],
                           "keywords":  [
                                            "National Treatment",
@@ -857,10 +938,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 35: Phân tích cơ sở và nội dung của chế độ đãi ngộ tối huệ quốc và chế độ đãi ngộ đặc biệt. Lấy ví dụ minh hoạ. (3 điểm)",
                           "outline":  [
-                                          "1. Chế độ đãi ngộ tối huệ quốc (MFN – Most-Favoured-Nation)",
-                                          "Nội dung: Dành cho cá nhân, pháp nhân của nước ký kết những quyền lợi, ưu đãi không kém thuận lợi hơn bất k...",
-                                          "2. Chế độ đãi ngộ đặc biệt",
-                                          "Nội dung: Hưởng quyền ưu đãi và miễn trừ vượt trội mà công dân nước sở tại cũng không có (bất khả xâm phạm ..."
+                                          "Cơ sở và mục đích tối huệ quốc: Hình thành từ điều ước thương mại, hàng hải song phương hoặc WTO nhằm ngăn chặn phân biệt đối xử và bảo đảm cạnh tranh bình đẳng giữa các đối tác nước ngoài.",
+                                          "Nội dung, ngoại lệ và ví dụ tối huệ quốc: Cá nhân, pháp nhân đối tác hưởng ưu đãi ngang nước thứ ba trừ FTA và GSP; ví dụ Việt Nam dành ưu đãi nội khối ASEAN không buộc mở rộng sang Trung Quốc.",
+                                          "Cơ sở và mục đích đãi ngộ đặc biệt: Dựa trên Công ước Viên 1961, 1963 và điều lệ tổ chức quốc tế để viên chức ngoại giao, lãnh sự hoạt động độc lập, không bị cản trở tại nước nhận.",
+                                          "Nội dung và ví dụ đãi ngộ đặc biệt: Hưởng bất khả xâm phạm thân thể, trụ sở, miễn trừ tài phán vượt công dân sở tại; viên chức ngoại giao miễn trừ hình sự tuyệt đối, lãnh sự chỉ theo chức năng.",
+                                          "Khác biệt về trách nhiệm pháp lý: Thương nhân nước ngoài hưởng chế độ tối huệ quốc vẫn chịu hoàn toàn quyền tài phán hình sự sở tại, trái ngược với viên chức hưởng quy chế miễn trừ đặc biệt."
                                       ],
                           "keywords":  [
                                            "Quyền tài phán"
@@ -876,7 +958,11 @@
                           "type":  "So sánh",
                           "title":  "Câu 36: Phân tích sự khác nhau giữa các chế độ pháp lý dành cho người nước ngoài? Lấy ví dụ minh họa. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Đối tượng áp dụng • Nội dung • Ngoại lệ • Lĩnh vực • Mục đích"
+                                          "Khái niệm và pháp luật điều chỉnh: Người nước ngoài theo nghĩa rộng là người không mang quốc tịch nước sở tại, chịu sự điều chỉnh đồng thời của luật nước sở tại, luật nước mang quốc tịch và luật quốc tế.",
+                                          "Khác nhau về đối tượng và cơ sở: Đãi ngộ quốc gia áp dụng mọi người nước ngoài theo thông lệ; tối huệ quốc dành cho thể nhân, pháp nhân theo điều ước; đãi ngộ đặc biệt cho viên chức ngoại giao, lãnh sự.",
+                                          "Khác nhau về nội dung và mục đích: Đãi ngộ quốc gia cân bằng với công dân sở tại; tối huệ quốc cân bằng giữa các đối tác nước ngoài; đãi ngộ đặc biệt trao ưu đãi cao hơn công dân sở tại.",
+                                          "Khác nhau về lĩnh vực và phân tầng: Đãi ngộ quốc gia phủ hầu hết quan hệ dân sự nghĩa rộng, tối huệ quốc tập trung thương mại và hàng hải, còn đãi ngộ đặc biệt áp dụng riêng ngành ngoại giao, lãnh sự.",
+                                          "Ngoại lệ và ví dụ đối chiếu: Đãi ngộ quốc gia hạn chế quyền bầu cử và tổng biên tập báo; tối huệ quốc loại trừ GSP như giày da Việt Nam tại EU và ASEAN; ngoại giao miễn trừ cao hơn lãnh sự."
                                       ],
                           "keywords":  [
                                            "National Treatment",
@@ -894,9 +980,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 37: Phân tích các cách thức hưởng quốc tịch? Lấy ví dụ minh họa? (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Hưởng quốc tịch do sinh đẻ: Phương thức bị động phổ biến nhất dựa trên nguyên tắc huyết thống (Trung Quốc), nơi sinh (Mỹ, Mexico) hoặc kết hợp hỗn hợp như Điều 14 đến 18 Luật Quốc tịch Việt Nam.",
+                                          "Hưởng quốc tịch do xin gia nhập: Thực hiện tự nguyện khi đáp ứng độ tuổi từ 18, cư trú, biết tiếng, bảo đảm cuộc sống và đạo đức; riêng kết hôn theo Công ước 1957 hoặc con nuôi được miễn nhiều điều kiện.",
+                                          "Hưởng quốc tịch theo sự lựa chọn: Cho phép cá nhân tự nguyện chọn giữ quốc tịch cũ hoặc nhận quốc tịch mới khi chuyển giao lãnh thổ (như thương vụ Alaska) hay theo điều ước quốc tế ấn định thời hạn.",
+                                          "Hưởng quốc tịch do phục hồi: Khôi phục tư cách công dân cho người từng mất quốc tịch vì sinh sống ở nước ngoài, từng kết hôn với người nước ngoài nay ly hôn hoặc làm con nuôi nước ngoài.",
+                                          "Hưởng quốc tịch do được thưởng: Nhà nước công nhận người nước ngoài có công lao khi họ đồng ý để trở thành công dân thực sự hoặc danh dự, như trường hợp ông Hồ Cương Quyết năm 2009."
                                       ],
                           "keywords":  [
 
@@ -912,8 +1000,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 38: Phân tích nguyên nhân, hệ quả và biện pháp giải quyết tình trạng người không quốc tịch? (3 điểm)",
                           "outline":  [
-                                          "Hệ quả:",
-                                          "Biện pháp:"
+                                          "Khái niệm và nguyên nhân chủ yếu: Người không quốc tịch không là công dân nước nào, chủ yếu phát sinh từ xung đột pháp luật làm mất quốc tịch cũ trước khi đủ điều kiện nhập quốc tịch mới.",
+                                          "Nguyên nhân từ sinh đẻ và thôi quốc tịch: Xảy ra khi trẻ sinh trên lãnh thổ áp dụng thuần túy huyết thống mà cha mẹ không quốc tịch, hoặc cá nhân đã thôi, bị tước quốc tịch cũ nhưng chưa có quốc tịch mới.",
+                                          "Hệ quả đối với Nhà nước và cá nhân: Nhà nước gặp khó khăn quản lý dân cư; cá nhân bị hạn chế nặng quyền dân sự, chính trị, không được bảo hộ ngoại giao và dễ bị trục xuất ở bất kỳ đâu.",
+                                          "Giải pháp qua điều ước quốc tế: Cộng đồng quốc tế ký Công ước năm 1954 về địa vị pháp lý người không quốc tịch và Công ước Liên hợp quốc năm 1961 nhằm hạn chế tình trạng không quốc tịch.",
+                                          "Giải pháp nội luật và giới hạn: Các nước mở cơ chế nhập quốc tịch trong nội luật để giảm thiểu nhưng không thể xóa bỏ triệt để xung đột pháp luật vốn thuộc chủ quyền lập pháp từng quốc gia."
                                       ],
                           "keywords":  [
                                            "Chủ quyền quốc gia"
@@ -929,9 +1020,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 39: Phân tích các trường hợp chấm dứt quốc tịch của cá nhân? Lấy ví dụ minh họa. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Khái niệm chấm dứt quốc tịch: Là sự kết thúc mối quan hệ pháp lý bền vững, ổn định giữa công dân với Nhà nước thông qua ba con đường gồm đương nhiên mất, xin thôi và bị tước quốc tịch.",
+                                          "Đương nhiên mất quốc tịch: Xảy ra mặc nhiên theo dự liệu pháp luật không mang tính trừng phạt khi gia nhập quốc tịch khác, phục vụ quân đội nước ngoài hoặc tham gia bộ máy nước khác (Điều 35).",
+                                          "Điều kiện xin thôi quốc tịch: Chấm dứt theo nguyện vọng cá nhân qua đơn xin khi đã hoàn thành nghĩa vụ quân sự, thuế, tài chính, không thi hành án dân sự và không bị truy tố hình sự (Điều 27).",
+                                          "Trường hợp chưa được thôi quốc tịch: Cá nhân còn nợ tài chính, doanh nghiệp nợ bảo hiểm lao động, đang bị tạm giữ, truy cứu hình sự, chấp hành án tù, chưa xong nghĩa vụ quân sự hoặc công tác an ninh quốc phòng.",
+                                          "Bị tước quốc tịch: Là hình phạt theo Điều 31 khi xâm hại an ninh quốc gia; tước quốc tịch gốc chỉ áp dụng ở nước ngoài, quốc tịch gia nhập áp dụng cả trong nước (ví dụ Phạm Minh Hoàng)."
                                       ],
                           "keywords":  [
 
@@ -947,7 +1040,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 40: Trình bày định nghĩa và các loại lãnh thổ trong luật quốc tế. (3 điểm)",
                           "outline":  [
-                                          "Định nghĩa: Lãnh thổ được xác định là toàn bộ Trái Đất bao gồm các bộ phận cấu thành gồm vùng đất, vùng nướ..."
+                                          "Định nghĩa lãnh thổ quốc tế học: Là toàn bộ Trái Đất gồm vùng đất, vùng nước, vùng trời, vùng lòng đất cùng khoảng không vũ trụ và về phương diện tự nhiên không tồn tại ranh giới phân chia.",
+                                          "Lãnh thổ quốc gia: Là các bộ phận thuộc chủ quyền hoàn toàn, tuyệt đối hay riêng biệt của từng quốc gia, bảo đảm toàn vẹn, bất khả xâm phạm và chịu quyền lực nhà nước với cộng đồng dân cư.",
+                                          "Lãnh thổ quốc tế: Gồm biển quốc tế, vùng trời trên đặc quyền kinh tế, vùng trời quốc tế, đáy biển quốc tế, khoảng không vũ trụ và châu Nam Cực thuộc sở hữu chung sử dụng vì hòa bình.",
+                                          "Lãnh thổ quốc gia sử dụng quốc tế: Về bản chất thuộc chủ quyền quốc gia nhưng được quốc tế hóa một phần quy chế để phục vụ lợi ích chung, gồm kênh quốc tế (Suez, Panama) và sông quốc tế.",
+                                          "Lãnh thổ hỗn hợp và đặc thù: Lãnh thổ hỗn hợp trao quyền chủ quyền, tài phán nước ven biển kèm quyền nước khác; lãnh thổ đặc thù gồm vùng nước quần đảo và eo biển quốc tế hưởng quyền quá cảnh."
                                       ],
                           "keywords":  [
                                            "Quyền tài phán",
@@ -965,9 +1062,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 41: Trình bày định nghĩa và các bộ phận cấu thành lãnh thổ quốc gia. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Định nghĩa lãnh thổ quốc gia: Là một bộ phận của Trái Đất gồm vùng đất, vùng trời, vùng nước và vùng lòng đất thuộc chủ quyền hoàn toàn, riêng biệt hoặc tuyệt đối của một quốc gia, toàn vẹn bất khả xâm phạm.",
+                                          "Vùng đất và nguyên tắc phân chia: Gồm đất liền lục địa, các đảo hoặc toàn bộ quần đảo của quốc gia quần đảo, riêng các nước giáp Bắc Cực phân chia theo hình dẻ quạt với chủ quyền hoàn toàn tuyệt đối.",
+                                          "Vùng nước và phân cấp chủ quyền: Gồm vùng nước nội địa (chủ quyền hoàn toàn đầy đủ), vùng nước biên giới như Thác Bản Giốc (chủ quyền không tuyệt đối theo thỏa thuận) cùng vùng nội thủy và lãnh hải.",
+                                          "Vùng trời và giới hạn hai chiều: Thuộc chủ quyền hoàn toàn riêng biệt, giới hạn bởi mặt cắt thẳng đứng xung quanh và biên giới trên cao theo tập quán khoảng 100 km (sai số 10 km, trên 110 km là vũ trụ).",
+                                          "Vùng trong lòng đất: Là toàn bộ phần nằm phía dưới vùng đất và vùng nước của quốc gia kéo sâu thẳng đứng xuống đến tận tâm Trái Đất, đặt dưới chủ quyền hoàn toàn và tuyệt đối."
                                       ],
                           "keywords":  [
                                            "Nội thủy",
@@ -985,9 +1084,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 42: Trình bày định nghĩa và các bộ phận cấu thành biên giới quốc gia. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Định nghĩa và cấu trúc biên giới: Là ranh giới phân định lãnh thổ quốc gia với quốc gia khác hoặc vùng quyền chủ quyền trên biển, cấu thành bởi bốn bộ phận tương ứng các phần lãnh thổ quốc gia.",
+                                          "Biên giới trên bộ (trên đất liền): Xác định trên đất liền, đảo, sông, hồ, kênh, biển nội địa thông qua điều ước quốc tế song phương, đa phương hoặc phán quyết cơ quan tài phán quốc tế khi các bên đồng ý.",
+                                          "Biên giới trên biển: Là đường ranh giới ngoài lãnh hải nhằm phân tách vùng biển thuộc chủ quyền hoàn toàn và đầy đủ của quốc gia với vùng quyền chủ quyền hoặc vùng biển chủ quyền quốc gia khác.",
+                                          "Biên giới dưới lòng đất: Xác định dựa trên biên giới trên bộ và trên biển rồi kéo thẳng xuống đến tận tâm Trái Đất theo tập quán quốc tế thừa nhận chung mà không cần ký điều ước riêng.",
+                                          "Biên giới trên không: Gồm biên giới bao quanh dựng vuông góc từ mặt đất, mặt biển lên độ cao nội luật quy định và biên giới trên cao là mặt cong song song mặt địa cầu giáp khoảng không vũ trụ."
                                       ],
                           "keywords":  [
                                            "Quyền chủ quyền"
@@ -1003,9 +1104,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 43: Trình bày định nghĩa, cách xác định và quy chế pháp lý của nội thuỷ. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Định nghĩa và phạm vi nội thủy: Theo Điều 8.1 UNCLOS là toàn bộ vùng nước nằm phía trong đường cơ sở, ranh giới trong là đường bờ biển, gồm cửa sông, cảng biển, vũng tàu, vịnh thiên nhiên và vịnh lịch sử.",
+                                          "Chủ quyền và quy chế ra vào: Quốc gia có chủ quyền hoàn toàn tuyệt đối; tàu nước ngoài ra vào phải xin phép (trừ bất khả kháng), tàu quân sự buộc xin phép trước, tàu ngầm đi nổi và treo cờ quốc tịch.",
+                                          "Ngoại lệ quyền đi qua không gây hại: Khi quốc gia áp dụng đường cơ sở thẳng từ năm 1951 biến phần biển vốn là lãnh hải cũ thành nội thủy thì tàu nước ngoài vẫn được đi qua không gây hại tại đó.",
+                                          "Miễn trừ tàu công vụ: Tàu quân sự và tàu nhà nước phi thương mại miễn trừ tài phán tuyệt đối; khi vi phạm, nước ven biển yêu cầu rời đi, đề nghị nước mang cờ xử lý, bồi thường.",
+                                          "Tài phán tàu dân sự và thương mại: Hành vi trên bờ xét xử toàn bộ; trên boong không xét xử mâu thuẫn nội bộ thủy thủ trừ bốn ngoại lệ xâm hại an ninh, người ngoài, thuyền trưởng hoặc lãnh sự yêu cầu."
                                       ],
                           "keywords":  [
                                            "Đi qua không gây hại",
@@ -1026,9 +1129,12 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 44: Trình bày định nghĩa, cách xác định và quy chế pháp lý của lãnh hải. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Định nghĩa và chiều rộng lãnh hải: Theo Điều 3 UNCLOS 1982 là vùng nước nằm ngoài và tiếp liền nội thủy, có bề rộng tối đa 12 hải lý (một hải lý bằng 1852 m) tính từ đường cơ sở.",
+                                          "Cách xác định ranh giới ngoài: Không chồng lấn thì quốc gia tự tuyên bố đủ 12 hải lý theo Điều 4; nếu chồng lấn phải thỏa thuận theo Điều 15, không vượt quá đường trung tuyến trừ thỏa thuận khác.",
+                                          "Quy chế chủ quyền và không phận: Theo Điều 2 UNCLOS, quốc gia có chủ quyền hoàn toàn và đầy đủ đối với lãnh hải, nhưng phương tiện bay không có quyền đi qua không gây hại tại vùng trời phía trên.",
+                                          "Quyền đi qua không gây hại: Điều 17 cho tàu mọi quốc gia đi liên tục, nhanh chóng, tàu ngầm nổi và tránh 12 hành vi gây hại; Luật Biển Việt Nam 2012 đòi tàu quân sự thông báo 48 giờ vẫn hợp lệ.",
+                                          "Tài phán hình sự lãnh hải: Tàu quân sự miễn trừ tuyệt đối; tàu từ nội thủy ra xử như nội thủy; tàu đi dọc chỉ tài phán trong bốn trường hợp như phá trật tự, ma túy hoặc có yêu cầu.",
+                                          "Giới hạn tài phán từ ngoài vào và dân sự: Không được bắt giữ tàu từ biển ngoài vào vì tội xảy ra trước khi vào lãnh hải; với tàu chỉ đi ngang qua không được bắt dừng để thực hiện tài phán dân sự."
                                       ],
                           "keywords":  [
                                            "Hiến chương Liên Hợp Quốc",
@@ -1049,7 +1155,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 45: Trình bày định nghĩa và cách xác định vùng tiếp giáp lãnh hải và vùng đặc quyền kinh tế. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Định nghĩa • Cách xác định"
+                                          "Định nghĩa vùng tiếp giáp lãnh hải: Là vùng biển nằm phía ngoài và tiếp liền lãnh hải, nơi quốc gia ven biển thực hiện các thẩm quyền riêng biệt và hạn chế về thuế, hải quan, y tế và nhập cư.",
+                                          "Cách xác định vùng tiếp giáp lãnh hải: Ranh giới trong là đường biên giới quốc gia trên biển (ranh giới ngoài của lãnh hải), còn ranh giới ngoài cách điểm gần nhất của đường cơ sở không quá 24 hải lý.",
+                                          "Định nghĩa vùng đặc quyền kinh tế: Là vùng biển nằm phía ngoài và tiếp liền lãnh hải đặt dưới chế độ pháp lý riêng của UNCLOS 1982, dung hòa quyền chủ quyền, tài phán nước ven biển và tự do nước khác.",
+                                          "Cách xác định vùng đặc quyền kinh tế: Ranh giới trong là đường biên giới quốc gia trên biển, còn ranh giới ngoài là đường nối các điểm cách điểm gần nhất của đường cơ sở một khoảng không quá 200 hải lý.",
+                                          "Quy chế pháp lý kép của tiếp giáp: Do nằm trọn trong phạm vi 200 hải lý của vùng đặc quyền kinh tế, vùng tiếp giáp lãnh hải mang đồng thời quy chế cả hai vùng nên được gọi là vùng có quy chế kép."
                                       ],
                           "keywords":  [
                                            "Công ước Luật Biển năm 1982",
@@ -1070,7 +1180,12 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 46: Trình bày định nghĩa và cách xác định thềm lục địa theo quy định của Công ước Luật Biển năm 1982. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Quy chế pháp lí"
+                                          "Định nghĩa và tính chất vốn có: Thềm lục địa là phần đáy biển kéo dài tự nhiên của đất liền gồm thềm, dốc, bờ lục địa, thuộc quyền chủ quyền vốn có của quốc gia ven biển mà không cần tuyên bố.",
+                                          "Tiêu chuẩn xác định thông thường: UNCLOS áp dụng tiêu chuẩn địa chất kéo dài tự nhiên hoặc tiêu chuẩn khoảng cách 200 hải lý; khi rìa lục địa không quá 200 hải lý thì ranh giới ngoài ấn định đến 200 hải lý.",
+                                          "Thềm lục địa mở rộng: Khi rìa lục địa vượt 200 hải lý, lấy mốc chân dốc lục địa để nối điểm cách tối đa 60 hải lý hoặc bề dày đá trầm tích tối thiểu 1% khoảng cách.",
+                                          "Giới hạn tối đa và CLCS: Ranh giới mở rộng không quá 350 hải lý từ đường cơ sở hoặc 100 hải lý từ đường đẳng sâu 2500 m và phải nộp báo cáo lên CLCS khuyến nghị.",
+                                          "Quyền và nghĩa vụ ven biển: Đặc quyền khai thác tài nguyên không chia sẻ phần dư, cấp phép khoan, thỏa thuận ống dẫn ngầm và phải đóng góp khi khai thác tài nguyên phi sinh vật ngoài 200 hải lý.",
+                                          "Quyền nước khác và bản chất: Nước khác tự do hàng hải, hàng không, đặt dây cáp; đặc quyền kinh tế quản lý cột nước theo tự do biển cả, còn thềm lục địa quản lý đáy theo đất thống trị biển."
                                       ],
                           "keywords":  [
                                            "Công ước Luật Biển năm 1982",
@@ -1090,9 +1205,12 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 47: Trình bày định nghĩa và quy chế pháp lý của biển quốc tế theo quy định của Công ước Luật Biển năm 1982. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Định nghĩa và ranh giới biển quốc tế: Bao gồm toàn bộ phần biển không thuộc đặc quyền kinh tế, lãnh hải, nội thủy hay vùng nước quần đảo nào; ranh giới trong là ranh giới ngoài đặc quyền kinh tế hoặc lãnh hải.",
+                                          "Hòa bình và sáu quyền tự do: Không thuộc chủ quyền nước nào, cấm căn cứ quân sự; mọi quốc gia kể cả không biển được tự do hàng hải, hàng không, đặt cáp ống, đảo nhân tạo, đánh bắt, nghiên cứu.",
+                                          "Luật cờ tàu và tình huống Saiga: Tàu chỉ chịu tài phán nước mang cờ, tàu quân sự miễn trừ tuyệt đối; nếu tàu không quốc tịch như giả định vụ Saiga thì xét nước thủy thủ nạn nhân rồi chủ tàu.",
+                                          "Sáu ngoại lệ khám xét trên biển cả: Tàu chiến được khám xét, bắt giữ tàu không quốc tịch, phát sóng trái phép, buôn ma túy, buôn nô lệ, cướp biển hoặc thực chất cùng quốc tịch tàu khám xét.",
+                                          "Điều kiện thực hiện quyền truy đuổi: Theo Điều 111 UNCLOS, tàu quân sự hoặc nhà nước truy đuổi liên tục không gián đoạn (tạm dừng tiếp nhiên liệu vẫn tính liên tục) từ vùng chủ quyền hoặc quyền chủ quyền ra biển cả.",
+                                          "Chấm dứt truy đuổi và vũ lực: Truy đuổi chấm dứt khi tàu vi phạm vào lãnh hải nước khác (vẫn đuổi trong đặc quyền kinh tế nước khác), được dùng vũ khí bắt giữ nhưng cấm bắn chìm trừ tự vệ."
                                       ],
                           "keywords":  [
                                            "Công ước Luật Biển năm 1982",
@@ -1113,9 +1231,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 48: Phân tích quy chế pháp lý của lãnh hải theo quy định của Công ước Luật Biển năm 1982. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Tính chất chủ quyền: Theo Điều 2 UNCLOS 1982, quốc gia ven biển có chủ quyền hoàn toàn và đầy đủ đối với lãnh hải, vùng trời bên trên, đáy biển và lòng đất dưới đáy biển, nhưng không tuyệt đối như nội thủy.",
+                                          "Quyền đi qua không gây hại: Theo Điều 17 UNCLOS 1982, tàu thuyền mọi quốc gia được đi qua liên tục, nhanh chóng mà không cần xin phép; tàu ngầm phải đi nổi, treo cờ, còn phương tiện bay không hưởng quyền này.",
+                                          "Nghĩa vụ không gây hại: Tàu nước ngoài không được đe dọa vũ lực, diễn tập vũ khí, thu thập tình báo, phóng phương tiện bay hay quân sự, đánh bắt hải sản, nghiên cứu đo đạc hoặc gây ô nhiễm cố ý nghiêm trọng.",
+                                          "Quyền tài phán hình sự: Tàu quân sự, tàu nhà nước phi thương mại được miễn trừ tuyệt đối; tàu dân sự từ nội thủy ra bị tài phán như nội thủy, đi dọc lãnh hải chỉ chịu tài phán trong bốn trường hợp.",
+                                          "Quyền tài phán dân sự: Quốc gia ven biển không được bắt tàu đi ngang qua dừng lại để tài phán dân sự trừ khi đang đậu hoặc từ nội thủy ra; lãnh hải cũ nhập nội thủy vẫn giữ quyền đi qua."
                                       ],
                           "keywords":  [
                                            "Hiến chương Liên Hợp Quốc",
@@ -1136,9 +1256,10 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 49: Phân tích quy chế pháp lý của vùng tiếp giáp lãnh hải theo quy định của Công ước Luật Biển năm 1982. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Vị trí và giới hạn: Vùng tiếp giáp lãnh hải nằm phía ngoài và tiếp liền lãnh hải, rộng không quá 24 hải lý tính từ đường cơ sở, với ranh giới trong là đường biên giới quốc gia trên biển.",
+                                          "Quy chế pháp lý kép: Do nằm trọn bên trong vùng đặc quyền kinh tế rộng 200 hải lý, vùng tiếp giáp lãnh hải chịu sự điều chỉnh đồng thời của quy chế vùng tiếp giáp lãnh hải và vùng đặc quyền kinh tế.",
+                                          "Thẩm quyền của quốc gia ven biển: Quốc gia ven biển được ngăn ngừa và trừng trị vi phạm trong bốn lĩnh vực hải quan, thuế khóa, y tế, nhập cư, đồng thời có đặc quyền đối với hiện vật lịch sử, khảo cổ.",
+                                          "Quyền của các quốc gia khác: Tại vùng tiếp giáp lãnh hải, các quốc gia khác được hưởng ba quyền tự do cơ bản gồm tự do hàng hải, tự do hàng không và tự do đặt dây cáp, ống dẫn ngầm."
                                       ],
                           "keywords":  [
                                            "Công ước Luật Biển năm 1982",
@@ -1158,7 +1279,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 50: Phân tích quy chế pháp lý của vùng đặc quyền kinh tế theo quy định của Công ước Luật Biển năm 1982. (3 điểm)",
                           "outline":  [
-                                          "Lưu ý:"
+                                          "Vị trí và chế độ riêng: Vùng đặc quyền kinh tế nằm phía ngoài và tiếp liền lãnh hải, rộng không quá 200 hải lý tính từ đường cơ sở, đặt dưới chế độ pháp lý riêng biệt quy định tại Phần V UNCLOS 1982.",
+                                          "Quyền chủ quyền về tài nguyên: Theo Điều 56 UNCLOS, quốc gia ven biển thăm dò, khai thác, bảo tồn, quản lý tài nguyên sinh vật và phi sinh vật; nếu không khai thác hết lượng cá phải chia sẻ phần dư.",
+                                          "Chế tài và quyền tài phán: Tàu nước ngoài đánh cá phải xin phép nhưng chế tài không gồm phạt giam hoặc hình phạt thân thể nếu thiếu thỏa thuận; quốc gia ven biển tài phán đảo nhân tạo, nghiên cứu khoa học, môi trường.",
+                                          "Xử lý ô nhiễm từ tàu thuyền: Theo khoản 3 Điều 220 UNCLOS, khi có bằng chứng rõ ràng về nguy cơ thiệt hại nghiêm trọng, quốc gia ven biển có quyền khám xét tàu và bắt giữ nếu gây thiệt hại lớn.",
+                                          "Quyền của các quốc gia khác: Các quốc gia khác được hưởng tự do hàng hải, hàng không, lắp đặt dây cáp và ống dẫn ngầm, sử dụng biển hợp pháp khác và khai thác lượng hải sản còn dư qua thỏa thuận."
                                       ],
                           "keywords":  [
                                            "Công ước Luật Biển năm 1982",
@@ -1179,7 +1304,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 51: Phân tích quy chế pháp lý của thềm lục địa theo quy định của Công ước Luật Biển năm 1982. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Quốc gia ven biển"
+                                          "Đặc quyền thăm dò khai thác: Quốc gia ven biển có quyền chủ quyền mang tính đặc quyền đối với tài nguyên thiên nhiên thềm lục địa; nếu không khai thác hoặc khai thác dư cũng không phải chia sẻ cho nước khác.",
+                                          "Quyền tài phán và điều chỉnh: Quốc gia ven biển có đặc quyền cho phép, điều chỉnh mọi hoạt động khoan, thỏa thuận tuyến đặt ống dẫn ngầm, bảo vệ môi trường biển và xây dựng, sử dụng đảo nhân tạo, công trình.",
+                                          "Đóng góp ngoài 200 hải lý: Khi khai thác tài nguyên không sinh vật tại thềm lục địa nằm bên ngoài 200 hải lý tính từ đường cơ sở, quốc gia ven biển phải nộp đóng góp cho Cơ quan quyền lực đáy đại dương.",
+                                          "Nghĩa vụ tôn trọng vùng phía trên: Việc thực hiện quyền đối với thềm lục địa không được đụng chạm chế độ pháp lý vùng nước, vùng trời phía trên hay gây thiệt hại đến hàng hải và quyền tự do khác.",
+                                          "Quyền của các quốc gia khác: Các quốc gia khác được tự do hàng hải, hàng không, đặt dây cáp ống dẫn ngầm theo thỏa thuận tuyến đường, cùng quyền tự do đánh cá, nghiên cứu khoa học ngoài 200 hải lý."
                                       ],
                           "keywords":  [
                                            "Công ước Luật Biển năm 1982",
@@ -1198,9 +1327,12 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 52: Phân tích quy chế pháp lý của biển quốc tế theo quy định của Công ước Luật Biển năm 1982. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Phạm vi và bản chất hòa bình: Biển quốc tế nằm ngoài nội thủy, lãnh hải, vùng đặc quyền kinh tế và vùng nước quần đảo; không thuộc chủ quyền quốc gia nào và chỉ dùng vì mục đích hòa bình.",
+                                          "Sáu quyền tự do biển cả: Mọi quốc gia có biển hay không có biển đều hưởng tự do hàng hải, hàng không, đặt dây cáp ống dẫn ngầm, xây đảo nhân tạo, đánh bắt hải sản và nghiên cứu khoa học.",
+                                          "Nguyên tắc luật cờ tàu: Tàu thuyền trên biển quốc tế có địa vị ngang nhau và chỉ chịu quyền tài phán của nước mà tàu mang cờ; tàu quân sự và tàu nhà nước hưởng miễn trừ tài phán hoàn toàn.",
+                                          "Ngoại lệ khám xét, bắt giữ: Tàu chiến mọi quốc gia được khám xét, bắt giữ tàu nếu đủ căn cứ về tàu không quốc tịch, phát sóng trái phép, buôn ma túy, buôn nô lệ, cướp biển hoặc giả cờ.",
+                                          "Quyền truy đuổi theo Điều 111: Tàu chiến, máy bay quân sự hoặc phương tiện nhà nước được truy đuổi liên tục tàu vi phạm bắt đầu từ vùng thuộc chủ quyền hoặc quyền chủ quyền, không bắn chìm trừ tự vệ.",
+                                          "Chấm dứt quyền truy đuổi: Việc truy đuổi không được gián đoạn tự ý (trừ tạm dừng tiếp nhiên liệu) và chỉ chấm dứt khi tàu vi phạm đi vào lãnh hải thuộc chủ quyền của một quốc gia khác."
                                       ],
                           "keywords":  [
                                            "Công ước Luật Biển năm 1982",
@@ -1221,7 +1353,11 @@
                           "type":  "So sánh",
                           "title":  "Câu 53: Phân tích điểm giống và khác nhau trong quy chế pháp lý của nội thuỷ và lãnh hải. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Giống • Tính chất chủ quyền • Quy chế ra vào"
+                                          "Điểm giống về bản chất: Nội thủy và lãnh hải đều xác định từ đường cơ sở, nằm trong biên giới quốc gia trên biển, thuộc chủ quyền quốc gia và tàu quân sự, tàu nhà nước phi thương mại miễn trừ tuyệt đối.",
+                                          "Khác về tính chất chủ quyền: Tại nội thủy quốc gia ven biển nắm chủ quyền hoàn toàn và tuyệt đối như trên đất liền, còn tại lãnh hải chủ quyền mang tính hoàn toàn và đầy đủ do có quyền đi qua.",
+                                          "Khác về quy chế ra vào: Tàu nước ngoài vào nội thủy luôn phải xin phép trừ trường hợp đặc biệt, còn trong lãnh hải được quyền đi qua không gây hại liên tục, nhanh chóng mà không cần xin phép trước.",
+                                          "Khác về tài phán trong nội thủy: Quốc gia ven biển thực hiện tài phán toàn diện như trên đất liền đối với tàu dân sự, thương mại ở nội thủy hoặc có thể trao trả quyền xử lý cho nước tàu mang cờ.",
+                                          "Khác về tài phán tại lãnh hải: Tàu đi từ nội thủy ra bị tài phán như nội thủy, tàu đi dọc lãnh hải chỉ chịu tài phán hình sự trong bốn trường hợp, tàu từ ngoài vào không bị bắt vì tội trước đó."
                                       ],
                           "keywords":  [
                                            "Đi qua không gây hại",
@@ -1242,7 +1378,11 @@
                           "type":  "So sánh",
                           "title":  "Câu 54: Phân tích điểm giống và khác nhau trong quy chế pháp lý của vùng đặc quyền kinh tế và thềm lục địa theo quy định của Công ước Luật Biển năm 1982. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Giống • Khái niệm • Bản chất pháp lí • Ranh giới và cách xác định • Quốc gia ven biển"
+                                          "Điểm giống về quyền hạn: Cả hai đều nằm ngoài biên giới quốc gia trên biển, có quyền chủ quyền về tài nguyên và quyền tài phán về đảo nhân tạo, nghiên cứu, môi trường; nước khác tự do hàng hải.",
+                                          "Khác về khái niệm và phạm vi: Vùng đặc quyền kinh tế rộng không quá 200 hải lý tính từ đường cơ sở gắn với quản lý vùng nước, còn thềm lục địa gồm đáy biển và lòng đất kéo dài tự nhiên.",
+                                          "Khác về bản chất hình thành: Vùng đặc quyền kinh tế phải có tuyên bố đơn phương hoặc thỏa thuận mới hình thành, còn thềm lục địa tồn tại đương nhiên theo khoản 3 Điều 77 UNCLOS không cần yêu sách.",
+                                          "Khác về chia sẻ tài nguyên dư: Quốc gia ven biển phải ấn định sản lượng và chia sẻ lượng cá còn dư tại vùng đặc quyền kinh tế, nhưng hoàn toàn không có nghĩa vụ chia sẻ tài nguyên thềm lục địa.",
+                                          "Khác về đóng góp và đặt ống: Khai thác tài nguyên phi sinh vật thềm lục địa ngoài 200 hải lý phải nộp đóng góp cho Cơ quan đáy đại dương; đặt ống dẫn ngầm phải thỏa thuận và khoan phải xin phép."
                                       ],
                           "keywords":  [
                                            "Công ước Luật Biển năm 1982",
@@ -1263,9 +1403,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 55: Phân tích các bước xác định biên giới quốc gia trên bộ. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Nguyên tắc xác định biên giới: Biên giới trên bộ phân định đất liền, đảo, sông, hồ trên cơ sở thỏa thuận bình đẳng, tôn trọng chủ quyền giữa các quốc gia có chung biên giới qua điều ước quốc tế.",
+                                          "Bước một hoạch định biên giới: Các bên lập Ủy ban liên hợp đàm phán ký điều ước quốc tế xác định phương hướng, vị trí, tính chất đường biên; về mặt pháp lý, biên giới thực chất tạo ra ở bước này.",
+                                          "Hình thức hoạch định đường biên: Các quốc gia có thể chọn biên giới tự nhiên (đỉnh núi, phân thủy, trung tuyến, Thalweg), biên giới nhân tạo (kinh vĩ tuyến, hình học) hoặc kế thừa ranh giới theo Uti Possidetis.",
+                                          "Bước hai phân giới thực địa: Các bên kiểm tra, đối chiếu ngoài thực địa nhằm bảo đảm đường biên giới quy định trong điều ước quốc tế trên bản đồ trùng khớp với thực tế, đàm phán xử lý sai lệch.",
+                                          "Bước ba cắm mốc quốc giới: Ủy ban liên hiệp đặt cột mốc tại cửa khẩu, điểm chuyển hướng trọng yếu theo phương pháp cuốn chiếu hoặc sau phân giới toàn tuyến, rồi lập bản đồ biên giới kèm hiệp định."
                                       ],
                           "keywords":  [
                                            "Phê chuẩn",
@@ -1282,7 +1424,11 @@
                           "type":  "So sánh",
                           "title":  "Câu 56: Phân tích điểm giống và khác nhau trong cách xác định biên giới quốc gia trên bộ và trên biển. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Định nghĩa • Chức năng • Cơ sở thiết lập • Cách xác định • Dấu hiệu nhận biết • Quy chế pháp lý"
+                                          "Điểm giống về vai trò pháp lý: Cả hai đều giới hạn không gian quyền lực tối cao của quốc gia đối với đất, biển, vùng trời, lòng đất, mang tính ổn định bất khả xâm phạm và lấy thỏa thuận làm trọng.",
+                                          "Khác về khái niệm và chức năng: Biên giới trên bộ phân định vùng đất chủ quyền giữa hai nước giáp ranh, còn biên giới trên biển là ranh giới ngoài lãnh hải phân định với vùng quyền chủ quyền hoặc nước khác.",
+                                          "Khác về cơ sở thiết lập: Biên giới trên bộ luôn thiết lập qua điều ước quốc tế giữa các nước tiếp giáp, còn biên giới trên biển do quốc gia tự lập bằng tọa độ công khai hoặc thỏa thuận khi chồng lấn.",
+                                          "Khác về cách thức và nhận biết: Biên giới trên bộ xác định theo địa hình, ranh giới sẵn có hoặc kinh vĩ tuyến qua ba bước kèm cột mốc, còn biên giới trên biển chỉ thể hiện bằng tọa độ bản đồ.",
+                                          "Khác về quy chế pháp lý: Biên giới trên bộ giới hạn chủ quyền hoàn toàn tuyệt đối nên qua lại phải xin phép kiểm soát, còn biên giới trên biển giới hạn chủ quyền hoàn toàn đầy đủ cho phép đi qua."
                                       ],
                           "keywords":  [
                                            "Nội thủy",
@@ -1301,7 +1447,11 @@
                           "type":  "So sánh",
                           "title":  "Câu 57: Phân tích phương pháp xác định đường cơ sở thẳng, ưu điểm, hạn chế so với phương pháp đường cơ sở thông thường. (3 điểm)",
                           "outline":  [
-                                          "LƯU Ý: Sử dụng phương pháp đường cơ sở thẳng dẫn đến việc sáp nhập những vùng biển trước kia là 01 bộ phận ..."
+                                          "Khái niệm và điều kiện bờ biển: Đường cơ sở thẳng nối các điểm nhô ra nhất ở ngấn nước thủy triều thấp nhất, áp dụng khi bờ biển khoét sâu lồi lõm, có chuỗi đảo sát bờ hoặc bất thường.",
+                                          "Tiêu chuẩn kỹ thuật xác lập: Tuyến đường không đi quá xa hướng chung bờ biển, vùng nước bên trong gắn chặt đất liền, không tách lãnh hải nước khác khỏi biển cả và tránh bãi cạn thiếu đèn biển.",
+                                          "Hệ quả pháp lý đặc thù: Quốc gia được kết hợp phương pháp, tính đến lợi ích kinh tế lâu dài; vùng lãnh hải cũ nhập vào nội thủy vẫn bảo đảm giữ nguyên quyền đi qua không gây hại.",
+                                          "Ưu điểm so với đường thông thường: Phương pháp này khắc phục hạn chế của đường cơ sở thông thường tại bờ biển khúc khuỷu, nhiều đảo ven bờ và giúp mở rộng diện tích nội thủy cùng các vùng biển.",
+                                          "Hạn chế so với đường thông thường: Do UNCLOS không giải thích chi tiết thuật ngữ kỹ thuật, quốc gia ven biển dễ tự diễn giải để vạch đường cơ sở quá rộng, tạo nguy cơ phát sinh tranh chấp biển."
                                       ],
                           "keywords":  [
                                            "Công ước Luật Biển năm 1982",
@@ -1322,9 +1472,10 @@
                           "type":  "So sánh",
                           "title":  "Câu 58: Phân tích phương pháp xác định đường cơ sở thông thường, ưu điểm, hạn chế so với phương pháp đường cơ sở thẳng. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Khái niệm theo Điều 5 UNCLOS: Đường cơ sở thông thường dùng tính chiều rộng lãnh hải là ngấn nước thủy triều xuống thấp nhất dọc bờ biển, thể hiện trên hải đồ tỷ lệ lớn được quốc gia công nhận.",
+                                          "Điều kiện địa hình áp dụng: Phương pháp này áp dụng ở những khu vực bờ biển bằng phẳng, ít lồi lõm, có biên độ thủy triều rõ ràng để xác định giao tuyến giữa bờ biển và mực nước rút thấp nhất.",
+                                          "Ưu điểm so với đường cơ sở thẳng: Cách vạch đường cơ sở thông thường phản ánh tương đối chính xác hình thái tự nhiên của bờ biển và góp phần hạn chế tình trạng quốc gia mở rộng thái quá các vùng biển.",
+                                          "Hạn chế so với đường cơ sở thẳng: Phương pháp này khó áp dụng ở bờ biển khúc khuỷu hoặc nhiều đảo ven bờ, đồng thời độ chính xác dễ bị ảnh hưởng nếu quốc gia tự công bố tọa độ thiếu trung thực."
                                       ],
                           "keywords":  [
                                            "Đường cơ sở thẳng",
@@ -1343,7 +1494,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 59: Phân tích các phương thức xác lập chủ quyền quốc gia đối với lãnh thổ. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Chiếm cứ hữu hiệu"
+                                          "Chiếm cứ hữu hiệu hợp pháp: Chủ thể luật quốc tế xác lập quyền lực thực sự trên lãnh thổ vô chủ hoặc bị bỏ rơi bằng định cư, quản lý hành chính liên tục, hòa bình không tranh chấp như Hoàng Sa, Trường Sa.",
+                                          "Chuyển nhượng lãnh thổ hợp pháp: Quốc gia chuyển giao hòa bình danh nghĩa chủ quyền qua thỏa thuận mua bán, trao đổi dựa trên tự nguyện, tôn trọng chủ quyền, dân tộc tự quyết như Nga nhượng Alaska cho Mỹ.",
+                                          "Thụ đắc do tác động tự nhiên: Quốc gia được mở rộng phạm vi lãnh thổ thông qua bồi đắp tự nhiên vào lãnh thổ chính hoặc đảo mới xuất hiện trong biên giới, như đảo núi lửa tại lãnh hải Nhật Bản.",
+                                          "Phương thức bất hợp pháp bị bác bỏ: Hành vi chinh phạt, xâm lược dùng vũ lực sáp nhập lãnh thổ bị cấm hoàn toàn vì trái nguyên tắc cấm dùng vũ lực và toàn vẹn lãnh thổ, như việc chiếm Hoàng Sa 1974.",
+                                          "Ý nghĩa pháp lý của phản đối: Theo thông lệ quốc tế, thái độ im lặng đồng nghĩa không phản đối nên việc Việt Nam liên tục lên tiếng phản đối nhằm ngăn chặn hành vi chiếm đóng tạo danh nghĩa hợp pháp."
                                       ],
                           "keywords":  [
                                            "Lãnh hải",
@@ -1360,9 +1515,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 60: Trình bày định nghĩa và chức năng của cơ quan đại diện ngoại giao. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Định nghĩa cơ quan đại diện: Cơ quan đại diện ngoại giao do nhà nước thành lập theo thỏa thuận giữa các quốc gia hữu quan để thực hiện quan hệ ngoại giao với nước sở tại và cơ quan đại diện khác.",
+                                          "Chức năng đại diện và bảo hộ: Cơ quan đại diện cho nước cử đi tại nước nhận đại diện, đồng thời bảo vệ quyền lợi hợp pháp của nhà nước và công dân nước mình trong phạm vi luật quốc tế cho phép.",
+                                          "Chức năng đàm phán và thông tin: Cơ quan trực tiếp đàm phán với chính phủ nước tiếp nhận, đồng thời tìm hiểu tình hình phát triển nước sở tại bằng phương thức hợp pháp để báo cáo về nước cử đi.",
+                                          "Chức năng thúc đẩy hợp tác: Cơ quan có nhiệm vụ thúc đẩy và phát triển quan hệ hữu nghị hợp tác toàn diện về kinh tế, văn hóa, khoa học giữa nước cử và nước tiếp nhận đại diện.",
+                                          "Kiêm nhiệm chức năng lãnh sự: Theo Điều 3 Công ước Viên 1961 và Luật Cơ quan đại diện Việt Nam 2009, ngoài các nhiệm vụ ngoại giao chính, cơ quan còn có thể thực hiện chức năng lãnh sự."
                                       ],
                           "keywords":  [
 
@@ -1378,9 +1535,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 61: Trình bày định nghĩa và chức năng của cơ quan lãnh sự. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Định nghĩa và phạm vi quan hệ: Cơ quan lãnh sự đặt tại khu vực lãnh thổ nhất định của nước tiếp nhận theo thỏa thuận để thực hiện chức năng lãnh sự và chỉ quan hệ trực tiếp với chính quyền địa phương.",
+                                          "Quan hệ với chính quyền trung ương: Khi làm việc với chính quyền trung ương hoặc địa phương ngoài khu vực lãnh sự, cơ quan phải thông qua cơ quan đại diện ngoại giao nước mình và được nước tiếp nhận đồng ý.",
+                                          "Chức năng hành chính và bảo hộ: Theo Điều 5 Công ước Viên 1963, cơ quan bảo vệ công dân, pháp nhân kể cả thừa kế, cấp hộ chiếu, thị thực, công chứng giấy tờ, đăng ký hộ tịch và cứu trợ công dân.",
+                                          "Chức năng tố tụng, thông tin, giám sát: Cơ quan hỗ trợ đại diện công dân trong tố tụng, chuyển giao tài liệu tư pháp, tìm hiểu tình hình hợp pháp và giám sát tàu thủy, máy bay mang quốc tịch nước cử.",
+                                          "Mở rộng chức năng theo thỏa thuận: Khi hai nước chưa có quan hệ ngoại giao hoặc được các bên đồng ý, cơ quan lãnh sự có thể kiêm một số chức năng ngoại giao hoặc phục vụ lãnh sự cho nước thứ ba."
                                       ],
                           "keywords":  [
                                            "Công ước Viên 1963"
@@ -1396,9 +1555,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 62: Trình bày nội dung quyền ưu đãi và miễn trừ dành cho cơ quan đại diện ngoại giao. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Bất khả xâm phạm trụ sở, tài sản: Theo Công ước Viên 1961, nước tiếp nhận không được vào trụ sở nếu thiếu sự đồng ý của người đứng đầu; trụ sở, đồ đạc, tài sản, phương tiện không bị lục soát, tịch thu.",
+                                          "Nghĩa vụ bảo vệ của nước sở tại: Chính quyền nước tiếp nhận có nghĩa vụ áp dụng mọi biện pháp thích hợp nhằm ngăn chặn hành vi xâm nhập trái phép hoặc làm hư hại trụ sở cơ quan đại diện ngoại giao.",
+                                          "Bất khả xâm phạm hồ sơ, thư tín: Hồ sơ lưu trữ và tài liệu ngoại giao được bảo vệ bất khả xâm phạm mọi lúc, mọi nơi; túi ngoại giao chỉ chứa đồ dùng chính thức nên tuyệt đối không bị mở hay giữ.",
+                                          "Miễn thuế và tự do liên lạc: Cơ quan được miễn thuế, lệ phí trụ sở trừ thuế gián thu cộng vào giá hàng hóa và phí dịch vụ cụ thể; được dùng giao thông viên và điện mật mã để liên lạc.",
+                                          "Quyền ưu đãi có đi có lại: Cơ quan đại diện ngoại giao được treo quốc huy, quốc kỳ ở trụ sở theo tập quán, ưu tiên chỗ ngồi danh dự, cử hành lễ nghi và nhận ấn phẩm không bị kiểm tra."
                                       ],
                           "keywords":  [
 
@@ -1414,9 +1575,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 63: Trình bày nội dung quyền ưu đãi và miễn trừ dành cho cơ quan lãnh sự. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Bất khả xâm phạm trụ sở: Nước tiếp nhận không được vào trụ sở lãnh sự nếu thiếu đồng ý của người đứng đầu, trừ trường hợp hỏa hoạn hay thiên tai cấp thiết được suy đoán đã đồng ý.",
+                                          "Miễn thuế trụ sở và nhà ở: Trụ sở cơ quan lãnh sự và nhà ở người đứng đầu là viên chức chuyên nghiệp được miễn mọi thuế, lệ phí nhà nước và địa phương, trừ khoản tiền trả cho công việc phục vụ.",
+                                          "Hồ sơ và quyền tự do đi lại: Hồ sơ lưu trữ và tài liệu lãnh sự bất khả xâm phạm mọi lúc, mọi nơi; thành viên lãnh sự tự do đi lại trừ khu vực cấm an ninh quốc phòng.",
+                                          "Tự do thông tin liên lạc: Cơ quan lãnh sự được dùng giao thông viên, túi ngoại giao hoặc lãnh sự và điện mật mã chính thức, nhưng đặt và dùng máy vô tuyến phát tín hiệu phải được nước tiếp nhận đồng ý.",
+                                          "Thư từ và túi lãnh sự: Thư từ chính thức bất khả xâm phạm; túi lãnh sự không bị mở hay giữ trừ khi có lý do chính đáng nghi chứa đồ khác thì yêu cầu mở trước mặt."
                                       ],
                           "keywords":  [
 
@@ -1432,7 +1595,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 64: Trình bày nội dung quyền ưu đãi và miễn trừ dành cho viên chức ngoại giao. (3 điểm)",
                           "outline":  [
-                                          "LƯU Ý: Những quyền ưu đãi và miễn trừ trên cũng được dành cho các thành viên trong gia đình viên chức ngoại..."
+                                          "Bất khả xâm phạm thân thể, nơi ở: Viên chức ngoại giao không thể bị bắt hay giam giữ dưới mọi hình thức; nơi ở, tài liệu, thư tín, tài sản, xe cộ và hòm thư bất khả xâm phạm.",
+                                          "Miễn trừ hình sự và hành chính: Viên chức ngoại giao được miễn trừ xét xử hình sự và xử lý hành chính tuyệt đối; nếu vi phạm pháp luật, nước sở tại có quyền yêu cầu nước cử đi triệu hồi họ về nước.",
+                                          "Miễn trừ dân sự và ngoại lệ: Viên chức được miễn trừ dân sự trừ ba vụ kiện về bất động sản sở hữu riêng tại nước sở tại, thừa kế cá nhân và nghề tự do, thương mại.",
+                                          "Miễn thuế và kiểm tra hải quan: Viên chức được miễn thuế trừ thuế bất động sản riêng và phí dịch vụ; hành lý miễn kiểm tra trừ khi chứa hàng cấm hoặc đồ ngoài công vụ, cá nhân.",
+                                          "Áp dụng cho thành viên gia đình: Quyền tự do đi lại trừ vùng cấm an ninh và các quyền ưu đãi, miễn trừ trên cũng dành cho thành viên gia đình viên chức nếu không mang quốc tịch sở tại."
                                       ],
                           "keywords":  [
 
@@ -1448,9 +1615,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 65: Trình bày nội dung quyền ưu đãi và miễn trừ dành cho viên chức lãnh sự. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Bất khả xâm phạm thân thể tương đối: Viên chức lãnh sự không bị bắt tạm giam trừ khi phạm tội nghiêm trọng theo quyết định tư pháp hoặc thi hành án có hiệu lực và phải báo ngay người đứng đầu.",
+                                          "Nghĩa vụ làm chứng giới hạn: Viên chức lãnh sự phải đến tòa làm nhân chứng khi được triệu tập, nhưng được từ chối khai về chức năng lãnh sự, tài liệu cơ quan hoặc giải thích pháp luật nước cử.",
+                                          "Miễn trừ xét xử và ngoại lệ: Viên chức, nhân viên lãnh sự chỉ miễn trừ tư pháp, hành chính khi thi hành công vụ, trừ kiện hợp đồng không rõ danh nghĩa nước cử và kiện tai nạn giao thông.",
+                                          "Quyền miễn thuế và lệ phí: Viên chức, nhân viên lãnh sự và gia đình được miễn thuế nhân thân, tài sản trừ phí dịch vụ cụ thể; nhân viên phục vụ được miễn thuế đối với tiền công phục vụ tại cơ quan.",
+                                          "Miễn thuế quan và kiểm tra hải quan: Viên chức lãnh sự và gia đình cùng hộ được miễn thuế quan, kiểm tra hành lý cá nhân, trừ khi chứa hàng cấm xuất nhập khẩu, phòng dịch hoặc đồ khác."
                                       ],
                           "keywords":  [
 
@@ -1466,7 +1635,11 @@
                           "type":  "So sánh",
                           "title":  "Câu 66: Phân tích điểm giống và khác nhau giữa cơ quan đại diện ngoại giao và cơ quan lãnh sự. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Số lượng cơ quan • Tính chất của hoạt động chức năng • Phạm vi của hoạt động chức năng • Quan hệ với chính quyền nước sở tại"
+                                          "Điểm giống về bản chất cơ quan: Cả cơ quan đại diện ngoại giao và cơ quan lãnh sự đều là cơ quan đối ngoại do nhà nước thành lập ở nước ngoài nhằm thực hiện công việc đối nội, đối ngoại của quốc gia.",
+                                          "Khác về trụ sở và số lượng: Mỗi nước chỉ lập một cơ quan đại diện ngoại giao thường tại thủ đô phụ trách toàn lãnh thổ, còn có thể lập nhiều cơ quan lãnh sự tại các tỉnh thành phụ trách từng khu vực.",
+                                          "Khác về tính chất hoạt động: Hoạt động của cơ quan đại diện ngoại giao mang tính chất chính trị kết hợp pháp lý, trong khi hoạt động của cơ quan lãnh sự chủ yếu mang tính chất hành chính kết hợp pháp lý.",
+                                          "Khác về phạm vi chức năng: Cơ quan ngoại giao thực hiện chức năng đại diện bao trùm mọi lĩnh vực, còn cơ quan lãnh sự chủ yếu chứng thực, cấp thị thực, bảo hộ công dân trừ khi kiêm nhiệm.",
+                                          "Khác về quan hệ chính quyền: Cơ quan đại diện ngoại giao quan hệ trực tiếp với chính quyền trung ương, còn cơ quan lãnh sự chỉ liên hệ trực tiếp chính quyền địa phương trong khu vực lãnh sự."
                                       ],
                           "keywords":  [
                                            "Bảo hộ công dân"
@@ -1482,7 +1655,12 @@
                           "type":  "So sánh",
                           "title":  "Câu 67: Phân tích điểm giống và khác nhau về quyền ưu đãi miễn trừ giữa cơ quan đại diện ngoại giao và cơ quan lãnh sự. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Giống • Quyền bất khả xâm phạm về trụ sở • Quyền bất khả xâm phạm về tài sản • Quyền treo quốc kỳ, quốc huy • Túi ngoại giao / túi lãnh sự # vali cá nhân"
+                                          "Điểm giống về mục đích, quyền: Cả hai dựa trên luật quốc tế nhằm bảo đảm thực hiện hiệu quả chức năng, cùng hưởng tự do liên lạc, miễn thuế lệ phí, bất khả xâm phạm tuyệt đối hồ sơ, thư tín.",
+                                          "Khác về bất khả xâm phạm trụ sở: Trụ sở ngoại giao bất khả xâm phạm tuyệt đối khi thiếu đồng ý của người đứng đầu, còn trụ sở lãnh sự cho phép vào khi hỏa hoạn, thiên tai cấp thiết.",
+                                          "Khác về bất khả xâm phạm tài sản: Tài sản cơ quan ngoại giao không bị khám xét, trưng dụng hay quốc hữu hóa cả khi cắt đứt quan hệ, còn tài sản lãnh sự có thể bị trưng dụng có đền bù.",
+                                          "Khác về treo quốc kỳ, quốc huy: Cơ quan ngoại giao treo quốc kỳ, quốc huy tại trụ sở, nhà ở và phương tiện người đứng đầu suốt ngày đêm, còn phương tiện người đứng đầu lãnh sự chỉ treo khi thi hành công vụ.",
+                                          "Khác về túi ngoại giao, lãnh sự: Túi ngoại giao không bị mở hay giữ dù có hàng cấm mà chỉ cho qua hoặc trả lại, còn túi lãnh sự khi nghi ngờ được yêu cầu mở trước mặt.",
+                                          "Nhận xét chung về mức độ hưởng: Về cơ bản số lượng các nhóm quyền ưu đãi và miễn trừ của hai cơ quan tương tự nhau, sự khác biệt chủ yếu nằm ở tính chất tuyệt đối của cơ quan ngoại giao."
                                       ],
                           "keywords":  [
 
@@ -1498,7 +1676,12 @@
                           "type":  "So sánh",
                           "title":  "Câu 68: Phân tích điểm giống và khác nhau về quyền ưu đãi miễn trừ giữa viên chức ngoại giao và viên chức lãnh sự. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Giống • Quyền bất khả xâm phạm về thân thể • Quyền miễn trừ dân sự • Nghĩa vụ làm chứng • Quyền bất khả xâm phạm về nhà ở"
+                                          "Điểm giống về cơ sở và mục đích: Cả hai cùng được pháp luật quốc tế và quốc gia ghi nhận nhằm tạo thuận lợi thực hiện chức năng, cùng hưởng quyền tự do liên lạc, miễn thuế, lệ phí và miễn thuế quan.",
+                                          "Khác về bất khả xâm phạm thân thể: Viên chức ngoại giao bất khả xâm phạm thân thể tuyệt đối không bị bắt giam, còn viên chức lãnh sự có thể bị bắt khi phạm tội nghiêm trọng hoặc thi hành án.",
+                                          "Khác về miễn trừ hình sự, hành chính: Viên chức ngoại giao được miễn trừ hình sự và hành chính tuyệt đối kể cả giao thông, còn viên chức lãnh sự chỉ miễn khi công vụ trừ tội nghiêm trọng.",
+                                          "Khác về quyền miễn trừ dân sự: Viên chức ngoại giao được miễn trừ dân sự trừ ba ngoại lệ tư nhân, còn viên chức lãnh sự không được miễn trừ với mọi vụ việc ngoài chức năng lãnh sự và tai nạn giao thông.",
+                                          "Khác về nghĩa vụ làm chứng: Viên chức ngoại giao không bắt buộc phải ra làm chứng trước cơ quan tư pháp hay hành pháp, còn viên chức lãnh sự có nghĩa vụ làm nhân chứng trừ các nội dung thuộc công vụ lãnh sự.",
+                                          "Khác về miễn trừ nhà ở: Quyền bất khả xâm phạm về nhà ở tương tự trụ sở chỉ áp dụng với người đứng đầu cơ quan đại diện ngoại giao, còn viên chức lãnh sự không được hưởng quyền này."
                                       ],
                           "keywords":  [
 
@@ -1514,7 +1697,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 69: Phân tích định nghĩa và đặc điểm của tổ chức quốc tế liên chính phủ? Lấy ví dụ minh hoạ. (3 điểm)",
                           "outline":  [
-                                          "Khái niệm: Tổ chức quốc tế liên chính phủ là tổ chức do các quốc gia hoặc các chủ thể khác của Luật Quốc Tế..."
+                                          "Định nghĩa chung: Tổ chức quốc tế liên chính phủ do các quốc gia hoặc chủ thể khác của Luật Quốc tế thỏa thuận thành lập trên cơ sở điều ước.",
+                                          "Thành viên tổ chức: Chủ yếu là các quốc gia độc lập có chủ quyền nhằm phân biệt với tổ chức phi chính phủ; một số tổ chức kinh tế như WTO chấp nhận Hồng Kông, Ma Cao.",
+                                          "Cơ sở pháp lý: Hình thành từ điều ước quốc tế được ký kết giữa các quốc gia, trong đó quy định nguyên tắc, mục đích, cơ cấu tổ chức, quyền và nghĩa vụ pháp lý.",
+                                          "Cơ cấu thường trực: Duy trì bộ máy gồm cơ quan toàn thể hoạch định chính sách, cơ quan chấp hành và cơ quan hành chính có thể thuê trụ sở tại nước thành viên hoặc trung lập.",
+                                          "Quyền năng chủ thể: Tổ chức có quyền năng chủ thể Luật Quốc tế riêng biệt, độc lập với các quốc gia thành viên, mang tính phái sinh, hạn chế và khác nhau giữa từng tổ chức."
                                       ],
                           "keywords":  [
                                            "Tổ chức quốc tế liên chính phủ"
@@ -1530,7 +1717,10 @@
                           "type":  "So sánh",
                           "title":  "Câu 70: Phân tích điểm giống và khác nhau giữa quyền năng chủ thể luật quốc tế của tổ chức quốc tế liên chính phủ và quốc gia. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Nguồn gốc • Tính chất/Phạm vi"
+                                          "Điểm giống nhau: Quốc gia và tổ chức quốc tế liên chính phủ đều là chủ thể của Luật Quốc tế, có quyền năng cơ bản theo quy định và phải đáp ứng điều kiện để hưởng quyền.",
+                                          "Nguồn gốc quyền năng: Quốc gia sở hữu quyền năng gốc từ thuộc tính tự thân không do ai trao cho, còn quyền năng của tổ chức liên chính phủ là quyền năng phái sinh.",
+                                          "Cơ sở ghi nhận: Quyền năng của tổ chức liên chính phủ được quy định cụ thể trong điều lệ như hiến chương hoặc quy chế riêng do các quốc gia thành viên thỏa thuận.",
+                                          "Tính chất và phạm vi: Quốc gia có quyền năng đầy đủ trên mọi lĩnh vực nhờ chủ quyền, còn tổ chức liên chính phủ có quyền năng hạn chế theo nhiệm vụ thành viên giao."
                                       ],
                           "keywords":  [
                                            "Tổ chức quốc tế liên chính phủ",
@@ -1547,7 +1737,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 71: Trình bày định nghĩa và đặc điểm của hoạt động hợp tác quốc tế trong đấu tranh phòng chống tội phạm. (3 điểm)",
                           "outline":  [
-                                          "Định nghĩa: Hợp tác quốc tế đấu tranh phòng chống tội phạm bao gồm toàn bộ các hoạt động cần thiết của thàn..."
+                                          "Định nghĩa hoạt động: Bao gồm toàn bộ hoạt động cần thiết của thành viên cộng đồng quốc tế nhằm ngăn ngừa, trừng trị và loại bỏ tội phạm khỏi đời sống quốc tế lẫn quốc gia.",
+                                          "Chủ thể tham gia: Là các chủ thể Luật Quốc tế gồm quốc gia, tổ chức liên chính phủ, dân tộc đấu tranh tự quyết và chủ thể đặc biệt, nhưng thực tiễn chủ yếu giữa các quốc gia.",
+                                          "Cơ sở pháp lý: Được xác lập từ điều ước quốc tế đa phương, song phương, tập quán quốc tế và pháp luật quốc gia làm căn cứ triển khai hợp tác.",
+                                          "Văn kiện bổ trợ: Các nghị quyết, tuyên bố mang tính khuyến nghị thông qua tại hội nghị hoặc tổ chức quốc tế tuy không ràng buộc pháp lý nhưng là nguồn tham khảo giá trị.",
+                                          "Nội dung hợp tác: Xác định thẩm quyền tài phán khi có xung đột, lập tòa án quốc tế xét xử tội phạm quốc tế, tương trợ tư pháp hình sự, dẫn độ và chuyển giao người chấp hành án."
                                       ],
                           "keywords":  [
                                            "Dẫn độ tội phạm",
@@ -1566,9 +1760,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 72: Trình bày định nghĩa và đặc điểm của dẫn độ tội phạm. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Định nghĩa dẫn độ: Hành vi tương trợ pháp lý giữa quốc gia yêu cầu và quốc gia được yêu cầu dựa trên Luật Quốc tế nhằm chuyển giao cá nhân đang hiện diện trên lãnh thổ nước mình.",
+                                          "Chủ thể và đối tượng: Chủ thể thực hiện là các quốc gia, còn đối tượng bị dẫn độ là cá nhân phạm tội mang quốc tịch một nước đang hiện diện tại lãnh thổ nước khác.",
+                                          "Cơ sở pháp lý: Hoạt động dẫn độ được tiến hành dựa trên điều ước quốc tế song phương, đa phương khu vực hoặc toàn cầu, và dựa trên pháp luật quốc gia nếu chưa có điều ước.",
+                                          "Mục đích dẫn độ: Quốc gia được yêu cầu chuyển giao cá nhân phạm tội cho quốc gia yêu cầu nhằm tiến hành truy cứu trách nhiệm hình sự hoặc thi hành bản án đã có hiệu lực.",
+                                          "Phương thức dẫn độ: Các quốc gia áp dụng ba phương thức gồm thỏa thuận danh mục tội phạm cụ thể, căn cứ mức độ nghiêm trọng cùng khung hình phạt, hoặc kết hợp cả hai phương thức."
                                       ],
                           "keywords":  [
                                            "Dẫn độ tội phạm"
@@ -1584,9 +1780,12 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 73: Trình bày các nguyên tắc dẫn độ tội phạm. (3 điểm)",
                           "outline":  [
-                                          "Ngoại lệ: các cá nhân phạm tội ác quốc tế phải bị dẫn độ cho dù họ có là công dân của nước được yêu cầu. Cá...",
-                                          "Ngoại lệ: Thủ phạm giết hại nguyên thủ quốc gia, người đứng đầu chính phủ hoặc các nhà lãnh đạo cấp cao khá...",
-                                          "Ngoại lệ: tội phạm khủng bố không được quyền cư trú chính trị"
+                                          "Nguyên tắc có đi có lại: Nước được yêu cầu chỉ dẫn độ khi nước yêu cầu bảo đảm chắc chắn sẽ thực hiện việc dẫn độ tương tự trong trường hợp phát sinh về sau.",
+                                          "Nguyên tắc định danh kép: Hành vi phải là tội phạm theo luật cả hai nước dù tên tội danh có thể khác và đạt khung hình phạt tối thiểu; thiếu điều kiện này sẽ không dẫn độ.",
+                                          "Không dẫn độ công dân: Quốc gia có quyền từ chối dẫn độ công dân mình nhưng phải giao cơ quan trong nước xét xử và thông báo; ngoại lệ bắt buộc dẫn độ đối với tội ác quốc tế.",
+                                          "Thực tiễn và cạnh tranh: Một số nước như Áo, Anh, Ấn Độ cho dẫn độ công dân nếu có điều ước có đi có lại; nhiều nước cùng đòi thì ưu tiên nơi tội phạm nghiêm trọng hơn hoặc yêu cầu trước.",
+                                          "Không dẫn độ chính trị: Từ chối dẫn độ tội phạm chính trị theo đánh giá của nước nơi lẩn trốn và gắn với cư trú chính trị, trừ trường hợp giết hại nguyên thủ hay khủng bố.",
+                                          "Quyền hay nghĩa vụ: Xuất phát từ chủ quyền quốc gia thì dẫn độ là quyền tự quyết, nhưng khi đã ký kết điều ước quốc tế hữu quan thì trở thành nghĩa vụ pháp lý quốc tế."
                                       ],
                           "keywords":  [
                                            "Dẫn độ tội phạm",
@@ -1604,7 +1803,10 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 74: Trình bày định nghĩa và nội dung hoạt động tương trợ tư pháp về hình sự. (3 điểm)",
                           "outline":  [
-                                          "Định nghĩa: Tương trợ tư pháp hình sự là sự hợp tác giữa các cơ quan tư pháp của các quốc gia trong việc gi..."
+                                          "Định nghĩa chung: Tương trợ tư pháp hình sự là sự hợp tác giữa cơ quan tư pháp các quốc gia giải quyết vụ việc hình sự trên cơ sở điều ước quốc tế và pháp luật quốc gia.",
+                                          "Cơ sở pháp lý: Bao gồm điều ước song phương, đa phương khu vực hoặc toàn cầu và luật quốc gia, như Việt Nam đã ký nhiều hiệp định cùng Luật Tương trợ tư pháp năm 2007.",
+                                          "Phạm vi nội dung: Gồm chuyển giao nhận giấy tờ tài liệu, cung cấp thông tin luật pháp thực tiễn tòa án, thẩm vấn nghi can nhân chứng chuyên gia, giám định khám xét và chuyển vật chứng.",
+                                          "Thủ tục thực hiện: Nước yêu cầu gửi văn bản kèm hồ sơ đúng quy định điều ước; nước được yêu cầu xem xét và trực tiếp thực hiện trợ giúp ngay trên lãnh thổ theo luật tố tụng nước mình."
                                       ],
                           "keywords":  [
 
@@ -1620,9 +1822,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 75: Phân tích các trường hợp không dẫn độ tội phạm. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Không xử tội khác: Từ chối dẫn độ nếu nước yêu cầu không bảo đảm chỉ xét xử đúng tội danh làm cơ sở dẫn độ, nhằm ngăn việc truy cứu các tội khác vì động cơ chính trị, tôn giáo.",
+                                          "Trường hợp án tử hình: Nước đã bãi bỏ tử hình không dẫn độ sang nước duy trì hình phạt này nếu có khả năng áp dụng trên thực tế, trừ khi nhận cam kết không tuyên hoặc không thi hành.",
+                                          "Căn cứ từ chối khác: Vi phạm dân sự hay hành chính, hết thời hiệu tố tụng, có luật ân xá, đã có bản án hoặc tuyên trắng án, đe dọa chủ quyền an ninh hay nguy cơ bị nhục hình.",
+                                          "Vai trò của Interpol: Tổ chức cảnh sát hình sự liên chính phủ thành lập năm 1923 với 194 thành viên giúp kết nối cảnh sát, chia sẻ thông tin truy nã và truy vết tài sản qua bảng mã màu.",
+                                          "Giới hạn thẩm quyền: Interpol hoạt động dựa trên tôn trọng chủ quyền, không can thiệp nội bộ và hoàn toàn không có thẩm quyền bắt giữ hay dẫn độ tội phạm mà chỉ làm trung gian thông tin."
                                       ],
                           "keywords":  [
                                            "Dẫn độ tội phạm",
@@ -1640,7 +1844,12 @@
                           "type":  "So sánh",
                           "title":  "Câu 76: Phân tích điểm giống và khác nhau giữa tội phạm quốc tế và tội phạm có tính chất quốc tế. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Dẫn độ"
+                                          "Chủ thể và quốc gia: Tội phạm quốc tế do cá nhân giữ chức vụ cấp cao thực hiện gắn trực tiếp hành vi vi phạm của quốc gia, còn tội phạm có tính chất quốc tế là cá nhân bất kỳ.",
+                                          "Trách nhiệm phát sinh: Tội phạm quốc tế tạo trách nhiệm kép cho cá nhân và quốc gia, còn tội có tính chất quốc tế chỉ truy cứu cá nhân trừ trường hợp có quốc gia giúp sức.",
+                                          "Tài phán và ví dụ: Tội phạm quốc tế gồm diệt chủng, chống loài người, chiến tranh, xâm lược do tòa quốc tế hoặc quốc gia xét xử; còn buôn người, ma túy, khủng bố xuyên quốc gia thuộc thẩm quyền quốc gia.",
+                                          "Dẫn độ và chuyển giao: Dẫn độ nhằm truy cứu hay thi hành án và không cần ý kiến người phạm tội; chuyển giao người bị kết án vì mục đích nhân đạo nên bắt buộc có sự đồng ý của họ.",
+                                          "Phân loại tòa hình sự: Gồm tòa lập theo thỏa thuận giữa các nước như Nuremberg, Tokyo, ICC; tòa theo nghị quyết Hội đồng Bảo an như Nam Tư cũ, Rwanda; và tòa hỗn hợp như ECCC, Sierra Leone.",
+                                          "Thẩm quyền bổ sung ICC: Theo Điều 1 Quy chế Rome, Tòa ICC chỉ bổ sung cho tài phán quốc gia và chỉ thụ lý khi nước có thẩm quyền không muốn hoặc không đủ khả năng thực sự điều tra truy tố."
                                       ],
                           "keywords":  [
                                            "Quyền tài phán",
@@ -1659,11 +1868,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 77: Phân tích nội dung các nguyên tắc phân định thẩm quyền tài phán. (3 điểm)",
                           "outline":  [
-                                          "Định nghĩa: Quốc gia có thẩm quyền xét xử đối với hành vi phạm tội do công dân của mình thực hiện, bất kể h...",
-                                          "Định nghĩa: Quốc gia có thẩm quyền xét xử đối với hành vi phạm tội gây hại đến công dân của mình, bất kể th...",
-                                          "Định nghĩa: Quốc gia có thẩm quyền xét xử đối với hành vi phạm tội xảy ra trên lãnh thổ của mình, bao gồm đ...",
-                                          "Định nghĩa : Quốc gia có thẩm quyền xét xử đối với hành vi phạm tội nhằm bảo vệ lợi ích an ninh quốc gia củ...",
-                                          "Định nghĩa : Quốc gia có thẩm quyền xét xử đối với một số hành vi phạm tội đặc biệt nghiêm trọng, như tội á..."
+                                          "Quốc tịch chủ động: Quốc gia có thẩm quyền xét xử hành vi phạm tội do chính công dân nước mình thực hiện bất kể hành vi xảy ra ở đâu, rất phổ biến tại các nước theo hệ thống dân luật.",
+                                          "Quốc tịch thụ động: Quốc gia có quyền xét xử hành vi phạm tội gây thiệt hại trực tiếp đến công dân nước mình, không phụ thuộc quốc tịch của thủ phạm và địa điểm xảy ra hành vi.",
+                                          "Nguyên tắc lãnh thổ: Phản ánh quyền lực chủ quyền tối cao khi cho phép quốc gia xét xử mọi hành vi phạm tội xảy ra trên lãnh thổ của mình bao gồm đất liền, vùng biển và không phận.",
+                                          "Nguyên tắc bảo vệ lợi ích: Quốc gia có thẩm quyền xét xử hành vi phạm tội xảy ra ở ngoài lãnh thổ nhưng xâm hại an ninh quốc gia, độc lập và toàn vẹn lãnh thổ của nước mình.",
+                                          "Nguyên tắc phổ quát: Mọi quốc gia nơi người phạm tội hiện diện đều có quyền xét xử tội đặc biệt nghiêm trọng như tội ác chiến tranh, chống loài người, khủng bố bất kể nơi xảy ra hay quốc tịch."
                                       ],
                           "keywords":  [
                                            "Quyền tài phán"
@@ -1679,9 +1888,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 78: Trình bày định nghĩa và đặc điểm, phân loại tranh chấp quốc tế. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Định nghĩa tranh chấp: Hoàn cảnh thực tế trong đó các chủ thể Luật Quốc tế có quan điểm trái ngược nhau và đưa ra yêu cầu, đòi hỏi cụ thể đối lập nhau về quyền hoặc sự kiện.",
+                                          "Chủ thể và tính chất: Tranh chấp phải phát sinh giữa các chủ thể Luật Quốc tế nhằm phân biệt với tranh chấp giữa cá nhân hay pháp nhân nước ngoài, đồng thời tồn tại đòi hỏi cụ thể trái ngược.",
+                                          "Đối tượng và cơ chế: Phát sinh trên mọi lĩnh vực từ chủ quyền lãnh thổ, giải thích điều ước đến kinh tế, môi trường và phải giải quyết theo nguyên tắc hòa bình giải quyết tranh chấp quốc tế.",
+                                          "Luật áp dụng giải quyết: Chủ yếu áp dụng nguyên tắc, quy phạm pháp luật quốc tế, riêng phương thức trọng tài có thể áp dụng luật quốc gia nếu các bên đồng ý như vụ Trail Smelter giữa Canada và Mỹ.",
+                                          "Phân loại tương đối: Chia theo số lượng bên thành song phương hay đa phương, theo tính chất thành tranh chấp chính trị hoặc pháp lý, và theo đối tượng nhưng ranh giới phân loại chỉ mang tính tương đối."
                                       ],
                           "keywords":  [
                                            "Thềm lục địa",
@@ -1698,9 +1909,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 79: Trình bày định nghĩa và đặc điểm, phân loại cơ quan tài phán quốc tế. (3 điểm)",
                           "outline":  [
-                                          "Đặc điểm:",
-                                          "3. Phân loại",
-                                          "Bảng so sánh theo tiêu chí: Phán quyết có giá trị chung thẩm,"
+                                          "Định nghĩa thiết chế: Cơ quan do các chủ thể Luật Quốc tế thỏa thuận hay thừa nhận nhằm giải quyết tranh chấp bằng thủ tục tư pháp, chủ yếu gồm tòa án quốc tế, trọng tài quốc tế.",
+                                          "Hình thành và thẩm quyền: Không xuất phát từ quyền lực nhà nước hay nhân danh quốc gia nào nên không có thẩm quyền đương nhiên, chỉ thụ lý trong phạm vi được các bên tranh chấp chấp nhận.",
+                                          "Phán quyết và luật: Phán quyết mang giá trị chung thẩm không thể kháng cáo và bắt buộc thi hành; cơ quan áp dụng Luật Quốc tế về cả nội dung và hình thức, riêng trọng tài có thể áp dụng luật quốc gia.",
+                                          "Địa vị pháp lý: Tồn tại dưới hai dạng gồm cơ quan hoạt động hoàn toàn độc lập như PCA, Tòa Luật Biển và cơ quan nằm trong cơ cấu tổ chức liên chính phủ như ICJ hay CJEU.",
+                                          "Phân loại cơ quan: Theo thẩm quyền gồm cơ quan thẩm quyền chung như ICJ, PCA và chuyên môn như Tòa Luật Biển; theo tính chất gồm cơ quan thường trực và cơ quan vụ việc lập ra cho một vụ."
                                       ],
                           "keywords":  [
                                            "Hiến chương Liên Hợp Quốc",
@@ -1721,8 +1934,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 80: Trình bày định nghĩa và đặc điểm của Trọng tài quốc tế. (3 điểm)",
                           "outline":  [
-                                          "1. Khái niệm: tòa trọng tài là cơ quan tài phán quốc tế được các quốc gia và chủ thể khác của LQT thỏa thuậ...",
-                                          "2. Đặc điểm:"
+                                          "Định nghĩa và thẩm quyền: Cơ quan tài phán do các chủ thể Luật Quốc tế thỏa thuận thành lập theo điều ước hoặc điều khoản trọng tài, không có thẩm quyền đương nhiên mà dựa vào sự nhất trí của các bên.",
+                                          "Thành phần và thủ tục: Hội đồng trọng tài gồm cá nhân hoặc tập thể với số lượng trọng tài viên phải là số lẻ do các bên chọn; trình tự tố tụng do các bên thỏa thuận nên rất linh hoạt, mềm dẻo.",
+                                          "Luật áp dụng xét xử: Trọng tài áp dụng điều ước quốc tế liên quan và tập quán quốc tế, đồng thời có thể viện dẫn luật quốc gia hoặc nguyên tắc pháp luật chung nếu thỏa thuận trọng tài cho phép.",
+                                          "Giá trị phán quyết: Phán quyết trọng tài có giá trị chung thẩm, không bị kháng cáo, bắt buộc thi hành và chỉ được tái thẩm khi xuất hiện tình tiết mới cơ bản mà trước đó tòa chưa từng biết.",
+                                          "Căn cứ vô hiệu phán quyết: Khác tòa án quốc gia, phán quyết trọng tài quốc tế bị vô hiệu nếu tòa vượt quá thẩm quyền, có dấu hiệu mua chuộc, điều khoản trọng tài vô hiệu hoặc vi phạm nghiêm trọng thủ tục."
                                       ],
                           "keywords":  [
                                            "Trọng tài quốc tế"
@@ -1738,8 +1954,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 81: Trình bày các vấn đề pháp lý về Toà án Công lý quốc tế của Liên hợp quốc. (3 điểm)",
                           "outline":  [
-                                          "Thẩm quyền: ICJ có thẩm quyền giải quyết tranh chấp giữa các quốc gia trên tất cả các lĩnh vực mà chủ yếu l...",
-                                          "5. Giá trị phán quyết của Tòa:"
+                                          "Thành lập và cơ cấu: Kế thừa PCIJ, thành lập năm 1945 theo Hiến chương Liên hợp quốc, trụ sở tại La Haye, gồm 15 thẩm phán nhiệm kỳ 9 năm bầu từng phần cùng Ban thư ký và Ban phụ thẩm.",
+                                          "Nguyên tắc thành phần: Bảo đảm không có hai thẩm phán cùng quốc tịch và đại diện các khu vực địa lý, dòng hệ luật; cho phép cử thẩm phán ad hoc nếu bên tranh chấp thiếu người đồng hương.",
+                                          "Chức năng và tiếp cận: Tòa giải quyết tranh chấp chỉ giữa các quốc gia là thành viên Liên hợp quốc hoặc chấp nhận Quy chế Tòa, đồng thời thực hiện chức năng tư vấn cho các cơ quan Liên hợp quốc.",
+                                          "Xác lập thẩm quyền: Quốc gia chấp nhận thẩm quyền Tòa bằng ba cách gồm điều khoản trong điều ước quốc tế, tuyên bố đơn phương tại mọi thời điểm hoặc thỏa thuận đặc biệt cho từng vụ việc cụ thể.",
+                                          "Tố tụng và phán quyết: Xét thẩm quyền trước rồi xét nội dung qua thủ tục viết và nói; phán quyết chung thẩm bắt buộc với các bên, còn chủ thể khác có thể áp dụng như tập quán."
                                       ],
                           "keywords":  [
                                            "Hiến chương LHQ",
@@ -1757,9 +1976,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 82: Trình bày các vấn đề pháp lý về Tòa luật biển quốc tế. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Thành lập và trụ sở: Tòa án Luật Biển quốc tế thành lập ngày 1/8/1996 theo Phụ lục VI Công ước Luật Biển năm 1982, đặt trụ sở chính tại thành phố Hamburg của Cộng hòa Liên bang Đức.",
+                                          "Thành phần và độc lập: Gồm 21 thành viên nhiệm kỳ 9 năm, không giữ chức vụ chính trị hay lợi ích tài chính khai thác Vùng, trong đó có Viện giải quyết tranh chấp đáy biển gồm 11 thành viên.",
+                                          "Thẩm quyền đặc thù: Giải quyết tranh chấp giữa quốc gia thành viên lẫn các thực thể không phải quốc gia thành viên trong mọi vụ việc quản lý, khai thác Vùng là Di sản chung của nhân loại.",
+                                          "Phạm vi giải quyết: Ngoài tranh chấp về giải thích và áp dụng Công ước 1982, Tòa còn giải quyết theo thỏa thuận trong hiệp ước biển khác nhưng phạm vi thẩm quyền chuyên môn hẹp hơn so với Tòa ICJ.",
+                                          "Thủ tục và phán quyết: Gồm thủ tục toàn thể cần ít nhất 11 thẩm phán và thủ tục rút gọn tại Viện 3 hoặc 5 thành viên để giải quyết nhanh; phán quyết thông qua theo đa số mang tính chung thẩm và bắt buộc."
                                       ],
                           "keywords":  [
                                            "Quyền tài phán",
@@ -1777,9 +1998,10 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 83: Trình bày các vấn đề pháp lý về Tòa trọng tài thường trực Lahaye. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Cơ cấu thực chất: Dù mang tên thường trực nhưng chỉ có Hội đồng điều hành gồm đại diện ngoại giao tại La Haye do Ngoại trưởng Hà Lan làm Chủ tịch và Ban thư ký thực sự hoạt động thường xuyên.",
+                                          "Danh sách trọng tài viên: Ban thư ký chịu trách nhiệm lập danh sách trọng tài viên do các nước thành viên đề cử, theo đó mỗi quốc gia thành viên Công ước được quyền cử tối đa 4 người với nhiệm kỳ 6 năm.",
+                                          "Thẩm quyền mở rộng: Tòa giải quyết mọi tranh chấp giữa các quốc gia thành viên trừ khi có thỏa thuận khác, đồng thời giải quyết tranh chấp thương mại đầu tư liên quan tổ chức liên chính phủ hoặc thực thể tư nhân.",
+                                          "Thủ tục và phán quyết: Khi phát sinh tranh chấp, mỗi bên chọn số lượng trọng tài viên ngang nhau từ danh sách để cùng cử ra Chủ tịch Hội đồng trọng tài; phán quyết thông qua theo đa số, chung thẩm và bắt buộc."
                                       ],
                           "keywords":  [
                                            "PCA"
@@ -1795,12 +2017,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 84: Trình bày các phương thức giải quyết tranh chấp quốc tế trong khuôn khổ Liên hợp quốc. (3 điểm)",
                           "outline":  [
-                                          "2. Thông qua bên thứ ba",
-                                          "3. Thông qua tổ chức quốc tế",
-                                          "4. Thông qua cơ quan tài phán quốc tế",
-                                          "Khái niệm: Cơ quan tài phán quốc tế là cơ quan hình thành trên sự thỏa thuận hoặc thừa nhận của các chủ thể...",
-                                          "Đặc điểm:",
-                                          "Thẩm quyền: không có thẩm quyền đương nhiên, chỉ có thẩm quyền nếu được tất cả các bên tranh chấp chấp nhận..."
+                                          "Đàm phán trực tiếp: Biện pháp chỉ có các bên tranh chấp tham gia ở nhiều cấp dưới tính chất chính thức hoặc thăm dò, giúp tối đa quyền tự định đoạt nhưng kết quả không bắt buộc thi hành.",
+                                          "Thông qua bên thứ ba: Bên thứ ba được các bên chấp thuận hỗ trợ qua môi giới, trung gian, hòa giải, ủy ban điều tra hay ủy ban hòa giải, nhưng ý kiến chỉ mang tính khuyến nghị.",
+                                          "Thông qua tổ chức quốc tế: Các bên đưa vụ việc ra trước tổ chức quốc tế mình là thành viên, tại Liên hợp quốc gồm các cơ quan như Đại hội đồng, Hội đồng Bảo an, Hội đồng Kinh tế - Xã hội, Ban thư ký.",
+                                          "Cơ quan tài phán quốc tế: Bao gồm tòa án quốc tế và trọng tài quốc tế phân loại theo thẩm quyền chung hay chuyên môn, tính chất thường trực hay vụ việc, thành phần cá nhân hay tập thể.",
+                                          "Đặc điểm và bảo đảm thi hành: Cơ quan tài phán quốc tế không có thẩm quyền đương nhiên, ra phán quyết chung thẩm bắt buộc và việc thi hành dựa trên nguyên tắc Luật Quốc tế thay vì bộ máy cưỡng chế nhà nước."
                                       ],
                           "keywords":  [
                                            "ICJ",
@@ -1818,7 +2039,11 @@
                           "type":  "So sánh",
                           "title":  "Câu 85: Phân tích điểm giống và khác nhau trong giải quyết tranh chấp quốc tế thông qua tòa án quốc tế và trọng tài quốc tế (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Luật áp dụng • Trình tự, thủ tục tố tụng • Mức độ linh hoạt và mềm dẻo • Thời gian, địa điểm"
+                                          "Điểm giống nhau: Đều lập trên cơ sở thỏa thuận hoặc thừa nhận để giải quyết bằng thủ tục tư pháp, không có thẩm quyền đương nhiên, áp dụng Luật Quốc tế và ra phán quyết chung thẩm bắt buộc.",
+                                          "Luật áp dụng: Tòa án quốc tế chỉ áp dụng Luật Quốc tế để giải quyết tranh chấp, còn trọng tài quốc tế ngoài Luật Quốc tế có thể áp dụng cả luật quốc gia nếu các bên có thỏa thuận lựa chọn.",
+                                          "Thủ tục tố tụng: Tòa án quốc tế tuân thủ quy trình quy định chặt chẽ trong quy chế điều lệ, trong khi trọng tài quốc tế cho phép các bên thỏa thuận nên thủ tục linh hoạt và mềm dẻo hơn.",
+                                          "Thành phần xét xử: Hội đồng tòa án quốc tế ấn định sẵn số thẩm phán tối thiểu và chỉ cho chọn thẩm phán ad hoc nếu thiếu người đồng hương, còn các bên được trực tiếp lựa chọn trọng tài viên.",
+                                          "Địa điểm và chi phí: Tòa án quốc tế xét xử cố định tại trụ sở, còn trọng tài quốc tế tự thỏa thuận thời gian địa điểm, bảo mật cao hơn nhưng chi phí thực hiện thường tốn kém hơn."
                                       ],
                           "keywords":  [
                                            "Ad hoc",
@@ -1835,7 +2060,10 @@
                           "type":  "So sánh",
                           "title":  "Câu 86: Phân tích điểm giống và khác nhau giữa cơ quan tài phán quốc tế và cơ quan tài phán quốc gia. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Cơ sở hình thành • CSPL • Giá trị phán quyết • Thiết chế tổ chức • Chức năng • Thẩm quyền"
+                                          "Điểm giống nhau: Cả hai hệ thống cơ quan tài phán đều thực hiện chức năng giải quyết tranh chấp thông qua hoạt động xét xử và ban hành phán quyết có giá trị bắt buộc thi hành với các bên.",
+                                          "Nguồn gốc và cơ cấu: Cơ quan tài phán quốc tế hình thành từ thỏa thuận chủ thể và hoạt động độc lập bình đẳng, còn cơ quan quốc gia do nhà nước lập theo quyền lực nhà nước và phân cấp ngành dọc.",
+                                          "Thẩm quyền và chức năng: Cơ quan quốc tế không có thẩm quyền đương nhiên và một số cơ quan có chức năng tư vấn giải thích luật, còn tòa quốc gia có thẩm quyền đương nhiên và chỉ xét xử, thi hành án.",
+                                          "Phán quyết và tố tụng: Phán quyết cơ quan quốc tế chung thẩm không bị kháng cáo và thủ tục cho phép thỏa thuận theo Luật Quốc tế, còn tòa quốc gia xét xử theo luật định và cho phép quyền kháng cáo."
                                       ],
                           "keywords":  [
 
@@ -1851,9 +2079,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 87: Phân tích ưu, nhược điểm của phương thức giải quyết tranh chấp thông qua đàm phán trực tiếp và thông qua bên thứ ba. (3 điểm)",
                           "outline":  [
-                                          "Nêu định nghĩa / khái niệm cốt lõi theo đề bài",
-                                          "Phân tích đặc điểm, cơ sở pháp lý và nội dung chính",
-                                          "Nêu ví dụ minh họa hoặc ngoại lệ (nếu có)"
+                                          "Ưu điểm đàm phán: Chỉ có các bên tranh chấp nên tối đa quyền tự định đoạt, hạn chế can thiệp bên ngoài, linh hoạt thu xếp thời gian, giữ bí mật uy tín và duy trì quan hệ hợp tác hòa bình.",
+                                          "Hạn chế đàm phán: Khó giải quyết triệt để khi tranh chấp quá phức tạp hay thiếu thiện chí, dễ gây bất lợi cho bên yếu thế nếu vị thế bất bình đẳng và kết quả không bắt buộc thi hành.",
+                                          "Biện pháp bên thứ ba: Gồm môi giới tác động chấp nhận đàm phán, trung gian giữ không khí hòa bình, hòa giải tích cực nhất khi đưa đề xuất, ủy ban điều tra nguyên nhân và ủy ban hòa giải kết hợp cả hai.",
+                                          "Tư cách bên thứ ba: Có thể là quốc gia, tổ chức quốc tế hoặc cá nhân nguyên thủ, Tổng thư ký tham gia với tư cách cá nhân khi được cả hai bên tranh chấp đề nghị hoặc chấp thuận.",
+                                          "Ưu nhược điểm bên thứ ba: Ưu điểm giúp duy trì không khí hòa bình thuận lợi cho thương lượng, nhưng nhược điểm là ý kiến chỉ mang tính khuyến nghị không ràng buộc nên chưa giải quyết triệt để tranh chấp."
                                       ],
                           "keywords":  [
                                            "Đàm phán trực tiếp"
@@ -1869,9 +2099,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 88: Trình bày định nghĩa và các vấn đề pháp lý về trách nhiệm pháp lý quốc tế chủ quan. (3 điểm) + cơ sở xác định trách nhiệm pháp lý",
                           "outline":  [
-                                          "1. Định nghĩa: Là trách nhiệm phát sinh từ hành vi vi phạm pháp luật quốc tế.",
-                                          "2. Cơ sở xác định trách nhiệm pháp lý quốc tế chủ quan:",
-                                          "3. Hình thức thực hiện trách nhiệm pháp lý quốc tế chủ quan:"
+                                          "Định nghĩa chung: Là trách nhiệm pháp lý quốc tế phát sinh từ hành vi vi phạm pháp luật quốc tế của chủ thể, theo Điều 1 Dự thảo năm 2001 về trách nhiệm của quốc gia.",
+                                          "Cơ sở pháp lý: Dựa vào quy phạm pháp luật quốc tế trong điều ước và tập quán quốc tế, phán quyết cơ quan tài phán quốc tế như vụ Phosphates ở Morocco, cùng hành vi pháp lý đơn phương ràng buộc quốc gia.",
+                                          "Cơ sở thực tiễn: Phải có hành vi trái pháp luật quốc tế dưới dạng hành động hoặc không hành động là điều kiện cơ bản nhất, có mối quan hệ nhân quả trực tiếp với thiệt hại khi đòi bồi thường.",
+                                          "Trách nhiệm vật chất: Thể hiện qua hình thức khôi phục nguyên trạng như trả lại lãnh thổ hoặc khắc phục môi trường, và hình thức bồi thường thiệt hại bằng tài sản hoặc tiền tương đương tổn thất đã gây ra.",
+                                          "Trách nhiệm phi vật chất: Gồm đáp ứng yêu cầu chấm dứt vi phạm hay xin lỗi, áp dụng biện pháp trả đũa tương xứng, hoặc trừng phạt phi vũ trang và vũ trang theo Điều 42 Hiến chương Liên hợp quốc."
                                       ],
                           "keywords":  [
                                            "Hiến chương LHQ",
@@ -1891,8 +2123,10 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 89: Trình bày định nghĩa và các vấn đề pháp lý về trách nhiệm pháp lý quốc tế khách quan. (3 điểm)",
                           "outline":  [
-                                          "1. Định nghĩa: Là trách nhiệm BTTH phát sinh khi quốc gia thực hiện những hành vi tuy không bị PLQT ngăn cấ...",
-                                          "2. Hình thức thực hiện trách nhiệm pháp lý quốc tế khách quan:"
+                                          "Định nghĩa và bối cảnh: Là trách nhiệm bồi thường thiệt hại phát sinh từ hành vi tuy Luật Quốc tế không cấm nhưng chứa nguồn nguy hiểm cao độ gây thiệt hại xuyên biên giới ngoài ý chí.",
+                                          "Bốn nhóm điều ước: Ghi nhận quy định chung như Công ước kiểm soát chất thải xuyên biên giới năm 1989, quy định nguyên tắc vũ trụ 1967, kết hợp trách nhiệm dân sự hạt nhân 1963 và bồi thường trực tiếp vũ trụ 1972.",
+                                          "Ba yếu tố thực tiễn: Yêu cầu xác định hành vi thực hiện là hành vi Luật Quốc tế không cấm, mang nguồn nguy hiểm cao độ có khả năng gây hại nghiêm trọng và có quan hệ nhân quả với thiệt hại vật chất.",
+                                          "Trọng tâm pháp lý: Loại trách nhiệm này không xem xét tính hợp pháp của hành vi gây hại mà tập trung trực tiếp vào hậu quả thiệt hại đáng kể xuyên biên giới để buộc chủ thể bồi thường."
                                       ],
                           "keywords":  [
 
@@ -1908,8 +2142,11 @@
                           "type":  "Lý thuyết \u0026 Phân tích",
                           "title":  "Câu 90: Trình bày định nghĩa trách nhiệm pháp lý quốc tế chủ quan và các trường hợp miễn trách nhiệm pháp lý quốc tế chủ quan. (3 điểm)",
                           "outline":  [
-                                          "1. Định nghĩa: Là trách nhiệm phát sinh từ hành vi vi phạm pháp luật quốc tế.",
-                                          "2. Các trường hợp miễn trách nhiệm pháp lý quốc tế chủ quan:"
+                                          "Định nghĩa cơ bản: Trách nhiệm pháp lý quốc tế chủ quan là trách nhiệm phát sinh khi chủ thể Luật Quốc tế thực hiện hành vi vi phạm các nghĩa vụ quy định trong pháp luật quốc tế.",
+                                          "Sự kiện bất khả kháng: Miễn trách nhiệm khi thiên tai lũ lụt hoặc biến cố xã hội như chiến tranh, đảo chính xảy ra ngoài ý muốn, không thể dự đoán hay khắc phục khiến không thể thực hiện nghĩa vụ.",
+                                          "Biện pháp trả đũa: Là cơ chế tự cưỡng chế cho phép quốc gia bị xâm hại quyền lợi thực hiện hành vi đáp trả tương xứng nhằm phục hồi quyền lợi mà không phải gánh chịu trách nhiệm pháp lý.",
+                                          "Tự vệ chính đáng: Theo Điều 51 Hiến chương Liên hợp quốc, hành vi sử dụng vũ lực đáp ứng đầy đủ điều kiện tự vệ chính đáng không bị coi là vi phạm nguyên tắc cấm sử dụng vũ lực.",
+                                          "Sự đồng ý của bên hại: Hành vi tuy trái nghĩa vụ quốc tế nhưng được tiến hành dựa trên sự đồng ý của quốc gia bị thiệt hại thì chủ thể thực hiện không bị truy cứu trách nhiệm giữa các bên đó."
                                       ],
                           "keywords":  [
                                            "Hiến chương LHQ",
@@ -1929,7 +2166,11 @@
                           "type":  "So sánh",
                           "title":  "Câu 91: Phân tích điểm giống và khác nhau giữa trách nhiệm pháp lý quốc tế chủ quan và trách nhiệm pháp lý quốc tế khách quan. (3 điểm)",
                           "outline":  [
-                                          "Bảng so sánh theo tiêu chí: Định nghĩa • Cơ sở xác định trách nhiệm • Hình thức thực hiện trách nhiệm • Các trường hợp miễn trách nhiệm"
+                                          "Điểm giống nhau: Đều là trách nhiệm pháp lý quốc tế làm phát sinh hậu quả bất lợi, gồm thiệt hại vật chất lẫn phi vật chất, có hình thức trách nhiệm vật chất và nhằm bảo vệ lợi ích bên bị hại.",
+                                          "Hành vi phát sinh: Trách nhiệm chủ quan phát sinh từ hành vi vi phạm pháp luật quốc tế, còn trách nhiệm khách quan phát sinh từ hành vi mà pháp luật quốc tế không cấm nhưng gây thiệt hại.",
+                                          "Cơ sở xác định: Trách nhiệm chủ quan đòi hỏi hành vi trái luật và quan hệ nhân quả với thiệt hại, còn trách nhiệm khách quan căn cứ quy phạm tương ứng, sự kiện phát sinh, thiệt hại xuyên biên giới đáng kể.",
+                                          "Hình thức thực hiện: Trách nhiệm khách quan chỉ áp dụng khôi phục nguyên trạng và bồi thường thiệt hại, còn trách nhiệm chủ quan bổ sung trách nhiệm phi vật chất, biện pháp trả đũa và trừng phạt quốc tế.",
+                                          "Vấn đề miễn trách nhiệm: Trách nhiệm chủ quan quy định bốn trường hợp miễn gồm bất khả kháng, trả đũa, tự vệ hợp pháp và bên bị hại đồng ý, còn trách nhiệm khách quan không đặt ra miễn trừ."
                                       ],
                           "keywords":  [
                                            "Đi qua không gây hại",
@@ -1946,394 +2187,1772 @@
                   ],
     "quickQuiz":  [
                       {
-                          "id":  "qz1",
-                          "exp":  "Quốc gia là chủ thể đầu tiên, cơ bản và có quyền năng đầy đủ nhất của Luật quốc tế (Câu 1, 6).",
-                          "q":  "Chủ thể cơ bản và chủ yếu của Luật quốc tế là:",
+                          "id":  "qz_d1_01",
+                          "day":  1,
+                          "q":  "Một tổ chức liên chính phủ khu vực ký kết thỏa thuận hợp tác với các quốc gia thành viên trong lĩnh vực thương mại. Theo lý luận về chủ thể Luật Quốc tế, nhận định nào sau đây phản ánh đúng bản chất chủ thể của tổ chức này so với quốc gia?",
                           "opts":  [
-                                       "Cá nhân và pháp nhân",
-                                       "Quốc gia có chủ quyền",
-                                       "Các tập đoàn đa quốc gia",
-                                       "Tổ chức phi chính phủ (NGO)"
+                                       "Tổ chức này có quyền năng chủ thể đầy đủ tương đương quốc gia nhưng chỉ bị giới hạn về phạm vi lãnh thổ áp dụng.",
+                                       "Tổ chức này sở hữu quyền năng chủ thể phái sinh và hạn chế, được hình thành trên cơ sở sự thỏa thuận của các quốc gia.",
+                                       "Tổ chức này trở thành chủ thể cơ bản của Luật Quốc tế ngay từ thời điểm các quốc gia ký kết văn kiện thành lập.",
+                                       "Tổ chức này không có khả năng độc lập chịu trách nhiệm pháp lý quốc tế mà phải chuyển trách nhiệm cho từng nước thành viên."
                                    ],
                           "ans":  1,
-                          "day":  1
+                          "exp":  "Theo Câu 1, quốc gia là chủ thể cơ bản có quyền năng đầy đủ, còn tổ chức quốc tế liên chính phủ chỉ có quyền năng phái sinh, hạn chế. Các phương án khác nhầm lẫn khi gán quyền năng đầy đủ, tư cách chủ thể cơ bản (chỉ thuộc quốc gia) hoặc phủ nhận trách nhiệm pháp lý độc lập của chủ thể LQT."
                       },
                       {
-                          "id":  "qz2",
-                          "exp":  "Quy phạm Jus cogens có hiệu lực bắt buộc chung, tối cao, mọi quy phạm trái ngược đều vô hiệu từ đầu (Câu 2, 7, 8).",
-                          "q":  "Theo Điều 53 Công ước Viên 1969, quy phạm Jus cogens là:",
+                          "id":  "qz_d1_02",
+                          "day":  1,
+                          "q":  "Quốc gia A vi phạm cam kết thương mại với Quốc gia B và không tự nguyện khắc phục. Vì sao Quốc gia B không thể yêu cầu một cơ quan cảnh sát quốc tế trực tiếp dùng vũ lực cưỡng chế Quốc gia A thi hành?",
                           "opts":  [
-                                       "Quy phạm tùy nghi có thể sửa đổi tự do",
-                                       "Quy phạm mệnh lệnh bắt buộc chung có giá trị tối cao",
-                                       "Quy phạm chỉ áp dụng trong thương mại song phương",
-                                       "Quy phạm chỉ mang tính khuyến nghị đạo đức"
-                                   ],
-                          "ans":  1,
-                          "day":  1
-                      },
-                      {
-                          "id":  "qz3",
-                          "exp":  "De jure là công nhận chính thức ở mức độ đầy đủ và toàn diện nhất (Câu 3).",
-                          "q":  "Hình thức công nhận quốc tế chính thức, đầy đủ và toàn diện nhất là:",
-                          "opts":  [
-                                       "Công nhận De facto",
-                                       "Công nhận Ad hoc",
-                                       "Công nhận De jure",
-                                       "Công nhận mặc thị tạm thời"
-                                   ],
-                          "ans":  2,
-                          "day":  1
-                      },
-                      {
-                          "id":  "qz4",
-                          "exp":  "Thỏa thuận quốc tế chỉ ràng buộc cơ quan ký kết trong phạm vi chức năng, không làm phát sinh quyền/nghĩa vụ quốc tế của Nhà nước/Chính phủ (Câu 12).",
-                          "q":  "Theo Luật Thỏa thuận quốc tế năm 2020, điểm khác biệt căn bản của Thỏa thuận quốc tế so với Điều ước quốc tế là:",
-                          "opts":  [
-                                       "Không được lập thành văn bản",
-                                       "Không làm phát sinh, thay đổi, chấm dứt quyền và nghĩa vụ của nước CHXHCN Việt Nam theo PLQT",
-                                       "Chỉ do Chủ tịch nước ký",
-                                       "Có giá trị pháp lý cao hơn Hiến pháp"
-                                   ],
-                          "ans":  1,
-                          "day":  2
-                      },
-                      {
-                          "id":  "qz5",
-                          "exp":  "Phê chuẩn thuộc thẩm quyền Quốc hội; còn phê duyệt thuộc thẩm quyền Chính phủ (Câu 13).",
-                          "q":  "Thẩm quyền phê chuẩn điều ước quốc tế ở Việt Nam thuộc về cơ quan nào (Câu 13)?",
-                          "opts":  [
-                                       "Chính phủ",
-                                       "Quốc hội",
-                                       "Bộ Ngoại giao",
-                                       "Tòa án nhân dân tối cao"
-                                   ],
-                          "ans":  1,
-                          "day":  2
-                      },
-                      {
-                          "id":  "qz6",
-                          "exp":  "Ký tắt là chữ ký xác nhận văn bản dự thảo, chưa làm phát sinh hiệu lực của ĐƯQT (Câu 13, 15).",
-                          "q":  "Chữ ký nào sau đây chỉ dùng để xác nhận văn bản dự thảo ĐƯQT, chưa làm phát sinh hiệu lực ràng buộc?",
-                          "opts":  [
-                                       "Ký đầy đủ (khi ĐƯQT không yêu cầu phê chuẩn)",
-                                       "Ký tắt",
-                                       "Gia nhập ĐƯQT",
-                                       "Trao đổi thư phê chuẩn"
-                                   ],
-                          "ans":  1,
-                          "day":  2
-                      },
-                      {
-                          "id":  "qz7",
-                          "exp":  "Tập quán quốc tế hình thành từ thực tiễn chung lặp đi lặp lại kết hợp với opinio juris — niềm tin về tính bắt buộc pháp lý (Câu 23).",
-                          "q":  "Hai yếu tố cấu thành bắt buộc của một quy phạm Tập quán quốc tế là:",
-                          "opts":  [
-                                       "Văn bản ký kết và phê duyệt",
-                                       "Thực tiễn chung (vật chất) và Opinio juris (tâm lý/pháp lý)",
-                                       "Án lệ ICJ và học thuyết học giả",
-                                       "Nghị quyết ĐHĐ LHQ và nội luật"
-                                   ],
-                          "ans":  1,
-                          "day":  3
-                      },
-                      {
-                          "id":  "qz8",
-                          "exp":  "Điều ước và tập quán đều là nguồn cơ bản và có giá trị pháp lý ngang bằng nhau (Câu 20, 21).",
-                          "q":  "Giữa Điều ước quốc tế và Tập quán quốc tế, loại nguồn nào có giá trị pháp lý cao hơn?",
-                          "opts":  [
-                                       "Điều ước quốc tế luôn cao hơn",
-                                       "Tập quán quốc tế luôn cao hơn",
-                                       "Ngang bằng nhau về giá trị pháp lý",
-                                       "Tùy thuộc tên gọi của văn kiện"
-                                   ],
-                          "ans":  2,
-                          "day":  3
-                      },
-                      {
-                          "id":  "qz9",
-                          "exp":  "Điều 38(1)(d) Quy chế ICJ xếp án lệ và học thuyết là phương tiện bổ trợ để giải thích, làm sáng tỏ nguồn cơ bản (Câu 10, 24).",
-                          "q":  "Trong quan hệ với nguồn cơ bản, án lệ của ICJ và học thuyết học giả được xếp vào:",
-                          "opts":  [
-                                       "Nguồn bổ trợ / phương tiện bổ trợ xác định quy phạm",
-                                       "Nguồn thay thế hoàn toàn điều ước",
-                                       "Quy phạm mệnh lệnh jus cogens",
-                                       "Văn bản quy phạm nội luật"
-                                   ],
-                          "ans":  0,
-                          "day":  3
-                      },
-                      {
-                          "id":  "qz10",
-                          "exp":  "Chỉ có tự vệ chính đáng theo Điều 51 và biện pháp cưỡng chế của HĐBA theo Điều 42 Chương VII Hiến chương LHQ (Câu 9, 29).",
-                          "q":  "Nguyên tắc cấm dùng vũ lực (Điều 2(4) Hiến chương LHQ) có hai ngoại lệ hợp pháp nào?",
-                          "opts":  [
-                                       "Can thiệp nhân đạo đơn phương và trả đũa kinh tế",
-                                       "Tự vệ chính đáng (Điều 51) và cưỡng chế vũ trang theo quyết định của HĐBA LHQ (Điều 42)",
-                                       "Bảo vệ công dân và thu hồi nợ",
-                                       "Thay đổi chế độ chính trị và bảo vệ môi trường"
-                                   ],
-                          "ans":  1,
-                          "day":  4
-                      },
-                      {
-                          "id":  "qz11",
-                          "exp":  "Pacta sunt servanda đòi hỏi các quốc gia tận tâm, thiện chí thực hiện các điều ước và cam kết quốc tế có hiệu lực (Câu 28).",
-                          "q":  "Nội dung cốt lõi của nguyên tắc Pacta sunt servanda là:",
-                          "opts":  [
-                                       "Không can thiệp vào công việc nội bộ",
-                                       "Tận tâm, thiện chí thực hiện các cam kết quốc tế",
-                                       "Bình đẳng về chủ quyền quốc gia",
-                                       "Giải quyết tranh chấp bằng tòa án"
-                                   ],
-                          "ans":  1,
-                          "day":  4
-                      },
-                      {
-                          "id":  "qz12",
-                          "exp":  "Các nguyên tắc cơ bản là quy phạm jus cogens, không thể bị các bên thỏa thuận song phương hủy bỏ hay làm trái (Câu 25).",
-                          "q":  "Đặc điểm nào KHÔNG phải của các nguyên tắc cơ bản của Luật quốc tế?",
-                          "opts":  [
-                                       "Tính mệnh lệnh bắt buộc chung (jus cogens)",
-                                       "Tính phổ cập toàn cầu",
-                                       "Tính hệ thống, thống nhất",
-                                       "Có thể bị hủy bỏ bằng hiệp định song phương tùy ý"
+                                       "Vì Luật Quốc tế không quy định bất kỳ biện pháp chế tài nào đối với hành vi vi phạm cam kết giữa các quốc gia có chủ quyền.",
+                                       "Vì mọi biện pháp cưỡng chế trong Luật Quốc tế chỉ có thể được tiến hành sau khi có sự đồng ý tự nguyện của quốc gia vi phạm.",
+                                       "Vì cơ chế cưỡng chế của Luật Quốc tế thuộc độc quyền của một cơ quan tư pháp thường trực chung đứng trên các quốc gia.",
+                                       "Vì Luật Quốc tế không có bộ máy hành pháp hay tư pháp chung đứng trên các chủ thể nên việc cưỡng chế do chính các chủ thể tự thực hiện."
                                    ],
                           "ans":  3,
-                          "day":  4
+                          "exp":  "Theo Câu 1, LQT mang tính tự thực thi và tự cưỡng chế (riêng lẻ hoặc tập thể) do không có bộ máy hành pháp hay tư pháp chung đứng trên các chủ thể. Phương án A sai vì LQT vẫn có chế tài; B nhầm với nguyên tắc tự nguyện khi xây dựng luật; C trái với đặc trưng không có cơ quan quyền lực tối cao đứng trên quốc gia."
                       },
                       {
-                          "id":  "qz13",
-                          "exp":  "Áp dụng nguyên tắc quốc tịch hữu hiệu dựa trên thời gian cư trú và mối liên hệ gắn bó mật thiết nhất (Câu 32).",
-                          "q":  "Người hai quốc tịch hiện diện trên lãnh thổ nước thứ ba có thể được quốc gia nào bảo hộ theo \u0027nguyên tắc quốc tịch hữu hiệu\u0027?",
+                          "id":  "qz_d1_03",
+                          "day":  1,
+                          "q":  "Hai quốc gia X và Y ký kết một hiệp định song phương quy định ưu đãi thuế quan đặc biệt cho hàng hóa của nhau, đồng thời có điều khoản cho phép một bên tự ý sử dụng vũ lực để thu hồi nợ nếu bên kia chậm thanh toán. Điều khoản thu hồi nợ này sẽ có hệ quả pháp lý như thế nào?",
                           "opts":  [
-                                       "Cả hai quốc gia đồng thời khởi kiện",
-                                       "Chỉ một quốc gia nơi người đó có mối liên hệ gắn bó mật thiết nhất",
-                                       "Không quốc gia nào có quyền bảo hộ",
-                                       "Bất kỳ quốc gia nào có GDP cao hơn"
-                                   ],
-                          "ans":  1,
-                          "day":  5
-                      },
-                      {
-                          "id":  "qz14",
-                          "exp":  "MFN luôn dựa trên điều ước thỏa thuận và cân bằng đối xử giữa thể nhân/pháp nhân các nước ngoài với nhau (Câu 34, 36).",
-                          "q":  "Chế độ đãi ngộ nào dành cho người nước ngoài luôn cần dựa trên thỏa thuận quốc tế và nhằm cân bằng giữa các đối tác nước ngoài với nhau?",
-                          "opts":  [
-                                       "Đãi ngộ quốc gia (NT)",
-                                       "Đãi ngộ tối huệ quốc (MFN)",
-                                       "Đãi ngộ đặc biệt",
-                                       "Quyền cư trú chính trị"
-                                   ],
-                          "ans":  1,
-                          "day":  5
-                      },
-                      {
-                          "id":  "qz15",
-                          "exp":  "Khi sinh ra, quốc tịch được xác định theo huyết thống (jus sanguinis), nơi sinh (jus soli) hoặc kết hợp (Câu 37).",
-                          "q":  "Ba nguyên tắc xác định quốc tịch theo sự sinh đẻ gồm:",
-                          "opts":  [
-                                       "Huyết thống, nơi sinh và kết hợp cả hai",
-                                       "Nhập tịch, lựa chọn và thưởng quốc tịch",
-                                       "Huyết thống, tôn giáo và thu nhập",
-                                       "Nơi sinh, ngôn ngữ và cư trú 5 năm"
+                                       "Bị coi là vô hiệu ngay từ đầu vì các chủ thể không được quyền thỏa thuận nội dung trái ngược với quy phạm mệnh lệnh chung jus cogens.",
+                                       "Vẫn có hiệu lực ràng buộc riêng giữa X và Y vì hai nước được tự do xác định quyền và nghĩa vụ theo tính chất quy phạm tùy nghi.",
+                                       "Làm thay đổi nội dung quy phạm cấm sử dụng vũ lực trong quan hệ song phương giữa X và Y theo nguyên tắc thỏa thuận tự nguyện.",
+                                       "Chuyển hóa thành quy phạm tập quán khu vực nếu hai quốc gia áp dụng ổn định điều khoản này trong thực tiễn song phương."
                                    ],
                           "ans":  0,
-                          "day":  5
+                          "exp":  "Theo Câu 2 và Câu 7, quy phạm cấm đe dọa hoặc sử dụng vũ lực là quy phạm mệnh lệnh chung (jus cogens) có giá trị tối cao; mọi thỏa thuận có nội dung trái ngược đều vô hiệu ngay từ đầu và không thể bị thay đổi bởi quy phạm tùy nghi hay tập quán địa phương."
                       },
                       {
-                          "id":  "qz16",
-                          "exp":  "Nội thủy nằm phía trong đường cơ sở, thuộc chủ quyền hoàn toàn và tuyệt đối (Câu 43).",
-                          "q":  "Vùng biển nào thuộc chủ quyền HOÀN TOÀN và TUYỆT ĐỐI của quốc gia ven biển như trên đất liền?",
+                          "id":  "qz_d1_04",
+                          "day":  1,
+                          "q":  "Quốc gia M chưa muốn thiết lập quan hệ ngoại giao toàn diện với một thực thể mới hình thành, nhưng vẫn quyết định công nhận ở mức độ hạn chế để giải quyết các vấn đề kinh tế - lãnh sự thực tế trước mắt. Trong ba hình thức công nhận quốc tế, sự khác biệt chủ yếu giữa hình thức này với công nhận chính thức toàn diện nằm ở khía cạnh nào?",
                           "opts":  [
-                                       "Lãnh hải",
-                                       "Nội thủy",
-                                       "Vùng tiếp giáp lãnh hải",
-                                       "Vùng đặc quyền kinh tế"
+                                       "Nằm ở phương pháp thể hiện ý chí là công nhận minh thị bằng văn bản hay công nhận mặc thị thông qua hành vi ngầm định.",
+                                       "Nằm ở việc bên được công nhận có bắt buộc phải đáp ứng bốn yếu tố cấu thành quốc gia theo Công ước Montevideo 1933 hay không.",
+                                       "Chủ yếu nằm ở mặt chính trị trong mức độ đầy đủ hay hạn chế của quan hệ giữa công nhận De jure và công nhận De facto.",
+                                       "Nằm ở chỗ công nhận thực tế chỉ phát sinh tạm thời nhằm giải quyết một vài công vụ riêng lẻ rồi chấm dứt như hình thức Ad hoc."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 3, tình huống mô tả công nhận thực tế (De facto) ở mức không đầy đủ, hạn chế so với công nhận chính thức (De jure); sự khác nhau giữa hai hình thức này chủ yếu về mặt chính trị. Phương án A nhầm sang phương pháp công nhận, B nhầm sang dấu hiệu quốc gia, còn D nhầm sang đặc trưng của công nhận Ad hoc."
+                      },
+                      {
+                          "id":  "qz_d1_05",
+                          "day":  1,
+                          "q":  "Quốc gia P không ban hành tuyên bố chính thức công nhận Chính phủ mới của Quốc gia Q, nhưng lại cử đặc phái viên tham gia đàm phán trực tiếp với đại diện của Chính phủ Q để xử lý riêng sự cố ô nhiễm nguồn nước biên giới. Hành vi của Quốc gia P minh họa rõ nhất cho cặp khái niệm nào?",
+                          "opts":  [
+                                       "Công nhận chính thức De jure kết hợp với phương pháp công nhận minh thị thông qua hành vi ký kết trực tiếp.",
+                                       "Công nhận đặc biệt Ad hoc trong phạm vi công vụ cụ thể và có thể được suy diễn qua phương pháp công nhận mặc thị.",
+                                       "Công nhận thực tế De facto bằng phương pháp minh thị do quốc gia P đã thực hiện hành vi cử đặc phái viên công khai.",
+                                       "Công nhận quốc gia mới thành lập dựa trên nguyên tắc hiện hữu dù không có ý định xác lập quan hệ giữa hai chủ thể."
                                    ],
                           "ans":  1,
-                          "day":  6
+                          "exp":  "Theo Câu 3, việc chỉ thiết lập tiếp xúc trong một phạm vi hẹp nhằm tiến hành công vụ cụ thể (xử lý sự cố biên giới) là hình thức công nhận Ad hoc, và khi không tuyên bố rõ ràng mà phải suy diễn từ hành vi quốc tế thì thuộc phương pháp mặc thị. Các phương án A, C nhầm lẫn với công nhận minh thị hoặc toàn diện/thực tế, còn D nhầm lẫn đối tượng công nhận."
                       },
                       {
-                          "id":  "qz17",
-                          "exp":  "Lãnh hải tối đa 12 hải lý; Vùng tiếp giáp 24 hải lý; EEZ tối đa 200 hải lý (Câu 44, 45).",
-                          "q":  "Theo UNCLOS 1982, chiều rộng tối đa của Lãnh hải và Vùng đặc quyền kinh tế (tính từ đường cơ sở) lần lượt là:",
+                          "id":  "qz_d1_06",
+                          "day":  1,
+                          "q":  "Một thực thể K hội tụ đủ 4 yếu tố quốc gia theo Công ước Montevideo 1933 nhưng mới chỉ được 10 quốc gia khác công nhận. Lập luận rằng \"Thực thể K chưa thể có tư cách chủ thể Luật Quốc tế cho đến khi được đa số quốc gia công nhận\" là sai vì lý do nào?",
                           "opts":  [
-                                       "12 hải lý và 24 hải lý",
-                                       "12 hải lý và 200 hải lý",
-                                       "24 hải lý và 350 hải lý",
-                                       "6 hải lý và 12 hải lý"
+                                       "Vì thực thể K chỉ cần được ít nhất một tổ chức quốc tế liên chính phủ kết nạp là mặc nhiên có quyền năng đầy đủ như quốc gia.",
+                                       "Vì theo nguyên tắc hiện hữu, thực thể K chỉ cần được nhân dân ủng hộ mà không cần xét đến yếu tố lãnh thổ hay chính phủ.",
+                                       "Vì công nhận quốc tế chỉ áp dụng cho chính phủ mới thành lập chứ không đặt ra đối với quốc gia mới hình thành.",
+                                       "Vì quốc gia là chủ thể của LQT ngay từ thời điểm thành lập, còn công nhận chỉ đóng vai trò tuyên bố chứ không tạo ra quyền năng chủ thể."
                                    ],
-                          "ans":  1,
-                          "day":  6
+                          "ans":  3,
+                          "exp":  "Theo Câu 4, quốc gia là chủ thể của LQT ngay từ thời điểm mới thành lập khi hội tụ đủ yếu tố cấu thành; hành vi công nhận chỉ đóng vai trò tuyên bố sự tồn tại và thể hiện quan điểm chính trị - pháp lý chứ không tạo ra quyền năng chủ thể LQT cho thực thể được công nhận."
                       },
                       {
-                          "id":  "qz18",
-                          "exp":  "Vùng tiếp giáp lãnh hải kiểm soát vi phạm về Hải quan, Thuế khóa, Nhập cư và Y tế (Câu 45, 49).",
-                          "q":  "Theo Điều 33 UNCLOS 1982, quốc gia ven biển thực hiện quyền kiểm soát trong Vùng tiếp giáp lãnh hải đối với 4 lĩnh vực nào?",
+                          "id":  "qz_d1_07",
+                          "day":  1,
+                          "q":  "Sau một cuộc biến động chính trị nội bộ tại Quốc gia Z, lực lượng đối lập tuyên bố thành lập chính phủ mới nhưng chỉ kiểm soát được hai thành phố biên giới, không duy trì được quyền lực ổn định và thiếu sự ủng hộ của đa số dân chúng. Dựa trên cơ sở công nhận chính phủ mới trong Luật Quốc tế, các quốc gia khác có cơ sở để từ chối công nhận chính phủ này vì thiếu điều kiện nào?",
                           "opts":  [
-                                       "Quân sự, hàng không, dầu khí, đánh cá",
-                                       "Hải quan, thuế khóa, nhập cư và y tế (kiểm dịch)",
-                                       "Tài nguyên khoáng sản, nghiên cứu biển, thuế, hình sự",
-                                       "Chỉ hải quan và quốc phòng"
-                                   ],
-                          "ans":  1,
-                          "day":  6
-                      },
-                      {
-                          "id":  "qz19",
-                          "exp":  "Lãnh hải thuộc chủ quyền (chỉ có quyền đi qua không gây hại cho tàu thuyền); EEZ thuộc quyền chủ quyền nên có tự do hàng hải, hàng không (Câu 53, 54).",
-                          "q":  "Điểm khác biệt quan trọng giữa quyền đi qua không gây hại trong Lãnh hải và tự do hàng hải trong EEZ là:",
-                          "opts":  [
-                                       "Lãnh hải áp dụng đi qua không gây hại (tàu ngầm phải nổi, treo cờ); EEZ áp dụng tự do hàng hải",
-                                       "Cả hai vùng đều cấm tàu quân sự đi qua",
-                                       "EEZ là vùng chủ quyền tuyệt đối hơn lãnh hải",
-                                       "Trong lãnh hải, tàu bay được bay qua không gây hại"
+                                       "Chính phủ mới chưa đáp ứng nguyên tắc hiện hữu về sự ủng hộ tự nguyện của đông đảo nhân dân, năng lực duy trì quyền lực lâu dài và kiểm soát phần lớn lãnh thổ.",
+                                       "Chính phủ mới chưa được Quốc hội của các quốc gia công nhận tiến hành thủ tục phê chuẩn chính thức thông qua văn bản ngoại giao song phương.",
+                                       "Chính phủ mới chưa tuyên bố kế thừa hoặc hủy bỏ toàn bộ các điều ước quốc tế mà chính phủ tiền nhiệm đã ký kết trước đó.",
+                                       "Chính phủ mới chưa đạt đủ số phiếu tán thành theo nguyên tắc nhất trí tuyệt đối của Đại hội đồng Liên hợp quốc về tư cách đại diện."
                                    ],
                           "ans":  0,
-                          "day":  7
+                          "exp":  "Theo Câu 4, cơ sở để công nhận chính phủ mới là nguyên tắc hiện hữu gồm 3 điều kiện: được đông đảo nhân dân tự nguyện ủng hộ, đủ năng lực duy trì quyền lực lâu dài và kiểm soát độc lập toàn bộ hoặc phần lớn lãnh thổ. Các phương án B, C, D đều gán ghép sai thủ tục phê chuẩn điều ước hoặc quy trình của tổ chức quốc tế."
                       },
                       {
-                          "id":  "qz20",
-                          "exp":  "Trình tự gồm: Hoạch định (bằng ĐƯQT) -\u003e Phân giới trên thực địa -\u003e Cắm mốc (Câu 55).",
-                          "q":  "Ba bước chuẩn xác định biên giới quốc gia trên bộ theo thứ tự là:",
+                          "id":  "qz_d1_08",
+                          "day":  1,
+                          "q":  "Để chuẩn bị gia nhập Tổ chức Thương mại Thế giới (WTO) năm 2005, Việt Nam đã ban hành Luật Thương mại 2005 và Bộ luật Dân sự 2005; đồng thời sửa đổi nội luật nhằm thực thi Công ước về quyền trẻ em. Chuỗi sự kiện này chứng minh trực tiếp chiều tác động nào giữa Luật Quốc tế và Luật Quốc gia?",
                           "opts":  [
-                                       "Cắm mốc -\u003e Phân giới -\u003e Hoạch định",
-                                       "Hoạch định biên giới -\u003e Phân giới thực địa -\u003e Cắm mốc",
-                                       "Đàm phán -\u003e Đấu thầu -\u003e Phê chuẩn",
-                                       "Vạch đường cơ sở -\u003e Đo đạc -\u003e Ký tắt"
+                                       "Luật Quốc tế trực tiếp thay thế hoàn toàn các văn bản nội luật nên quốc gia không cần ban hành quy định thi hành trong nước.",
+                                       "Luật Quốc gia có vai trò tối cao đứng trên Luật Quốc tế và quyết định hủy bỏ những điều ước quốc tế không phù hợp với luật trong nước.",
+                                       "Luật Quốc tế thúc đẩy quá trình phát triển, hoàn thiện Luật Quốc gia thông qua việc truyền tải các quy định tiến bộ vào hệ thống nội luật.",
+                                       "Luật Quốc gia chỉ chịu tác động từ các quy phạm tập quán khu vực chứ không bị ảnh hưởng bởi các điều ước quốc tế đa phương."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 5, việc Việt Nam ban hành Luật Thương mại 2005, Bộ luật Dân sự 2005 (chuẩn bị gia nhập WTO) hay Luật Trẻ em (tác động từ Công ước quyền trẻ em) minh họa việc LQT thúc đẩy sự phát triển, hoàn thiện PLQG và tạo điều kiện thực hiện trong bối cảnh toàn cầu. A, B, D đều bóp méo quan hệ song hành và nguyên tắc Pacta sunt servanda."
+                      },
+                      {
+                          "id":  "qz_d1_09",
+                          "day":  1,
+                          "q":  "Một cộng đồng dân cư sinh sống ổn định trên một hòn đảo nhân tạo được xây dựng giữa vùng biển quốc tế, tự lập ban quản trị nhưng không gắn với một vùng đất tự nhiên hay chủ quyền lãnh thổ xác định. Theo Điều 1 Công ước Montevideo 1933, đánh giá nào sau đây chính xác về dấu hiệu cấu thành quốc gia của thực thể này?",
+                          "opts":  [
+                                       "Thực thể này đạt đủ bốn dấu hiệu cấu thành quốc gia vì phần dân cư thường xuyên sinh sống trên đảo đã tự động xác lập lãnh thổ quốc gia.",
+                                       "Thực thể này chưa thỏa mãn đầy đủ dấu hiệu quốc gia vì lãnh thổ quốc gia phải là một bộ phận của Trái Đất gồm vùng đất, vùng nước, vùng trời và lòng đất.",
+                                       "Thực thể này chỉ cần chứng minh có dân cư ổn định gồm công dân và người nước ngoài là đủ thay thế cho điều kiện lãnh thổ xác định.",
+                                       "Thực thể này vẫn đương nhiên được coi là quốc gia nếu được một tổ chức quốc tế liên chính phủ công nhận chính thức theo hình thức De jure."
                                    ],
                           "ans":  1,
-                          "day":  7
+                          "exp":  "Theo Câu 6 (Điều 1 Công ước Montevideo 1933), một thực thể là quốc gia phải có đủ 4 yếu tố: dân cư thường xuyên, lãnh thổ xác định (bộ phận của Trái Đất gồm vùng đất, vùng nước, vùng trời, lòng đất), chính phủ hoạt động hiệu quả và khả năng tham gia quan hệ quốc tế. Thiếu lãnh thổ tự nhiên xác định hoặc dùng công nhận thay thế đều không đáp ứng điều kiện."
                       },
                       {
-                          "id":  "qz21",
-                          "exp":  "Đường cơ sở thẳng áp dụng cho bờ biển khúc khuỷu, lồi lõm hoặc có chuỗi đảo sát bờ, giúp làm thẳng đường cơ sở và mở rộng nội thủy (Câu 57, 58).",
-                          "q":  "Ưu điểm lớn của phương pháp Đường cơ sở thẳng so với Đường cơ sở thông thường là:",
+                          "id":  "qz_d1_10",
+                          "day":  1,
+                          "q":  "Một quy tắc ứng xử về quyền ưu đãi, miễn trừ ngoại giao được hình thành qua thực tiễn lâu dài và được cộng đồng các nước thừa nhận giá trị bắt buộc, sau đó cũng được ghi nhận trong điều ước đa phương. Theo cách phân loại quy phạm LQT, nhận định nào sau đây phân biệt đúng bản chất các loại quy phạm?",
                           "opts":  [
-                                       "Áp dụng được ở mọi bờ biển thẳng tắp",
-                                       "Mở rộng diện tích nội thủy, tạo thuận lợi xác định đường biên giới biển ở bờ biển khúc khuỷu/có chuỗi đảo",
-                                       "Không cần công bố hải đồ",
-                                       "Loại bỏ hoàn toàn quyền đi qua không gây hại"
+                                       "Mọi quy phạm tập quán quốc tế khi được ghi nhận vào điều ước song phương đều tự động chuyển hóa thành quy phạm mệnh lệnh chung jus cogens.",
+                                       "Quy phạm đa phương chỉ tồn tại dưới hình thức điều ước quốc tế thành văn, còn quy phạm tập quán luôn là quy phạm song phương.",
+                                       "Quy phạm điều ước có hiệu lực pháp lý cao hơn tuyệt đối so với quy phạm tập quán bất kể quy phạm tập quán đó có phải jus cogens hay không.",
+                                       "Quy phạm tập quán thuộc phân loại theo hình thức biểu hiện, hình thành từ thực tiễn bắt buộc và khác quy phạm điều ước ghi trong văn kiện."
                                    ],
-                          "ans":  1,
-                          "day":  7
+                          "ans":  3,
+                          "exp":  "Theo Câu 2 và Câu 7, quy phạm điều ước và quy phạm tập quán là hai loại dựa trên tiêu chí hình thức biểu hiện (văn bản thỏa thuận so với thực tiễn được thừa nhận bắt buộc), còn đa phương/song phương dựa trên phạm vi tác động. Các phương án A, B, C đều đánh tráo các tiêu chí phân loại và thứ bậc giá trị của jus cogens."
                       },
                       {
-                          "id":  "qz22",
-                          "exp":  "Viên chức ngoại giao hưởng miễn trừ tài phán hình sự tuyệt đối tại nước nhận (Câu 64, 68).",
-                          "q":  "Quyền miễn trừ tài phán hình sự của Viên chức ngoại giao (VCDR 1961) có tính chất gì?",
+                          "id":  "qz_d1_11",
+                          "day":  1,
+                          "q":  "Hai quốc gia A và B ký một hiệp ước song phương quy định cơ chế giải quyết tranh chấp thương mại riêng, nhưng về sau cộng đồng quốc tế hình thành một quy phạm mệnh lệnh chung (jus cogens) mới có nội dung xung đột trực tiếp với cơ chế đó. Số phận pháp lý của quy phạm tùy nghi trong hiệp ước giữa A và B sẽ ra sao?",
                           "opts":  [
-                                       "Chỉ miễn trừ khi thi hành công vụ",
-                                       "Miễn trừ tuyệt đối tại nước nhận (kể cả hành vi ngoài công vụ)",
-                                       "Không được miễn trừ nếu phạm tội nghiêm trọng",
-                                       "Chỉ miễn trừ cho Đại sứ, Tham tán không được"
+                                       "Vẫn giữ nguyên hiệu lực cho đến khi cả hai quốc gia A và B cùng đồng ý ký nghị định thư hủy bỏ quy phạm tùy nghi này.",
+                                       "Đương nhiên làm vô hiệu hóa quy phạm mệnh lệnh chung mới hình thành trong phạm vi quan hệ song phương giữa A và B.",
+                                       "Bị xóa bỏ do trái với quy phạm mệnh lệnh chung mới được hình thành, vì quy phạm tùy nghi có giá trị pháp lý thấp hơn.",
+                                       "Được bảo lưu vô thời hạn nếu hiệp ước song phương giữa A và B ra đời trước thời điểm quy phạm mệnh lệnh mới xuất hiện."
                                    ],
-                          "ans":  1,
-                          "day":  8
+                          "ans":  2,
+                          "exp":  "Theo bảng so sánh tại Câu 8, quy phạm tùy nghi có giá trị pháp lý thấp hơn và ngoài việc bị xóa bỏ theo thỏa thuận của các bên thì còn bị xóa bỏ nếu trái với quy phạm mệnh lệnh chung mới hình thành. Các phương án A, B, D đều hiểu sai tính tối cao của quy phạm mệnh lệnh."
                       },
                       {
-                          "id":  "qz23",
-                          "exp":  "Trụ sở ngoại giao bất khả xâm phạm tuyệt đối; trụ sở lãnh sự có ngoại lệ suy đoán đồng ý khi hỏa hoạn/thảm họa (Câu 62, 63, 67).",
-                          "q":  "So với trụ sở cơ quan đại diện ngoại giao, trụ sở cơ quan lãnh sự (VCCR 1963) khác biệt ở điểm nào?",
+                          "id":  "qz_d1_12",
+                          "day":  1,
+                          "q":  "Khi đối chiếu toàn diện quy phạm mệnh lệnh chung (jus cogens) và quy phạm tùy nghi trong Luật Quốc tế, cặp nhận định nào sau đây phản ánh đúng cả điểm tương đồng lẫn điểm khác biệt?",
                           "opts":  [
-                                       "Bất khả xâm phạm tuyệt đối hơn ngoại giao",
-                                       "Bất khả xâm phạm hạn chế hơn: có thể suy đoán đồng ý cho vào khi có hỏa hoạn hoặc thảm họa cần hành động bảo vệ khẩn cấp",
-                                       "Không có bất kỳ quyền bất khả xâm phạm nào",
-                                       "Chỉ được bảo vệ vào ban ngày"
-                                   ],
-                          "ans":  1,
-                          "day":  8
-                      },
-                      {
-                          "id":  "qz24",
-                          "exp":  "Điều 31(1) VCDR 1961 quy định 3 ngoại lệ: bất động sản tư nhân, thừa kế cá nhân, hoạt động nghề nghiệp/thương mại ngoài chức năng chính thức (Câu 64).",
-                          "q":  "3 ngoại lệ mà Viên chức ngoại giao KHÔNG được miễn trừ tài phán dân sự và hành chính tại nước nhận gồm:",
-                          "opts":  [
-                                       "Tai nạn giao thông, vay ngân hàng, ly hôn",
-                                       "Bất động sản tư nhân tại nước nhận; Thừa kế tư cách cá nhân; Hoạt động nghề nghiệp/thương mại ngoài công vụ",
-                                       "Hợp đồng thuê nhà đại sứ quán, mua thực phẩm, thuê người giúp việc",
-                                       "Mọi vụ kiện dân sự trên 1.000 USD"
-                                   ],
-                          "ans":  1,
-                          "day":  8
-                      },
-                      {
-                          "id":  "qz25",
-                          "exp":  "Quốc gia có quyền năng đầy đủ và tự nhiên; IGO có quyền năng phái sinh, hạn chế trong phạm vi điều lệ sáng lập (Câu 69, 70).",
-                          "q":  "Điểm khác nhau giữa quyền năng chủ thể LQT của Tổ chức quốc tế liên chính phủ (IGO) và Quốc gia là:",
-                          "opts":  [
-                                       "IGO có quyền năng tự nhiên, đầy đủ như quốc gia",
-                                       "IGO có quyền năng phái sinh, hạn chế do các quốc gia thành viên trao cho trong điều lệ",
-                                       "IGO có lãnh thổ và dân cư riêng",
-                                       "IGO có thể làm nguyên đơn tại Tòa ICJ"
-                                   ],
-                          "ans":  1,
-                          "day":  9
-                      },
-                      {
-                          "id":  "qz26",
-                          "exp":  "Các trường hợp không dẫn độ gồm: công dân nước mình, tội phạm chính trị, hết thời hiệu truy cứu, không thỏa mãn tội phạm kép... (Câu 73, 75).",
-                          "q":  "Trường hợp nào sau đây thuộc diện KHÔNG dẫn độ tội phạm phổ biến trong thực tiễn LQT và Việt Nam?",
-                          "opts":  [
-                                       "Tội phạm giết người thông thường",
-                                       "Tội phạm chính trị và công dân của chính quốc gia được yêu cầu dẫn độ",
-                                       "Tội phạm buôn bán ma túy xuyên quốc gia là người nước ngoài",
-                                       "Tội phạm lừa đảo đáp ứng nguyên tắc tội phạm kép"
-                                   ],
-                          "ans":  1,
-                          "day":  9
-                      },
-                      {
-                          "id":  "qz27",
-                          "exp":  "Tội phạm quốc tế xâm hại trực tiếp nền hòa bình, an ninh nhân loại và có thể bị tài phán hình sự quốc tế (như ICC) truy tố (Câu 76).",
-                          "q":  "Khác biệt cơ bản giữa \u0027Tội phạm quốc tế\u0027 (như diệt chủng, tội ác chiến tranh) và \u0027Tội phạm có tính chất quốc tế\u0027 là:",
-                          "opts":  [
-                                       "Tội phạm quốc tế do tòa án quốc tế hoặc tòa quốc gia xét xử, xâm phạm trật tự/hòa bình nhân loại; tội phạm có tính chất QT chủ yếu do tòa án quốc gia xét xử trên cơ sở hợp tác",
-                                       "Không có điểm gì khác nhau",
-                                       "Tội phạm có tính chất QT chỉ do HĐBA xét xử",
-                                       "Tội phạm quốc tế chỉ là vi phạm hành chính"
+                                       "Cả hai đều là quy phạm LQT có thể bị thay đổi, hủy bỏ; tuy nhiên quy phạm mệnh lệnh ít về số lượng và tác động mọi lĩnh vực, còn quy phạm tùy nghi chiếm đa số.",
+                                       "Cả hai đều có thể bị xóa bỏ theo thỏa thuận song phương giữa các bên liên quan; tuy nhiên quy phạm mệnh lệnh chỉ điều chỉnh các tranh chấp về chủ quyền lãnh thổ.",
+                                       "Quy phạm mệnh lệnh không bao giờ có thể bị thay đổi hay hủy bỏ; trong khi quy phạm tùy nghi áp dụng bắt buộc cho mọi chủ thể trong đời sống quốc tế.",
+                                       "Quy phạm tùy nghi chiếm số lượng ít hơn nhưng điều chỉnh mọi lĩnh vực đời sống quốc tế; trong khi quy phạm mệnh lệnh chỉ tập trung vào một vài lĩnh vực cụ thể."
                                    ],
                           "ans":  0,
-                          "day":  9
+                          "exp":  "Theo Câu 8, điểm giống nhau là cả hai đều là quy phạm LQT, quy định quyền và nghĩa vụ giữa các bên và đều có thể bị thay đổi, hủy bỏ (quy phạm mệnh lệnh bị thay đổi bởi quy phạm mệnh lệnh khác). Về khác biệt, quy phạm mệnh lệnh ít về số lượng nhưng bao quát mọi lĩnh vực và mọi chủ thể, còn quy phạm tùy nghi chiếm đa số ở một vài lĩnh vực cụ thể."
                       },
                       {
-                          "id":  "qz28",
-                          "exp":  "Chỉ các Quốc gia mới có quyền làm các bên tranh tụng tại ICJ; cơ quan LHQ chỉ có quyền xin Ý kiến tư vấn (Câu 81).",
-                          "q":  "Theo Điều 34 Quy chế Tòa án Công lý Quốc tế (ICJ), chủ thể nào có tư cách là các bên trong vụ việc tranh chấp trước Tòa?",
+                          "id":  "qz_d2_01",
+                          "day":  2,
+                          "q":  "Quốc gia X không trực tiếp đưa quân đội vượt biên giới tấn công Quốc gia Z, nhưng lại cho phép Quốc gia Y sử dụng căn cứ trên lãnh thổ của mình làm bàn đạp xâm lược Quốc gia Z, đồng thời tài trợ các nhóm lính đánh thuê xâm nhập phá hoại Quốc gia Z. Theo nguyên tắc cấm đe dọa sử dụng hay sử dụng vũ lực, hành vi của Quốc gia X được đánh giá ra sao?",
                           "opts":  [
-                                       "Chỉ các Quốc gia",
-                                       "Quốc gia và Tổ chức quốc tế IGO",
-                                       "Quốc gia, IGO và cá nhân",
-                                       "Mọi công ty đa quốc gia"
-                                   ],
-                          "ans":  0,
-                          "day":  10
-                      },
-                      {
-                          "id":  "qz29",
-                          "exp":  "Cả hai đều ra phán quyết bắt buộc, nhưng Trọng tài linh hoạt hơn cho phép các bên chọn trọng tài viên, quy tắc tố tụng và luật áp dụng (Câu 80, 85).",
-                          "q":  "Điểm khác nhau cốt lõi giữa Trọng tài quốc tế và Tòa án quốc tế (như ICJ) là:",
-                          "opts":  [
-                                       "Phán quyết trọng tài không có giá trị bắt buộc",
-                                       "Trong Trọng tài quốc tế, các bên được tự do hơn trong việc chọn trọng tài viên, thủ tục và luật áp dụng",
-                                       "Tòa án quốc tế có thẩm quyền đương nhiên không cần sự đồng ý",
-                                       "Trọng tài quốc tế chỉ giải quyết tranh chấp dân sự trong nước"
+                                       "Không bị coi là vi phạm nguyên tắc cấm sử dụng vũ lực vì Quốc gia X chưa trực tiếp điều động lực lượng quân đội chính quy của mình.",
+                                       "Vi phạm trực tiếp nguyên tắc vì hành vi cho mượn lãnh thổ xâm lược nước thứ ba và hỗ trợ lực lượng đánh thuê đều bị nghiêm cấm.",
+                                       "Được miễn trừ trách nhiệm pháp lý nếu Quốc gia X chỉ tiến hành hỗ trợ về mặt chính trị, kinh tế mà không tuyên bố đe dọa quân sự công khai.",
+                                       "Thuộc ngoại lệ hợp pháp của nguyên tắc nếu Quốc gia X cho rằng việc làm này nhằm ngăn ngừa một cuộc xung đột tiềm ẩn trong khu vực."
                                    ],
                           "ans":  1,
-                          "day":  10
+                          "exp":  "Theo Câu 9, hành vi sử dụng vũ lực có thể do chính quốc gia tiến hành hoặc thông qua chủ thể khác, và nguyên tắc nghiêm cấm cả việc cho quốc gia khác dùng lãnh thổ mình để xâm lược nước thứ ba hay tổ chức, khuyến khích lực lượng phi chính quy, lính đánh thuê xâm nhập nước khác."
                       },
                       {
-                          "id":  "qz30",
-                          "exp":  "TNPL Khách quan phát sinh từ hành vi LQT không cấm nhưng gây thiệt hại nghiêm trọng (nguồn nguy hiểm cao độ) và KHÔNG đặt ra các trường hợp miễn trừ như TNPL Chủ quan (Câu 89, 90, 91).",
-                          "q":  "Khác biệt lớn nhất về trường hợp miễn trách nhiệm giữa TNPL QT Chủ quan và TNPL QT Khách quan là:",
+                          "id":  "qz_d2_02",
+                          "day":  2,
+                          "q":  "Sau khi phát hiện tàu chiến nước ngoài đang có dấu hiệu tập trận gần vùng biển tiếp giáp lãnh hải, Quốc gia A chủ động tấn công phủ đầu để tự vệ, không báo cáo Hội đồng Bảo an Liên hợp quốc và tiếp tục chiến dịch ngay cả khi Hội đồng Bảo an đã thông qua biện pháp can thiệp. Hành vi của Quốc gia A vi phạm những điều kiện nào của quyền tự vệ hợp pháp?",
                           "opts":  [
-                                       "TNPL Chủ quan có 4 trường hợp miễn (bất khả kháng, tự vệ, trả đũa, đồng ý); TNPL Khách quan KHÔNG đặt ra vấn đề miễn trách nhiệm",
-                                       "TNPL Khách quan được miễn khi có sự kiện bất khả kháng",
-                                       "TNPL Chủ quan không bao giờ được miễn",
-                                       "Cả hai đều miễn trách nhiệm nếu không cố ý"
+                                       "Chỉ vi phạm nghĩa vụ báo cáo Hội đồng Bảo an vì quyền tự vệ cho phép quốc gia chủ động đánh phủ đầu nếu thấy nguy cơ đe dọa an ninh.",
+                                       "Không vi phạm điều kiện nào vì quyền tự vệ hợp pháp trao toàn quyền quyết định cho quốc gia bị đe dọa mà không bị giới hạn thời điểm kết thúc.",
+                                       "Chỉ vi phạm nguyên tắc tương xứng chứ không vi phạm thời điểm chấm dứt vì nghị quyết của Hội đồng Bảo an chỉ mang tính khuyến nghị.",
+                                       "Vi phạm đồng thời cả ba điều kiện: chưa bị tấn công vũ trang trước, không báo cho Hội đồng Bảo an và không dừng khi có can thiệp."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 9, quyền tự vệ hợp pháp chỉ mang tính chất tình thế và phải đáp ứng đủ điều kiện: đã bị tấn công vũ trang trước, hành vi tự vệ tương xứng, báo ngay cho Hội đồng Bảo an và chấm dứt ngay khi Hội đồng Bảo an có biện pháp can thiệp."
+                      },
+                      {
+                          "id":  "qz_d2_03",
+                          "day":  2,
+                          "q":  "Một quy định tập quán quốc tế mới về khai thác tài nguyên ngoài khơi vừa chính thức hình thành xong. Quốc gia M nhận thấy quy định này bất lợi cho mình nên ngay lập tức gửi công hàm phản đối mạnh mẽ lần đầu tiên. Liệu Quốc gia M có thoát khỏi sự ràng buộc của tập quán quốc tế này hay không?",
+                          "opts":  [
+                                       "Không, vì ngoại lệ phản đối liên tục chỉ có hiệu lực khi quốc gia phản đối ngay từ lúc thực tiễn chung mới manh nha hình thành.",
+                                       "Có, vì tập quán quốc tế chỉ ràng buộc những quốc gia nào đã bỏ phiếu hoặc ký văn bản thể hiện sự đồng ý minh thị như điều ước.",
+                                       "Có, vì bất kỳ quốc gia có chủ quyền nào cũng được quyền đơn phương tuyên bố từ chối áp dụng tập quán quốc tế khi phát sinh tranh chấp.",
+                                       "Không, vì tập quán quốc tế mang tính bắt buộc tuyệt đối và không tồn tại bất kỳ ngoại lệ nào tương tự các nguyên tắc pháp luật chung."
                                    ],
                           "ans":  0,
-                          "day":  10
+                          "exp":  "Theo Câu 10, tập quán quốc tế ràng buộc tất cả các quốc gia trừ hai ngoại lệ: quốc gia phản đối liên tục ngay từ đầu và tập quán khu vực. Sự phản đối chỉ có hiệu lực nếu tiến hành liên tục ngay khi thực tiễn chung mới manh nha xuất hiện; khi quy định đã đạt tư cách tập quán thì phản đối đã quá trễ."
+                      },
+                      {
+                          "id":  "qz_d2_04",
+                          "day":  2,
+                          "q":  "Khi phân tích vai trò của \"các nguyên tắc pháp luật chung\" theo Điều 38(1)(c) Quy chế Tòa ICJ so với \"các nguyên tắc cơ bản của Luật Quốc tế\" như nguyên tắc cấm vũ lực, nhận định nào sau đây nêu đúng điểm khác biệt giữa hai khái niệm này?",
+                          "opts":  [
+                                       "Nguyên tắc pháp luật chung chỉ áp dụng trong phạm vi khu vực, còn nguyên tắc cơ bản của LQT chỉ có hiệu lực bổ trợ không bắt buộc.",
+                                       "Nguyên tắc pháp luật chung do Đại hội đồng Liên hợp quốc ban hành thành nghị quyết, còn nguyên tắc cơ bản chỉ tồn tại dưới dạng học thuyết.",
+                                       "Nguyên tắc pháp luật chung là một nguồn tự ràng buộc không ngoại lệ giúp tránh non liquet, còn nguyên tắc cơ bản phụ thuộc vào nguồn ghi nhận.",
+                                       "Nguyên tắc cơ bản của LQT không ràng buộc quốc gia ngoài Liên hợp quốc, trong khi nguyên tắc pháp luật chung chỉ ràng buộc các bên ký thỏa thuận."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 10, các nguyên tắc pháp luật chung là một nguồn của LQT giúp tòa tránh ra phán quyết non liquet, có hiệu lực ràng buộc tự thân với mọi quốc gia không ngoại lệ. Ngược lại, các nguyên tắc cơ bản của LQT là nhóm quy định trọng yếu có giá trị pháp lý phụ thuộc vào nguồn ghi nhận chúng (như Hiến chương LHQ và tập quán quốc tế)."
+                      },
+                      {
+                          "id":  "qz_d2_05",
+                          "day":  2,
+                          "q":  "Tại một cuộc họp báo quốc tế, Tổng thống của Quốc gia N tuyên bố dứt khoát trước cộng đồng thế giới rằng Quốc gia N cam kết sẽ chấm dứt vĩnh viễn mọi cuộc thử nghiệm vũ khí gây ô nhiễm tại khu vực biển lân cận. Dựa trên thực tiễn vụ Thử hạt nhân của Tòa ICJ, yếu tố quyết định làm phát sinh nghĩa vụ pháp lý quốc tế của tuyên bố này là gì?",
+                          "opts":  [
+                                       "Tuyên bố phải được lập thành văn kiện song phương có chữ ký xác nhận của các quốc gia láng giềng liên quan trực tiếp.",
+                                       "Ý định chịu ràng buộc của quốc gia thể hiện qua người đại diện có thẩm quyền, nội dung chính xác và hoàn cảnh đưa ra tuyên bố trên cơ sở nguyên tắc thiện chí.",
+                                       "Tuyên bố phải được Ủy ban Luật pháp Quốc tế (ILC) đưa vào phụ lục của một án lệ thường trực mới có hiệu lực ràng buộc.",
+                                       "Hình thức văn bản công chứng ngoại giao của tuyên bố và việc nó được giải thích theo hướng mở rộng tối đa phạm vi nghĩa vụ."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 10 (Vụ Thử hạt nhân của ICJ), hình thức không quan trọng bằng ý định chịu ràng buộc của quốc gia và nguyên tắc thiện chí; căn cứ xác định gồm tư cách đại diện của người tuyên bố, nội dung chính xác và hoàn cảnh phát ngôn (lưu ý tuyên bố tự giới hạn tự do hành động phải giải thích theo hướng hẹp)."
+                      },
+                      {
+                          "id":  "qz_d2_06",
+                          "day":  2,
+                          "q":  "Trong một vụ tranh chấp lãnh thổ tại Tòa án Công lý Quốc tế (ICJ), Quốc gia X viện dẫn một phán quyết cũ của ICJ giữa hai quốc gia khác và một công trình nghiên cứu của Ủy ban Luật pháp Quốc tế (ILC) để bảo vệ lập luận của mình. Nhận xét nào sau đây đúng nhất về giá trị pháp lý của hai nguồn viện dẫn này?",
+                          "opts":  [
+                                       "Phán quyết cũ của ICJ ràng buộc tuyệt đối mọi quốc gia thành viên LHQ kể cả bên ngoài vụ việc, còn công trình của ILC ràng buộc nếu được đa số học giả tán thành.",
+                                       "Cả phán quyết cũ của ICJ lẫn công trình của ILC đều trực tiếp tạo ra quy phạm điều ước mới bắt buộc Tòa phải áp dụng tương tự tiền lệ bất biến.",
+                                       "Công trình của ILC có sức nặng pháp lý cao hơn phán quyết của ICJ vì ILC trực thuộc Liên hợp quốc nên có giá trị đại diện cho ý chí của 194 quốc gia.",
+                                       "Cả hai đều là nguồn bổ trợ giúp xác định, giải thích quy phạm; án lệ ICJ chỉ ràng buộc các bên tranh chấp (Điều 59), còn công trình ILC không ràng buộc."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 10, phán quyết của ICJ theo Điều 59 Quy chế chỉ ràng buộc các bên trong vụ kiện đó; đối với các quốc gia khác nó là nguồn bổ trợ (dù có sức nặng cao để đảm bảo tính thống nhất). Các dự thảo kèm thuyết minh của ILC được xếp vào nhóm ý kiến học giả (không phải đại diện ngoại giao), không có hiệu lực ràng buộc và sức nặng kém hơn án lệ."
+                      },
+                      {
+                          "id":  "qz_d2_07",
+                          "day":  2,
+                          "q":  "Hai quốc gia ký một văn kiện mang tên \"Tuyên bố chung\" bằng văn bản để thiết lập khuôn khổ hợp tác kinh tế khu vực nhưng không đặt tên là \"Hiệp định\" hay \"Công ước\", và văn kiện này cũng không chia thành từng điều khoản cụ thể. Theo lý luận về điều ước quốc tế, văn kiện trên được đánh giá như thế nào?",
+                          "opts":  [
+                                       "Vẫn có thể là ĐƯQT nếu do LQT điều chỉnh, vì tên gọi không phân cấp giá trị pháp lý và ĐƯQT không bắt buộc phải luôn có điều khoản.",
+                                       "Không thể là điều ước quốc tế vì theo quy định bắt buộc của Luật Quốc tế, chỉ văn kiện có tên Hiệp định hoặc Công ước mới có giá trị pháp lý cao nhất.",
+                                       "Chỉ được xem là Điều ước Quân tử bất thành văn vì không tuân thủ cấu trúc ba phần bắt buộc gồm mở đầu, các điều khoản nội dung và kết luận.",
+                                       "Bắt buộc phải được soạn thảo đồng thời bằng cả sáu ngôn ngữ chính thức của Liên hợp quốc thì mới đủ điều kiện công nhận tư cách điều ước quốc tế."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 11, ĐƯQT không phụ thuộc vào tên gọi và tên gọi cũng không phân định giá trị pháp lý cao hay thấp (khác văn bản luật quốc gia). Dù thông thường có kết cấu 3 phần với các điều khoản quyền và nghĩa vụ, vẫn có ĐƯQT không gồm điều khoản nào như Tuyên bố thành lập ASEAN. Ngoại lệ Điều ước Quân tử chỉ áp dụng cho dạng bất thành văn."
+                      },
+                      {
+                          "id":  "qz_d2_08",
+                          "day":  2,
+                          "q":  "Ủy ban nhân dân một tỉnh biên giới của Việt Nam dự định ký kết trực tiếp một văn bản hợp tác với chính quyền địa phương nước láng giềng để chính thức phân định lại đoạn đường biên giới trên bộ giữa hai địa phương. Căn cứ Luật Thỏa thuận quốc tế năm 2020, văn bản này có hợp lệ với tư cách \"thỏa thuận quốc tế\" hay không?",
+                          "opts":  [
+                                       "Hợp lệ, vì UBND cấp tỉnh là chủ thể được phép ký thỏa thuận quốc tế trong mọi lĩnh vực miễn là phù hợp với pháp luật của hai địa phương.",
+                                       "Hợp lệ nếu văn bản này được lập dưới dạng điều ước quốc tế cấp địa phương chịu sự điều chỉnh trực tiếp của Công ước Viên năm 1969.",
+                                       "Không hợp lệ, vì dù UBND cấp tỉnh có quyền ký thỏa thuận quốc tế nhưng không được bao gồm nội dung về biên giới, lãnh thổ, chủ quyền quốc gia.",
+                                       "Không hợp lệ chỉ vì UBND cấp tỉnh không phải là bên ký kết hợp pháp của thỏa thuận quốc tế mà thẩm quyền này thuộc riêng Tòa án nhân dân tối cao."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo bảng so sánh ở Câu 12, HĐND và UBND cấp tỉnh thuộc nhóm chủ thể có thể ký thỏa thuận quốc tế, nhưng nội dung thỏa thuận quốc tế tuyệt đối không được bao gồm các vấn đề về hòa bình, an ninh, biên giới, lãnh thổ, chủ quyền quốc gia, quyền và nghĩa vụ cơ bản công dân, tham gia tổ chức liên chính phủ hay ODA cấp Nhà nước/Chính phủ."
+                      },
+                      {
+                          "id":  "qz_d2_09",
+                          "day":  2,
+                          "q":  "Tòa án nhân dân tối cao Việt Nam ký kết một văn bản hợp tác tư pháp (thuộc phạm vi Luật Thỏa thuận quốc tế 2020) với Tòa án nhân dân tối cao Lào. Hệ quả pháp lý và khuôn khổ điều chỉnh đối với văn bản này có điểm gì khác biệt căn bản so với một điều ước quốc tế?",
+                          "opts":  [
+                                       "Văn bản này làm phát sinh nghĩa vụ pháp lý quốc tế cho Chính phủ Việt Nam và chịu sự điều chỉnh trực tiếp của Công ước Viên 1969 về luật điều ước.",
+                                       "Chỉ ràng buộc hai cơ quan ký kết, không phát sinh nghĩa vụ PLQT của Nhà nước Việt Nam và phải phù hợp ĐƯQT, Hiến pháp, pháp luật các bên.",
+                                       "Văn bản này đứng ngang hàng với điều ước quốc tế song phương về mặt hiệu lực nhưng chỉ được miễn thủ tục phê chuẩn của Quốc hội Việt Nam.",
+                                       "Văn bản này chỉ có giá trị tham khảo khuyến nghị hoàn toàn không ràng buộc ngay cả đối với hai cơ quan Tòa án nhân dân tối cao đã trực tiếp ký kết."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 12, thỏa thuận quốc tế hợp tác giữa TANDTC Việt Nam và TANDTC Lào chỉ có giá trị ràng buộc đối với cơ quan tham gia ký kết chứ không làm phát sinh, thay đổi, chấm dứt quyền và nghĩa vụ của nước CHXHCN Việt Nam theo PLQT; quá trình ký và thực hiện phải phù hợp với các ĐƯQT Việt Nam là thành viên cùng lĩnh vực, Hiến pháp và pháp luật các bên."
+                      },
+                      {
+                          "id":  "qz_d2_10",
+                          "day":  2,
+                          "q":  "Trưởng đoàn đàm phán của Quốc gia A thực hiện \"ký tham chiếu\" (Ad Referendum) vào một điều ước quốc tế song phương không có điều khoản yêu cầu phê chuẩn, nhưng sau đó cơ quan có thẩm quyền trong nước của Quốc gia A từ chối chấp thuận chữ ký này. Hiệu lực của điều ước sẽ được xác định như thế nào?",
+                          "opts":  [
+                                       "Điều ước vẫn tự động có hiệu lực vì văn bản không có điều khoản quy định phải tiến hành thủ tục phê chuẩn hay phê duyệt.",
+                                       "Điều ước bị coi là đã được ký đầy đủ nên Quốc gia A bắt buộc phải thực hiện thủ tục phê chuẩn tại Quốc hội mới được từ chối.",
+                                       "Điều ước có hiệu lực tạm thời đối với Quốc gia A giống như trường hợp ký tắt sau khi kết thúc giai đoạn đàm phán.",
+                                       "Chưa làm phát sinh hiệu lực ràng buộc với Quốc gia A vì ký Ad Referendum đòi hỏi có sự chấp thuận tiếp theo của cơ quan có thẩm quyền."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 13, ký Ad Referendum (ký tham chiếu) là chữ ký có điều kiện phải có sự đồng ý tiếp sau đó của cơ quan có thẩm quyền theo pháp luật quốc gia; nó chỉ làm phát sinh hiệu lực nếu cơ quan có thẩm quyền tỏ rõ sự chấp thuận chữ ký này. Phương án A nhầm với ký đầy đủ, B và C hiểu sai bản chất ký tắt và ký tham chiếu."
+                      },
+                      {
+                          "id":  "qz_d2_11",
+                          "day":  2,
+                          "q":  "Một điều ước quốc tế đa phương về môi trường đã có hiệu lực từ 5 năm trước và hết thời hạn ký kết. Quốc gia V trước đây không tham gia đàm phán, soạn thảo nay muốn trở thành thành viên ràng buộc bởi điều ước này. Quốc gia V phải sử dụng cơ chế nào và lưu ý điều gì về nghĩa vụ sau khi ký?",
+                          "opts":  [
+                                       "Áp dụng hình thức gia nhập (chỉ dành cho ĐƯQT đa phương), đồng thời lưu ý việc ký văn bản không tạo nghĩa vụ bắt buộc phải phê chuẩn, phê duyệt.",
+                                       "Sử dụng hình thức ký tắt bổ sung cho ĐƯQT song phương hoặc đa phương, sau đó bắt buộc phải phê duyệt tại Chính phủ theo nguyên tắc Pacta sunt servanda.",
+                                       "Thực hiện đồng thời cả hai thủ tục là Quốc hội phê chuẩn và Chính phủ phê duyệt vì đây là điều ước quốc tế đã phát sinh hiệu lực trước đó.",
+                                       "Chỉ cần tuyên bố gia nhập bằng miệng tại hội nghị các bên vì gia nhập chỉ áp dụng đối với Điều ước Quân tử song phương sau chiến tranh."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 13, gia nhập chỉ áp dụng cho ĐƯQT đa phương khi quốc gia không tham gia quá trình hình thành văn bản mà xác nhận ràng buộc khi đã hết hạn ký hoặc điều ước đã có hiệu lực. Ngoài ra, giữa phê chuẩn và phê duyệt chỉ cần thực hiện một thủ tục (nếu điều ước yêu cầu) và việc ký không tạo nghĩa vụ dứt khoát phải phê chuẩn/phê duyệt."
+                      },
+                      {
+                          "id":  "qz_d2_12",
+                          "day":  2,
+                          "q":  "Khi tra cứu các loại nguồn được viện dẫn trong thực tiễn Luật Quốc tế hiện đại, một sinh viên nhận thấy danh sách nguồn được áp dụng rộng hơn so với những gì được liệt kê tại Khoản 1 Điều 38 Quy chế Tòa án Công lý Quốc tế (ICJ). Cặp nguồn nào sau đây xuất hiện từ \"cơ sở thực tiễn\" mà không được liệt kê trong Điều 38(1)?",
+                          "opts":  [
+                                       "Các nguyên tắc pháp luật chung và học thuyết của các học giả có uy tín cao nhất.",
+                                       "Nghị quyết của các tổ chức quốc tế liên chính phủ và hành vi pháp lý đơn phương của quốc gia.",
+                                       "Tập quán quốc tế hình thành trong khu vực và phán quyết của các cơ quan tài phán quốc tế.",
+                                       "Điều ước quốc tế song phương và phán quyết trọng tài ad hoc giải quyết tranh chấp thương mại."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 14, Khoản 1 Điều 38 Quy chế Tòa ICJ là cơ sở pháp lý ghi nhận 5 loại nguồn (điều ước, tập quán, nguyên tắc PL chung, phán quyết tài phán, học thuyết luật gia). Hai loại nguồn bổ sung được thừa nhận trên cơ sở thực tiễn ngoài Điều 38(1) là nghị quyết của tổ chức quốc tế liên chính phủ và hành vi pháp lý đơn phương của quốc gia."
+                      },
+                      {
+                          "id":  "qz_d2_13",
+                          "day":  2,
+                          "q":  "Trong phiên họp thông qua văn bản dự thảo một điều ước quốc tế đa phương có 50 quốc gia tham gia đàm phán, có 45 nước tán thành và 5 nước bỏ phiếu trắng (không thể hiện quan điểm phản đối). Văn bản dự thảo này có được thông qua hay không nếu hội nghị áp dụng nguyên tắc đồng thuận (consensus)?",
+                          "opts":  [
+                                       "Không được thông qua, vì nguyên tắc đồng thuận đòi hỏi 100% số quốc gia tham gia đều phải bỏ phiếu tán thành như nguyên tắc nhất trí.",
+                                       "Không được thông qua, vì bỏ phiếu trắng đồng nghĩa với sự phản đối ngầm định đối với toàn bộ văn bản dự thảo điều ước.",
+                                       "Được thông qua, vì nguyên tắc đồng thuận chỉ đòi hỏi không có quốc gia nào phản đối nên phiếu trắng không cản trở việc thông qua.",
+                                       "Chỉ được thông qua nếu hội nghị chuyển từ hình thức biểu quyết công khai sang hình thức bỏ phiếu kín để loại trừ phiếu trắng."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 15 và Câu 17, nguyên tắc nhất trí đòi hỏi tất cả các bên tham gia đều bỏ phiếu tán thành, còn nguyên tắc đồng thuận chỉ đòi hỏi không có quốc gia nào phản đối (phiếu trắng được hiểu là không thể hiện quan điểm nên không cản trở đồng thuận)."
+                      },
+                      {
+                          "id":  "qz_d2_14",
+                          "day":  2,
+                          "q":  "Quốc gia X cử Bộ trưởng Bộ Tài chính sang tham dự một hội nghị quốc tế để thay mặt Quốc gia X trực tiếp ký kết một Công ước đa phương về bảo vệ môi trường biển (không thuộc lĩnh vực quản lý của Bộ Tài chính). Theo Điều 7 Công ước Viên 1969, vị Bộ trưởng này cần điều kiện gì để ký hợp lệ?",
+                          "opts":  [
+                                       "Phải xuất trình giấy ủy quyền hoặc thư ủy nhiệm thích hợp của cơ quan có thẩm quyền vì không thuộc nhóm đại diện đương nhiên theo Điều 7.",
+                                       "Không cần giấy ủy quyền vì mọi Bộ trưởng trong thành phần Chính phủ đều có thẩm quyền đại diện đương nhiên toàn quyền như Bộ trưởng Bộ Ngoại giao.",
+                                       "Được miễn giấy ủy quyền với điều kiện phải thực hiện ký tắt trước tại hội nghị rồi chờ Trưởng đoàn ngoại giao của nước tiếp nhận phê duyệt.",
+                                       "Chỉ được ký sau khi Hội nghị quốc tế thông qua nghị quyết riêng theo nguyên tắc nhất trí công nhận tư cách đại diện đương nhiên của Bộ trưởng này."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Điều 7 Công ước Viên 1969 (Câu 16), chỉ Nguyên thủ quốc gia, Người đứng đầu Chính phủ và Bộ trưởng Ngoại giao mới có thẩm quyền đương nhiên rộng; Trưởng đoàn ngoại giao chỉ có thẩm quyền thông qua văn bản với nước tiếp nhận và Đại diện tại HNQT/TCQT chỉ thông qua văn bản tại đó. Bộ trưởng chuyên ngành ký ĐƯQT ngoài phạm vi quản lý phải xuất trình giấy ủy quyền hoặc thư ủy nhiệm thích hợp."
+                      },
+                      {
+                          "id":  "qz_d3_01",
+                          "day":  3,
+                          "q":  "Khi ký kết một điều ước quốc tế song phương, đại diện quốc gia A đã vượt quá thẩm quyền theo quy định của pháp luật trong nước nhưng nội dung điều ước không trái các nguyên tắc cơ bản của luật quốc tế. Theo Công ước Viên năm 1969, hệ quả pháp lý nào sau đây là chính xác?",
+                          "opts":  [
+                                       "Điều ước vô hiệu tuyệt đối ngay từ thời điểm ký kết theo Điều 51 đến Điều 53 Công ước Viên 1969, không thể khắc phục bằng sự thỏa thuận lại.",
+                                       "Điều ước vô hiệu tương đối theo Điều 46 đến Điều 50 Công ước Viên 1969, vẫn có thể có hiệu lực nếu không ảnh hưởng nghiêm trọng nội dung và các bên nhất trí.",
+                                       "Điều ước đương nhiên có hiệu lực đầy đủ vì quốc gia không được viện dẫn quy định pháp luật trong nước về thẩm quyền để phủ nhận cam kết đã ký.",
+                                       "Điều ước chỉ bị tạm đình chỉ hiệu lực đối với riêng điều khoản liên quan đến thẩm quyền ký kết, còn các điều khoản khác vẫn có hiệu lực ngay."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 18, vi phạm quy định pháp luật các bên về thủ tục, thẩm quyền ký kết chỉ làm điều ước vô hiệu tương đối (Điều 46–50 Công ước Viên 1969) và vẫn có thể có hiệu lực nếu không ảnh hưởng nghiêm trọng nội dung và các bên nhất trí; khác với vô hiệu tuyệt đối (Điều 51–53) khi vi phạm tự nguyện, bình đẳng hoặc trái nguyên tắc cơ bản LQT."
+                      },
+                      {
+                          "id":  "qz_d3_02",
+                          "day":  3,
+                          "q":  "Quốc gia X và quốc gia Y ký kết một điều ước quốc tế song phương xác lập biên giới lãnh thổ trên đất liền. Vài năm sau, một biến cố khách quan làm thay đổi hoàn toàn bối cảnh thực thi mà hai bên không thể dự liệu trước khi ký kết. Quốc gia X có quyền viện dẫn sự thay đổi cơ bản về hoàn cảnh khách quan để chấm dứt điều ước này không?",
+                          "opts":  [
+                                       "Có quyền chấm dứt nếu chứng minh biến cố hoàn toàn khách quan, không do bên nào cố tình tạo ra và làm mất điều kiện thực hiện nghĩa vụ.",
+                                       "Có quyền tạm đình chỉ trong 12 tháng để đàm phán lại, nếu không đạt thỏa thuận mới thì được phép đơn phương chấm dứt hoàn toàn điều ước.",
+                                       "Không được phép áp dụng vì điều khoản về thay đổi cơ bản hoàn cảnh khách quan không được viện dẫn đối với các điều ước quốc tế về biên giới lãnh thổ.",
+                                       "Chỉ không được phép áp dụng nếu biến cố khách quan đó bắt nguồn từ sự thay đổi chế độ chính trị hoặc sự sụp đổ của một bên ký kết."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 18, sự thay đổi cơ bản về hoàn cảnh khách quan (khoản 2 Điều 62 Công ước Viên 1969) không được áp dụng đối với các điều ước quốc tế về biên giới lãnh thổ (cũng như trường hợp do một bên cố tình tạo ra hoặc xuất hiện quy phạm jus cogens mới trái với điều ước)."
+                      },
+                      {
+                          "id":  "qz_d3_03",
+                          "day":  3,
+                          "q":  "Trong một điều ước quốc tế đa phương không cấm bảo lưu, quốc gia A đưa ra tuyên bố bảo lưu hợp lệ một điều khoản ở giai đoạn xác nhận sự ràng buộc. Quốc gia D phản đối bảo lưu của A nhưng không phản đối quan hệ điều ước giữa hai nước. Hệ quả pháp lý giữa A và D là gì?",
+                          "opts":  [
+                                       "Quan hệ điều ước giữa A và D vẫn tồn tại và điều khoản bảo lưu do A đưa ra được áp dụng thay thế trực tiếp cho điều khoản gốc trong điều ước.",
+                                       "Quan hệ điều ước giữa A và D chấm dứt hoàn toàn do thiếu sự thống nhất ý chí tuyệt đối tại thời điểm xác nhận ràng buộc đối với điều khoản bảo lưu.",
+                                       "Điều khoản bảo lưu của A tự động có hiệu lực áp dụng với D nếu D không gửi thêm văn bản phản đối bổ sung trong thời hạn 12 tháng tiếp theo.",
+                                       "Quan hệ điều ước giữa A và D vẫn tồn tại, nhưng điều khoản bảo lưu của A không được áp dụng và hai bên sẽ cùng đàm phán giải quyết khi phát sinh."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 18, khi quốc gia D phản đối bảo lưu nhưng không phản đối quan hệ điều ước, quan hệ điều ước giữa A và D vẫn tồn tại song điều khoản bảo lưu không áp dụng và hai bên đàm phán giải quyết khi phát sinh. Bẫy nhiễu là nhầm với trường hợp đồng ý bảo lưu (áp dụng điều khoản A đưa ra), phản đối cả quan hệ điều ước (không tồn tại quan hệ điều ước) hoặc im lặng 12 tháng (được coi là đồng ý)."
+                      },
+                      {
+                          "id":  "qz_d3_04",
+                          "day":  3,
+                          "q":  "Nhận định nào sau đây phản ánh CHÍNH XÁC điểm khác biệt giữa điều ước quốc tế và các tuyên bố chính trị trong quan hệ quốc tế?",
+                          "opts":  [
+                                       "Điều ước quốc tế có thể thành văn hoặc bất thành văn và vi phạm phát sinh trách nhiệm pháp lý quốc tế, còn tuyên bố chính trị thành văn nhưng vi phạm không phát sinh trách nhiệm pháp lý.",
+                                       "Cả điều ước quốc tế và tuyên bố chính trị đều chỉ có thể được xây dựng bởi các quốc gia và tổ chức liên chính phủ, nhưng tuyên bố chính trị có thời gian hình thành nhanh hơn.",
+                                       "Tuyên bố chính trị có thể tồn tại dưới cả hình thức thành văn và bất thành văn mang tính linh hoạt, còn điều ước quốc tế bắt buộc phải được ghi nhận bằng hình thức thành văn.",
+                                       "Khi một bên vi phạm tuyên bố chính trị đa phương, các bên khác có quyền khởi kiện ra cơ quan tài phán quốc tế yêu cầu chấm dứt vi phạm nhưng không được đòi bồi thường thiệt hại."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 19, điều ước quốc tế có hình thức thành văn hoặc bất thành văn và vi phạm làm nảy sinh trách nhiệm pháp lý quốc tế; ngược lại, tuyên bố chính trị ghi nhận thành văn (như Tuyên bố hòa hợp Bali 1976), có thể có sự tham gia của tổ chức quốc tế phi chính phủ, không có giá trị ràng buộc pháp lý nên không thể khởi kiện ra cơ quan tài phán quốc tế."
+                      },
+                      {
+                          "id":  "qz_d3_05",
+                          "day":  3,
+                          "q":  "Quốc gia M và một số nước trong khu vực ký văn kiện chung cam kết thiện chí hợp tác ứng xử hòa bình trên vùng biển chung (tương tự DOC năm 2002 giữa ASEAN và Trung Quốc), không qua thủ tục phê chuẩn theo luật điều ước. Khi một bên hành xử trái cam kết trong văn kiện này, bên bị ảnh hưởng có thể xử lý như thế nào theo luật quốc tế?",
+                          "opts":  [
+                                       "Có quyền khởi kiện bên vi phạm ra Tòa án Công lý Quốc tế để yêu cầu xác định trách nhiệm pháp lý quốc tế và bồi thường thiệt hại thực tế phát sinh.",
+                                       "Không thể khởi kiện đòi bồi thường thiệt hại vì đây là tuyên bố chính trị không ràng buộc pháp lý, song vi phạm làm giảm uy tín và có thể bị trả đũa.",
+                                       "Có quyền viện dẫn cơ chế bảo lưu theo Công ước Viên năm 1969 để đơn phương đình chỉ ngay toàn bộ các điều ước song phương khác đang có hiệu lực với bên vi phạm.",
+                                       "Văn kiện vẫn phát sinh trách nhiệm pháp lý quốc tế tương tự điều ước quân tử bất thành văn vì đã thể hiện sự nhất trí công khai giữa nhiều quốc gia có chủ quyền."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 19, DOC năm 2002 (cũng như Tuyên bố Rio 1992) là văn kiện chính trị, không phải điều ước quốc tế nên không có giá trị ràng buộc pháp lý. Vi phạm tuyên bố chính trị không phát sinh trách nhiệm pháp lý quốc tế hay quyền khởi kiện đòi bồi thường thiệt hại tại cơ quan tài phán quốc tế, mà chỉ làm suy giảm uy tín và có thể dẫn đến phản ứng trả đũa."
+                      },
+                      {
+                          "id":  "qz_d3_06",
+                          "day":  3,
+                          "q":  "Sau khi Công ước Viên năm 1961 về quan hệ ngoại giao có hiệu lực, quy phạm tập quán quốc tế về quyền ưu đãi, miễn trừ dành cho viên chức ngoại giao có còn giá trị pháp lý nữa hay không? Vì sao?",
+                          "opts":  [
+                                       "Không còn hiệu lực độc lập vì quy phạm tập quán đó đã được pháp điển hóa hoàn toàn vào điều ước thành văn có tính minh bạch và giá trị áp dụng ưu tiên cao hơn.",
+                                       "Chỉ còn hiệu lực tạm thời đối với các quốc gia đã ký nhưng chưa phê chuẩn Công ước Viên 1961, sau đó sẽ tự động bị thay thế hoàn toàn bởi quy phạm điều ước.",
+                                       "Vẫn tồn tại độc lập, song song và giữ nguyên giá trị ràng buộc với tư cách tập quán quốc tế vì hai loại nguồn cơ bản này có giá trị ngang nhau và không loại trừ nhau.",
+                                       "Tự động chuyển hóa thành nguồn bổ trợ của luật quốc tế nhằm giải thích các điều khoản còn thiếu rõ ràng trong Công ước Viên năm 1961 khi phát sinh tranh chấp giữa thành viên."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 20, điều ước quốc tế và tập quán quốc tế là hai nguồn cơ bản có giá trị pháp lý như nhau, tồn tại độc lập, song song và không loại trừ nhau. Việc quy phạm tập quán về quyền ưu đãi, miễn trừ ngoại giao được pháp điển hóa vào Công ước Viên 1961 không làm mất hiệu lực của tập quán đó, giúp điều chỉnh cả những chủ thể chưa phải thành viên điều ước."
+                      },
+                      {
+                          "id":  "qz_d3_07",
+                          "day":  3,
+                          "q":  "Điểm nào sau đây thể hiện SỰ KHÁC BIỆT chính xác giữa điều ước quốc tế và tập quán quốc tế về cơ chế áp dụng và hình thức tồn tại?",
+                          "opts":  [
+                                       "Tập quán quốc tế có thể áp dụng thủ tục bảo lưu đối với từng quy tắc riêng lẻ, còn điều ước quốc tế chỉ được bảo lưu khi có điều khoản cho phép toàn bộ văn kiện.",
+                                       "Điều ước quốc tế chỉ tồn tại dưới hình thức thành văn và điều chỉnh hẹp một số lĩnh vực truyền thống, còn tập quán quốc tế xuất hiện ở hầu hết mọi lĩnh vực quan hệ.",
+                                       "Cả điều ước quốc tế và tập quán quốc tế đều có mốc thời điểm phát sinh hiệu lực rõ ràng ngay sau khi được đa số quốc gia áp dụng liên tục và nhất quán.",
+                                       "Điều ước quốc tế có thời điểm phát sinh hiệu lực rõ ràng và áp dụng bảo lưu, còn tập quán quốc tế không có mốc hiệu lực chính xác và không áp dụng thủ tục bảo lưu."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 21, điều ước quốc tế có thời điểm phát sinh hiệu lực rõ ràng, có áp dụng bảo lưu và xuất hiện ở hầu hết các lĩnh vực (hình thức chủ yếu thành văn kèm điều ước quân tử bất thành văn); trong khi tập quán quốc tế bất thành văn, không có mốc thời gian hiệu lực rõ ràng, hẹp hơn về lĩnh vực và không áp dụng bảo lưu do mỗi tập quán thường tương đương một quy phạm."
+                      },
+                      {
+                          "id":  "qz_d3_08",
+                          "day":  3,
+                          "q":  "Quốc gia K chuẩn bị gia nhập một điều ước quốc tế đa phương về quyền trẻ em. Trước khi chính thức ký kết hoặc gia nhập, quốc gia K đã tiến hành sửa đổi, bổ sung các đạo luật trong nước để cụ thể hóa nội dung điều ước nhằm bảo đảm triển khai đồng bộ sau này. Phương thức thực hiện điều ước nào đang được quốc gia K áp dụng?",
+                          "opts":  [
+                                       "Chuyển hóa điều ước quốc tế vào pháp luật quốc gia, thường được tiến hành sửa đổi, bổ sung và ban hành văn bản quy phạm pháp luật ngay khi chưa gia nhập, ký kết.",
+                                       "Áp dụng trực tiếp điều ước quốc tế thông qua việc coi trước nội dung dự thảo điều ước như một văn bản quy phạm pháp luật có hiệu lực bắt buộc ngay trên lãnh thổ.",
+                                       "Thực hiện bảo lưu có điều kiện đối với các quy định chưa tương thích với pháp luật quốc gia nhằm giữ nguyên hiệu lực áp dụng song song của luật trẻ em trong nước.",
+                                       "Viện dẫn quy định pháp luật quốc gia theo Điều 27 Công ước Viên 1969 để giới hạn hiệu lực thi hành các điều khoản điều ước phát sinh nghĩa vụ vượt quá luật trong nước."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 22, quốc gia có hai cách thực hiện điều ước trong phạm vi lãnh thổ: áp dụng trực tiếp (coi ĐƯQT như VBPLQG có hiệu lực ngay không cần ban hành VBQPPL khác, như CISG, UNCLOS, EVFTA, CPTPP) và chuyển hóa ĐƯQT vào pháp luật quốc gia (ban hành/sửa đổi VBQPPL như Luật Trẻ em, BLLĐ, LTM, Luật ĐDSH và thông thường làm ngay khi chưa gia nhập, ký kết)."
+                      },
+                      {
+                          "id":  "qz_d3_09",
+                          "day":  3,
+                          "q":  "Trong nhiều thế kỷ, tàu thuyền các nước khi gặp nhau trên biển đều thực hiện nghi thức chào hỏi nhất quán và lặp đi lặp lại thường xuyên. Tuy nhiên, quy tắc này vẫn không được coi là tập quán quốc tế vì thiếu yếu tố nào?",
+                          "opts":  [
+                                       "Thiếu yếu tố vật chất do số lượng quốc gia áp dụng quy tắc này chưa bao gồm đầy đủ tất cả các quốc gia thành viên trong cộng đồng quốc tế.",
+                                       "Thiếu yếu tố tinh thần vì quy tắc này chưa được các chủ thể luật quốc tế tuân thủ và thừa nhận rộng rãi như các quy phạm pháp luật bắt buộc.",
+                                       "Thiếu sự pháp điển hóa chính thức vào một điều ước quốc tế đa phương phổ cập có hiệu lực ràng buộc chung đối với mọi quốc gia ven biển trên thế giới.",
+                                       "Thiếu thời gian hình thành tối thiểu hàng trăm năm theo yêu cầu bắt buộc của luật quốc tế hiện đại đối với các quy tắc ứng xử trong lĩnh vực hàng hải."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 23, tập quán quốc tế cần đồng thời yếu tố vật chất (áp dụng lặp đi lặp lại, liên tiếp, nhất quán, mang tính phổ biến đại diện chứ không đòi hỏi tất cả các quốc gia) và yếu tố tinh thần (thừa nhận rộng rãi là Luật có giá trị bắt buộc). Yếu tố tinh thần chính là tiêu chí phân biệt tập quán quốc tế với quy tắc lễ nghi thông thường như tàu thuyền chào nhau trên biển."
+                      },
+                      {
+                          "id":  "qz_d3_10",
+                          "day":  3,
+                          "q":  "Nhận định nào sau đây ĐÚNG về con đường hình thành tập quán quốc tế theo quan điểm của luật quốc tế?",
+                          "opts":  [
+                                       "Tập quán quốc tế chỉ hình thành từ thực tiễn quan hệ trực tiếp giữa các quốc gia, không thể xuất phát từ nghị quyết tổ chức quốc tế hay học thuyết luật gia.",
+                                       "Phán quyết của cơ quan tài phán quốc tế chỉ ràng buộc riêng các bên tranh chấp nên hoàn toàn không có khả năng trở thành tiền đề hình thành tập quán quốc tế mới.",
+                                       "Quy tắc xử sự trong điều ước pháp điển hóa chưa có hiệu lực vẫn có thể trở thành tập quán quốc tế nếu được các quốc gia áp dụng lặp lại và thừa nhận là luật.",
+                                       "Khi một quốc gia thực hiện hành vi mới trong quan hệ quốc tế, việc các quốc gia khác im lặng không phản đối luôn được coi là sự phủ nhận giá trị tập quán."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 23, tập quán quốc tế có thể hình thành từ thực tiễn quan hệ (nếu không đồng tình phải phản đối ngay, im lặng rồi áp dụng tương tự là công nhận mặc thị), nghị quyết tổ chức liên chính phủ (NQ 3314), điều ước pháp điển hóa dù chưa có hiệu lực (như UNCLOS 1982 trước 11/1994), học thuyết luật gia và phán quyết tài phán quốc tế (vụ Anh–Na Uy 1951)."
+                      },
+                      {
+                          "id":  "qz_d3_11",
+                          "day":  3,
+                          "q":  "Khi phát sinh tranh chấp về giải thích một điều khoản chưa rõ ràng trong Công ước Luật Biển năm 1982, hai quốc gia A và B đều là thành viên Công ước muốn yêu cầu Tòa án Công lý Quốc tế (ICJ) ra kết luận tư vấn. Theo kiến thức về nguồn bổ trợ, nhận định nào sau đây chính xác?",
+                          "opts":  [
+                                       "Quốc gia A và B có quyền trực tiếp yêu cầu ICJ ra kết luận tư vấn, và kết luận tư vấn này có giá trị cưỡng chế bắt buộc tương đương bản án tòa án quốc gia.",
+                                       "Phán quyết của ICJ là nguồn cơ bản bổ sung trực tiếp quy phạm pháp luật quốc tế còn thiếu trong Công ước Luật Biển năm 1982 đối với mọi quốc gia trên thế giới.",
+                                       "Các quốc gia chỉ bị hạn chế quyền yêu cầu ICJ ra kết luận tư vấn đối với tranh chấp biển đảo, còn đối với tranh chấp biên giới đất liền thì vẫn được trực tiếp yêu cầu.",
+                                       "Các quốc gia không có quyền yêu cầu ICJ đưa ra kết luận tư vấn vì thẩm quyền này thuộc Đại hội đồng hoặc Hội đồng Bảo an, và kết luận không mang tính cưỡng chế."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 24, phán quyết và kết luận tư vấn của Tòa án Công lý Quốc tế (ICJ) thuộc nhóm nguồn bổ trợ (không phải nguồn cơ bản), không mang tính chất cưỡng chế như tòa án quốc gia. Hơn nữa, các quốc gia và chủ thể khác không có quyền yêu cầu ICJ ra kết luận tư vấn; thẩm quyền yêu cầu thuộc về Đại hội đồng hoặc Hội đồng Bảo an Liên hợp quốc."
+                      },
+                      {
+                          "id":  "qz_d3_12",
+                          "day":  3,
+                          "q":  "Trong vụ kiện Biển Đông năm 2016, phán quyết của Tòa Trọng tài thành lập theo Phụ lục VII Công ước Luật Biển năm 1982 đã giải thích rõ thế nào là \u0027đảo\u0027, \u0027đá\u0027 và quy chế tại Điều 121 của Công ước. Ví dụ này minh họa trực tiếp cho vai trò nào của nguồn bổ trợ đối với nguồn cơ bản?",
+                          "opts":  [
+                                       "Nguồn bổ trợ góp phần giải thích, làm sáng tỏ nội dung quy phạm trong nguồn cơ bản vốn quy định chưa rõ ràng, tương tự vai trò văn bản hướng dẫn thi hành luật.",
+                                       "Nguồn bổ trợ trực tiếp thay thế và bãi bỏ giá trị pháp lý của điều khoản điều ước quốc tế nếu điều khoản đó bị tòa trọng tài nhận định là còn thiếu chi tiết.",
+                                       "Nguồn bổ trợ đóng vai trò là thước đo đánh giá tính hợp pháp tối cao đối với toàn bộ hệ thống các nguyên tắc cơ bản cũng như các điều ước quốc tế song phương.",
+                                       "Phán quyết của cơ quan tài phán quốc tế tự động chuyển hóa thành quy phạm jus cogens bắt buộc mọi quốc gia không tham gia vụ kiện phải sửa đổi ngay luật quốc gia."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 24, phán quyết trong vụ kiện Biển Đông 2016 làm rõ Điều 121 UNCLOS 1982 (cũng như vụ Thềm lục địa Biển Bắc 1969 làm rõ phân định thềm lục địa) là ví dụ điển hình cho vai trò nguồn bổ trợ giúp giải thích, làm sáng tỏ nội dung của nguồn cơ bản, tương tự các thông tư, nghị định hướng dẫn chi tiết thi hành luật trong pháp luật quốc gia."
+                      },
+                      {
+                          "id":  "qz_d4_01",
+                          "day":  4,
+                          "q":  "Hai quốc gia X và Y ký kết một điều ước quốc tế song phương có điều khoản cho phép mỗi bên sử dụng vũ lực để giải quyết tranh chấp thương mại nếu đàm phán thất bại. Điều khoản này vi phạm đặc điểm nào của các nguyên tắc cơ bản của luật quốc tế và dẫn tới hệ quả gì?",
+                          "opts":  [
+                                       "Vi phạm tính phổ cập nên điều khoản này chỉ bị coi là vô hiệu tương đối nếu có một quốc gia thứ ba lên tiếng phản đối chính thức trong quá trình phê chuẩn.",
+                                       "Vi phạm tính hệ thống nên điều khoản này vẫn giữ nguyên giá trị ràng buộc song phương giữa X và Y miễn là không xâm phạm tới lợi ích của Liên hợp quốc.",
+                                       "Vi phạm tính jus cogens (mệnh lệnh bắt buộc chung) có giá trị pháp lý tối cao, khiến mọi quy phạm điều ước trái với nguyên tắc cơ bản đều bị coi là vô hiệu.",
+                                       "Vi phạm tính bao trùm nên hai quốc gia chỉ cần thực hiện thủ tục bảo lưu điều khoản đó ngay ở giai đoạn phê chuẩn để bảo toàn hiệu lực toàn bộ điều ước."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 25, đặc điểm mang tính jus cogens (mệnh lệnh bắt buộc chung) xác định nguyên tắc cơ bản có giá trị pháp lý tối cao đối với mọi chủ thể và là thước đo hợp pháp cho mọi QPPL quốc tế: bất kỳ quy phạm nào trái với nguyên tắc cơ bản đều bị coi là vô hiệu (tức vô hiệu tuyệt đối theo Câu 18, không thể khắc phục bằng bảo lưu)."
+                      },
+                      {
+                          "id":  "qz_d4_02",
+                          "day":  4,
+                          "q":  "Khi quốc gia M tiến hành xâm lược quốc gia N bằng lực lượng vũ trang, hành vi này không chỉ vi phạm nguyên tắc cấm sử dụng vũ lực mà còn đồng thời xâm phạm nguyên tắc bình đẳng về chủ quyền và nguyên tắc không can thiệp vào công việc nội bộ. Hiện tượng này thể hiện rõ nhất đặc điểm nào của các nguyên tắc cơ bản của luật quốc tế?",
+                          "opts":  [
+                                       "Tính hệ thống, bởi nội dung các nguyên tắc cơ bản có sự gắn kết, bổ sung cho nhau và việc vi phạm nguyên tắc này có thể kéo theo vi phạm nguyên tắc khác.",
+                                       "Tính phổ cập, bởi các nguyên tắc cơ bản được các chủ thể thừa nhận rộng rãi và ghi nhận trong nhiều loại nguồn luật quốc tế có phạm vi áp dụng khác nhau.",
+                                       "Tính bao trùm, bởi mọi tổ chức phi chính phủ và cá nhân đều phải áp dụng nguyên tắc cơ bản như quy phạm mệnh lệnh tối cao trong từng ngành luật chuyên biệt.",
+                                       "Tính jus cogens, bởi mọi tập quán quốc tế hình thành trước năm 1945 về chiến tranh tự động trở thành quy phạm tùy nghi nếu không ghi nhận tại Hiến chương."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 25, tính hệ thống thể hiện ở sự gắn kết, bổ sung ý nghĩa và giá trị giữa các nguyên tắc cơ bản, khiến việc tuân thủ hay vi phạm một nguyên tắc có thể dẫn đến thực hiện hay vi phạm nguyên tắc khác. Bẫy nhiễu là nhầm với tính bao trùm (ảnh hưởng mọi lĩnh vực, mọi ngành luật) hay tính phổ cập (thừa nhận rộng rãi trong hầu hết nguồn)."
+                      },
+                      {
+                          "id":  "qz_d4_03",
+                          "day":  4,
+                          "q":  "Khi phê chuẩn Hiến chương Liên hợp quốc, 188 quốc gia thành viên đã tự nguyện chấp nhận quyền phủ quyết đặc biệt của 05 ủy viên thường trực Hội đồng Bảo an (Anh, Mỹ, Pháp, Nga, Trung Quốc). Sự sắp xếp này có vi phạm nguyên tắc bình đẳng về chủ quyền giữa các quốc gia tại khoản 1 Điều 2 Hiến chương không?",
+                          "opts":  [
+                                       "Có vi phạm vì nguyên tắc bình đẳng đòi hỏi mọi quốc gia thành viên phải có quyền biểu quyết và địa vị pháp lý giống hệt nhau tuyệt đối trong mọi cơ quan.",
+                                       "Không vi phạm vì bình đẳng ở đây là sự bình đẳng tương xứng về quyền và nghĩa vụ, đồng thời các quốc gia đã tự nguyện chấp nhận khi phê chuẩn Hiến chương.",
+                                       "Không vi phạm vì 05 ủy viên thường trực nắm giữ chủ quyền tối cao toàn cầu còn các quốc gia thành viên khác chỉ có quyền năng chủ thể phái sinh từ tổ chức.",
+                                       "Có vi phạm nhưng được miễn trừ truy cứu trách nhiệm pháp lý do quy chế của Hội đồng Bảo an tồn tại dưới dạng tập quán quốc tế bất thành văn từ cổ đại."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 26, bình đẳng trong nguyên tắc bình đẳng về chủ quyền là bình đẳng tương xứng về khả năng hưởng quyền và gánh vác nghĩa vụ pháp lý (05 ủy viên thường trực có quyền phủ quyết nhưng đồng thời gánh nghĩa vụ tài chính và đóng góp lực lượng vũ trang giữ hòa bình thế giới), hơn nữa đây là sự tự nguyện chấp nhận khi gia nhập tổ chức quốc tế."
+                      },
+                      {
+                          "id":  "qz_d4_04",
+                          "day":  4,
+                          "q":  "Quốc gia X tiến hành xâm lược quốc gia láng giềng. Trước hành vi vi phạm nghiêm trọng pháp luật quốc tế này, một nhóm ba quốc gia đồng minh đã tự ý ban hành lệnh phong tỏa kinh tế và hạn chế chủ quyền của quốc gia X mà không thông qua Hội đồng Bảo an. Theo ngoại lệ của nguyên tắc bình đẳng về chủ quyền, nhận định nào sau đây là đúng?",
+                          "opts":  [
+                                       "Biện pháp của nhóm ba quốc gia hoàn toàn hợp pháp vì mọi quốc gia có chủ quyền đều có quyền trực tiếp trừng phạt bên vi phạm nghiêm trọng pháp luật quốc tế.",
+                                       "Việc hạn chế chủ quyền theo ngoại lệ này hợp pháp ngay cả khi không cần nghị quyết của Liên hợp quốc, miễn là có sự tham gia của ít nhất hai ủy viên thường trực.",
+                                       "Nguyên tắc bình đẳng về chủ quyền hoàn toàn không có bất kỳ ngoại lệ nào đối với biện pháp chế tài kinh tế, kể cả khi do Hội đồng Bảo an Liên hợp quốc quyết định.",
+                                       "Ngoại lệ hạn chế chủ quyền do vi phạm nghiêm trọng pháp luật quốc tế phải do Liên hợp quốc thực hiện thông qua Nghị quyết, không phải do một số quốc gia tự áp đặt."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 26, ngoại lệ hạn chế chủ quyền khi quốc gia vi phạm nghiêm trọng PLQT (như Nghị quyết 661 đối với Iraq năm 1990) bắt buộc phải do Liên hợp quốc thực hiện thông qua Nghị quyết của Liên hợp quốc, không phải trường hợp một hay một số quốc gia tự áp đặt lệnh trừng phạt. Ngoại lệ thứ hai là quốc gia tự nguyện hạn chế chủ quyền đối ngoại của mình (như Monaco, Liechtenstein, trung lập)."
+                      },
+                      {
+                          "id":  "qz_d4_05",
+                          "day":  4,
+                          "q":  "Trong phạm vi lãnh thổ của quốc gia Z, chính quyền nước này ban hành và thực thi chính sách phân biệt chủng tộc dã man đối với chính công dân của mình. Quốc gia Z cho rằng mọi việc diễn ra trên lãnh thổ mình đều là công việc nội bộ bất khả xâm phạm. Theo nguyên tắc không can thiệp vào công việc nội bộ, lập luận của quốc gia Z đúng hay sai?",
+                          "opts":  [
+                                       "Đúng, vì chủ quyền quốc gia mang lại quyền lực chính trị tối cao tuyệt đối nên mọi hành vi xảy ra trong lãnh thổ đều mặc nhiên thuộc công việc nội bộ bất khả xâm phạm.",
+                                       "Đúng, vì chỉ các hoạt động đối ngoại như ký kết điều ước quốc tế hay thiết lập quan hệ ngoại giao mới chịu sự điều chỉnh của luật quốc tế về quyền con người.",
+                                       "Sai, vì công việc nội bộ không đồng nhất với lãnh thổ; thực hiện phân biệt chủng tộc hay diệt chủng vi phạm thô bạo quyền con người nên không thuộc thẩm quyền nội bộ.",
+                                       "Sai, vì bất kỳ quốc gia láng giềng nào cũng có quyền đơn phương đưa lực lượng vũ trang vào lãnh thổ quốc gia Z để lật đổ chính quyền nhằm bảo vệ dân thường."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 27, khái niệm \u0027công việc nội bộ\u0027 khác với \u0027lãnh thổ\u0027 — không phải mọi việc xảy ra trên lãnh thổ quốc gia đều thuộc thẩm quyền nội bộ tuyệt đối. Chính sách phân biệt chủng tộc (như chủ nghĩa Apacthai ở Nam Phi cũ), tội ác diệt chủng hay vi phạm thô bạo quyền con người là hành vi vi phạm nghiêm trọng PLQT, thuộc ngoại lệ cho phép Liên hợp quốc can thiệp phù hợp."
+                      },
+                      {
+                          "id":  "qz_d4_06",
+                          "day":  4,
+                          "q":  "Quốc gia C mời quốc gia U đưa quân vào hỗ trợ trấn áp các nhóm phiến quân tại khu vực biên giới phía đông trong thời hạn xác định. Sau đó, quốc gia U tự ý mở rộng hoạt động quân sự sâu vào vùng nội địa phía tây ngoài phạm vi đã thỏa thuận. Dựa trên án lệ và ngoại lệ của nguyên tắc không can thiệp, hành động mở rộng này có hợp pháp không?",
+                          "opts":  [
+                                       "Không hợp pháp, vì ngoại lệ can thiệp theo lời mời của quốc gia sở tại bị giới hạn chặt chẽ bởi các điều kiện về vị trí địa lý và mục đích đã đồng ý.",
+                                       "Hợp pháp, vì một khi quốc gia sở tại đã đưa ra lời mời hiện diện quân sự thì sự đồng ý đó mặc nhiên có tính vô điều kiện trên toàn bộ lãnh thổ quốc gia mời.",
+                                       "Hợp pháp nếu quốc gia U chứng minh việc mở rộng khu vực tác chiến nhằm ngăn chặn nguy cơ lan rộng của xung đột nội bộ tương tự thẩm quyền Hội đồng Bảo an.",
+                                       "Không hợp pháp ngay từ đầu vì ngoại lệ duy nhất của nguyên tắc không can thiệp là nghị quyết Hội đồng Bảo an, lời mời của quốc gia sở tại không có giá trị pháp lý."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 27 (phán quyết năm 2005 của Tòa ICJ trong Vụ Hoạt động quân sự trên lãnh thổ Công-gô), quốc gia mời có quyền cho phép can thiệp có điều kiện hoặc vô điều kiện, nên sự đồng ý bị giới hạn chặt chẽ bởi vị trí địa lý và mục đích đã chấp thuận. Ngoài sự đồng ý của quốc gia sở tại và bảo hộ công dân theo thỏa thuận, chỉ duy nhất LHQ (Hội đồng Bảo an) được can thiệp khi diệt chủng hoặc xung đột đe dọa hòa bình quốc tế."
+                      },
+                      {
+                          "id":  "qz_d4_07",
+                          "day":  4,
+                          "q":  "Quốc gia A và quốc gia B ký kết một điều ước song phương về dẫn độ tội phạm. Khi công dân nước A phạm tội trên lãnh thổ B và bị B yêu cầu dẫn độ theo điều ước, quốc gia A từ chối giao người với lý do Bộ luật Hình sự của A quy định hành vi đó thuộc thẩm quyền xét xử riêng của tòa án nước A. Việc từ chối này vi phạm nội dung nào của nguyên tắc Pacta sunt servanda?",
+                          "opts":  [
+                                       "Vi phạm quy định cho phép đơn phương cắt đứt quan hệ lãnh sự nhằm tạm đình chỉ nghĩa vụ dẫn độ theo Điều 63 Công ước Viên năm 1969 về luật điều ước.",
+                                       "Vi phạm nghĩa vụ cấm quốc gia thành viên ký kết điều ước quốc tế mới mâu thuẫn với các nghĩa vụ điều ước quốc tế hiện hành đã tham gia trước đó.",
+                                       "Vi phạm nghĩa vụ cấm quốc gia viện dẫn các quy định của pháp luật trong nước để làm nguyên nhân từ chối thực hiện nghĩa vụ điều ước theo Điều 27 Công ước Viên 1969.",
+                                       "Vi phạm quy định về thời hạn bắt buộc chuyển hóa điều ước quốc tế vào Bộ luật Hình sự trong nước trước khi quốc gia phê chuẩn văn kiện cam kết song phương."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 28, yêu cầu không tách rời của nguyên tắc Pacta sunt servanda tại Điều 27 Công ước Viên 1969 là quốc gia thành viên không được viện dẫn quy định của pháp luật trong nước (như Luật Hình sự quốc gia) làm lý do từ chối thực hiện nghĩa vụ điều ước quốc tế đã ký kết."
+                      },
+                      {
+                          "id":  "qz_d4_08",
+                          "day":  4,
+                          "q":  "Hai quốc gia P và Q ký kết một điều ước quốc tế có hiệu lực ổn định. Sau đó, tại quốc gia P diễn ra cuộc bầu cử dẫn tới thay đổi chính phủ mới và xảy ra một đợt thiên tai lớn. Chính phủ mới của P tuyên bố không tiếp tục thi hành điều ước đã ký với Q dựa trên các sự kiện này. Lập luận của quốc gia P đúng hay sai?",
+                          "opts":  [
+                                       "Đúng, vì sự thay đổi chính phủ và thiên tai luôn được coi là sự thay đổi cơ bản hoàn cảnh khách quan nhằm miễn trừ ngay nghĩa vụ thực hiện điều ước đã ký.",
+                                       "Sai, vì thay đổi chính phủ hay thiên tai thông thường không là lý do miễn trừ thực hiện điều ước, trừ khi thuộc các ngoại lệ như mất đối tượng hay thay đổi cơ bản hoàn cảnh.",
+                                       "Đúng, vì chính phủ mới hình thành sau bầu cử không phải chủ thể trực tiếp ký kết điều ước nên có quyền đơn phương ngừng thực hiện và xem xét lại toàn bộ văn kiện.",
+                                       "Sai, vì điều ước quốc tế sau khi có hiệu lực không bao giờ được phép chấm dứt hay đình chỉ trong mọi trường hợp, kể cả khi đối tượng điều ước không còn tồn tại."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 28, mọi quốc gia phải tuyệt đối tuân thủ nghĩa vụ điều ước một cách triệt để, không phụ thuộc các sự kiện như thay đổi chính phủ, biểu tình hay thiên tai thông thường, đồng thời không được đơn phương ngừng thực hiện hay xem xét lại điều ước. Ngoại lệ chỉ áp dụng khi mất đối tượng điều ước, thay đổi cơ bản hoàn cảnh khách quan, một bên vi phạm nghiêm trọng hoặc xuất hiện quy phạm jus cogens mới."
+                      },
+                      {
+                          "id":  "qz_d4_09",
+                          "day":  4,
+                          "q":  "Tàu hải quân của quốc gia S tiếp cận một tàu khoan dầu đang hoạt động theo giấy phép của quốc gia G và phát thông điệp yêu cầu tàu khoan rút khỏi khu vực \u0027nếu không sẽ chịu mọi hậu quả\u0027. Sau cảnh báo đó, tàu khoan rút lui và không xảy ra nổ súng hay va chạm thực tế. Theo án lệ Guyana và Suriname, hành vi của quốc gia S được đánh giá như thế nào?",
+                          "opts":  [
+                                       "Không vi phạm luật quốc tế vì chưa có hoạt động nổ súng, đổ bộ hay gây thiệt hại vật chất thực tế đối với tàu khoan dầu được cấp phép bởi quốc gia G.",
+                                       "Chỉ là hành vi chấp pháp dân sự thông thường trên biển nên không chịu sự điều chỉnh của nguyên tắc tại khoản 4 Điều 2 Hiến chương Liên hợp quốc.",
+                                       "Là hành vi tự vệ hợp pháp phòng ngừa theo Điều 51 Hiến chương Liên hợp quốc do tàu khoan dầu đang tiến hành hoạt động khoan thăm dò tại khu vực nhạy cảm.",
+                                       "Cấu thành hành vi đe dọa sử dụng vũ lực bị cấm vì lời cảnh báo hàm ý hành động quân sự nếu tàu không rút đi, vượt quá hành vi chấp pháp thông thường."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 29 (vụ Guyana và Suriname), cảnh báo \u0027chịu mọi hậu quả\u0027 từ tàu hải quân dù mơ hồ nhưng rõ ràng hàm ý sẽ dùng vũ lực nếu tàu khoan dầu không rút đi, được xem là đe dọa hành động quân sự hơn là chấp pháp thông thường nên đã cấu thành hành vi đe dọa sử dụng vũ lực bị cấm theo khoản 4 Điều 2 Hiến chương LHQ."
+                      },
+                      {
+                          "id":  "qz_d4_10",
+                          "day":  4,
+                          "q":  "Quốc gia A cáo buộc chính phủ quốc gia B sử dụng vũ khí hóa học gây thương vong cho dân thường tại lãnh thổ của nước B. Ngay sau đó, quốc gia A tự ý phóng tên lửa vào căn cứ quân sự của nước B với lý do trừng phạt hành vi vi phạm và bảo vệ an ninh quốc gia mình, dù nước A chưa hề bị tấn công vũ trang và không báo cáo Hội đồng Bảo an. Hành động của nước A có hợp pháp theo Điều 51 Hiến chương Liên hợp quốc không?",
+                          "opts":  [
+                                       "Không hợp pháp, vì tự vệ đòi hỏi bị tấn công vũ trang trước, tương xứng, tức thời, báo Hội đồng Bảo an và các nước không có quyền tự dùng vũ lực để trừng phạt.",
+                                       "Hợp pháp theo học thuyết tự vệ phòng ngừa vì việc sử dụng vũ khí hóa học là vi phạm nghiêm trọng luật quốc tế trao cho quốc gia khác quyền cưỡng chế bằng vũ lực.",
+                                       "Hợp pháp nếu cuộc tấn công tên lửa chỉ nhắm vào cơ sở sân bay quân sự chứ không nhắm vào khu dân cư và được tiến hành trong vài ngày sau thời điểm cáo buộc.",
+                                       "Không hợp pháp chỉ vì quốc gia A chưa thông qua nghị quyết xin phép Đại hội đồng Liên hợp quốc trước khi phóng tên lửa, còn mục đích trừng phạt bằng vũ lực được phép."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 29 (phân tích vụ Mỹ tấn công Syria năm 2017), tự vệ hợp pháp theo Điều 51 Hiến chương LHQ phải đáp ứng đủ bốn điều kiện: có hành vi tấn công trước, tương xứng, báo cho Hội đồng Bảo an (và dừng khi HĐBA can thiệp) và thực hiện ngay lập tức. Đồng thời, luật quốc tế không trao cho bất kỳ quốc gia nào quyền tự sử dụng vũ lực để cưỡng chế hay trừng phạt nước khác."
+                      },
+                      {
+                          "id":  "qz_d5_01",
+                          "day":  5,
+                          "q":  "Công dân Việt Nam A định cư dài hạn tại nước ngoài và sau đó phạm tội tại nước sở tại rồi trở về Việt Nam; nhận định nào sau đây phù hợp với đặc điểm pháp lý của quốc tịch?",
+                          "opts":  [
+                                       "Quốc tịch có tính ổn định về không gian nên A vẫn là công dân Việt Nam và làm cơ sở để Việt Nam từ chối dẫn độ, trừ khi có điều ước quốc tế quy định khác.",
+                                       "Việc A định cư lâu dài ở nước ngoài làm chấm dứt mối liên hệ không gian nên Việt Nam mất quyền tài phán và bắt buộc phải dẫn độ A cho nước sở tại xét xử.",
+                                       "Do quốc tịch mang tính cá nhân tuyệt đối nên hành vi phạm tội của A ở nước ngoài chỉ chịu sự điều chỉnh của luật nước sở tại mà không liên quan pháp luật Việt Nam.",
+                                       "Nếu vợ của A làm thủ tục xin thôi quốc tịch Việt Nam để định cư tại nước ngoài thì quốc tịch của A cũng đương nhiên thay đổi theo sự chuyển dịch của gia đình."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 30, quốc tịch có tính ổn định về không gian (di chuyển ra nước ngoài không làm mất quốc tịch), mang tính cá nhân (không đổi theo vợ/chồng theo Điều 10 Luật Quốc tịch 2008) và là cơ sở từ chối dẫn độ trừ khi có điều ước quốc tế quy định khác."
+                      },
+                      {
+                          "id":  "qz_d5_02",
+                          "day":  5,
+                          "q":  "Anh M (chỉ mang quốc tịch X) bị doanh nghiệp nước Y sa thải trái pháp luật và quỵt lương; anh M chưa khởi kiện ra tòa án nước Y mà lập tức đề nghị Đại sứ quán nước X bảo hộ công dân. Xét theo điều kiện bảo hộ công dân, xử lý nào đúng?",
+                          "opts":  [
+                                       "Đại sứ quán nước X bắt buộc phải khởi kiện thay anh M lên tòa án quốc tế ngay lập tức vì quyền lợi hợp pháp của công dân nước X tại nước ngoài đã bị xâm phạm rõ ràng.",
+                                       "Nước X chưa đủ điều kiện bảo hộ vì anh M chưa sử dụng các biện pháp tự vệ theo pháp luật nước sở tại Y như yêu cầu bồi thường hay khởi kiện nhưng không có kết quả.",
+                                       "Đại sứ quán nước X chỉ từ chối nếu anh M mang thêm quốc tịch của một nước thứ ba, còn trường hợp chỉ mang quốc tịch X thì được bảo hộ trực tiếp mà không cần kiện tại nước Y.",
+                                       "Anh M có thể tự do lựa chọn cơ quan lãnh sự của bất kỳ quốc gia nào có quan hệ hữu nghị với nước X tại nước Y để thay mặt nước X tiến hành bảo hộ pháp lý ngay."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 31, một trong ba điều kiện bảo hộ công dân là đương sự phải đã sử dụng các biện pháp tự vệ trên thực tế theo pháp luật nước sở tại (như yêu cầu bồi thường, khiếu kiện) nhưng không mang lại kết quả; ngoại lệ xin bảo hộ ở cơ quan lãnh sự nước khác chỉ áp dụng cho công dân Liên minh châu Âu (EU)."
+                      },
+                      {
+                          "id":  "qz_d5_03",
+                          "day":  5,
+                          "q":  "Ông K bị truy cứu hình sự tại nước A vì hành vi tham nhũng tài chính công, sau đó trốn sang nước B xin hưởng quy chế cư trú chính trị. Theo tài liệu môn học về bảo hộ công dân và cư trú chính trị, nhận định nào chính xác?",
+                          "opts":  [
+                                       "Nước B có quyền cấp quy chế cư trú chính trị cho ông K vì đây là chế độ pháp lý mặc nhiên dành cho mọi người nước ngoài đang có nhu cầu lánh nạn trên lãnh thổ mình.",
+                                       "Nếu nước A gửi lực lượng đặc nhiệm sang nước B bắt giữ ông K về xét xử thì đó là biện pháp bảo hộ công dân hợp pháp nhằm bảo vệ lợi ích tài chính của Nhà nước A.",
+                                       "Nước B không thể cấp cư trú chính trị cho ông K nếu ông K đã vi phạm pháp luật hình sự tại nước A, vì làm vậy sẽ vi phạm nguyên tắc không can thiệp công việc nội bộ.",
+                                       "Ngay cả khi nước B đồng ý cho ông K cư trú chính trị hợp pháp thì nước B vẫn có nghĩa vụ pháp lý bắt buộc phải dẫn độ ông K trở về nước A khi nước A yêu cầu."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Lưu ý ở Câu 31, cư trú chính trị không phải chế độ pháp lý dành cho người nước ngoài mà chỉ dành cho người bị truy đuổi vì quan điểm chính trị, tôn giáo, văn hóa và không vi phạm pháp luật nước họ; nếu vi phạm pháp luật nước họ mà nước khác nhận cư trú chính trị sẽ phạm nguyên tắc không can thiệp công việc nội bộ, còn khi đã cấp thì không có nghĩa vụ dẫn độ."
+                      },
+                      {
+                          "id":  "qz_d5_04",
+                          "day":  5,
+                          "q":  "Ông T có cả hai quốc tịch Việt Nam và Pháp; trong thời gian sinh sống làm ăn ổn định 8 năm tại Pháp cùng vợ con mang quốc tịch Pháp (trước đó ở Việt Nam 3 năm), ông T sang Đức du lịch và gây tai nạn giao thông. Cả Việt Nam và Pháp đều muốn bảo hộ; nguyên tắc nào được áp dụng?",
+                          "opts":  [
+                                       "Cả Việt Nam và Pháp đều cùng lúc được tiến hành các biện pháp bảo hộ ngoại giao độc lập trước tòa án Đức vì ông T mang song song hai quốc tịch hợp pháp tại cả hai nước.",
+                                       "Áp dụng nguyên tắc một quốc tịch nên Đức buộc phải coi ông T là công dân của quốc gia sở tại và bác bỏ hoàn toàn quyền bảo hộ công dân của cả Việt Nam lẫn Pháp.",
+                                       "Việt Nam có quyền ưu tiên tiến hành bảo hộ vì là quốc tịch gốc ban đầu, còn Pháp không có thẩm quyền bảo hộ do ông T không phải công dân mang duy nhất quốc tịch Pháp.",
+                                       "Đức áp dụng nguyên tắc quốc tịch hữu hiệu theo Điều 5 Công ước La Haye, coi ông T mang quốc tịch Pháp do cư trú lâu hơn và gắn bó mật thiết nhất nên chỉ Pháp được bảo hộ."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 32, khi người hai quốc tịch vi phạm tại quốc gia thứ ba (Đức), nguyên tắc quốc tịch hữu hiệu (Điều 5 Công ước La Haye) được áp dụng căn cứ thời gian cư trú lâu hơn và mối quan hệ gắn bó nhất (vợ con, công việc chủ yếu); cả hai nước đều có thẩm quyền nhưng chỉ nước gắn bó mật thiết nhất (Pháp) được tiến hành bảo hộ."
+                      },
+                      {
+                          "id":  "qz_d5_05",
+                          "day":  5,
+                          "q":  "Bà L có đồng thời hai quốc tịch nước P và nước Q; khi đang hiện diện trên lãnh thổ nước P, bà L thực hiện hành vi vi phạm pháp luật nước P và bị bắt giữ. Thẩm quyền tài phán và quyền bảo hộ công dân được giải quyết như thế nào?",
+                          "opts":  [
+                                       "Do bà L cũng mang quốc tịch nước Q nên nước Q có quyền tiến hành bảo hộ ngoại giao trực tiếp để phản đối nước P áp dụng pháp luật hình sự nội địa lên bà L.",
+                                       "Áp dụng nguyên tắc một quốc tịch nên thẩm quyền tài phán thuộc về nước P, còn nước Q dù có thẩm quyền bảo hộ nhưng không được phép tiến hành bảo hộ chống lại nước P.",
+                                       "Nước P và nước Q phải căn cứ vào thời gian cư trú gần nhất của bà L theo nguyên tắc quốc tịch hữu hiệu để nhường toàn bộ quyền tài phán hình sự cho nước có gắn bó cao hơn.",
+                                       "Thẩm quyền tài phán hình sự thuộc về nước P nhưng nước P có nghĩa vụ chuyển giao vụ án sang cơ quan lãnh sự nước Q nếu bà L sinh sống chủ yếu tại nước Q trước đó."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 32 (và ngoại lệ bảo hộ ở Câu 31), người có hai hay nhiều quốc tịch vi phạm trên lãnh thổ của chính quốc gia mà họ mang quốc tịch sẽ chịu nguyên tắc một quốc tịch: quốc gia sở tại (nước P) có thẩm quyền tài phán, còn quốc gia kia (nước Q) không được phép tiến hành bảo hộ chống lại nước P."
+                      },
+                      {
+                          "id":  "qz_d5_06",
+                          "day":  5,
+                          "q":  "Một công dân nước X cư trú hợp pháp dài hạn tại nước Y với tư cách chuyên gia công nghệ thông tin của doanh nghiệp tư nhân. Theo chế độ đãi ngộ quốc gia (NT), quy định nào của nước Y phù hợp với thông lệ quốc tế?",
+                          "opts":  [
+                                       "Nước Y đương nhiên trao cho người này các quyền dân sự, lao động, khám chữa bệnh như công dân nước Y nhưng hạn chế quyền bầu cử, ứng cử hoặc làm Tổng biên tập báo chí.",
+                                       "Nước Y chỉ được áp dụng các quyền dân sự và kinh tế ngang công dân nước mình nếu giữa nước X và nước Y đã ký kết một điều ước song phương quy định về chế độ NT.",
+                                       "Nước Y phải trao cho chuyên gia nước X quyền miễn trừ kiểm tra hành lý cá nhân và miễn trừ tài phán hình sự tương tự viên chức lãnh sự để bảo đảm quyền cơ bản con người.",
+                                       "Nước Y có quyền tước bỏ toàn bộ quyền giao kết hợp đồng dân sự và thuê nhà của chuyên gia nước X với lý do chế độ NT chỉ áp dụng đối với thương nhân thuộc khối WTO."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 33 và Câu 36, chế độ NT áp dụng đương nhiên theo thông lệ quốc tế cho mọi người nước ngoài trong lĩnh vực dân sự, kinh tế, văn hóa ngang bằng công dân sở tại, nhưng có một số hạn chế về quyền chính trị, an ninh quốc phòng (như bầu cử, ứng cử, làm công chức, tổng biên tập báo, tạp chí)."
+                      },
+                      {
+                          "id":  "qz_d5_07",
+                          "day":  5,
+                          "q":  "Các nước X, Y, Z đều là thành viên WTO hưởng quy chế tối huệ quốc (MFN); nước X và nước Y đồng thời tham gia khu vực mậu dịch tự do FTA, còn nước Z nằm ngoài khối FTA này. Khi nước X giảm thuế nhập khẩu ô tô từ nước Y xuống 0%, nước Z đòi hưởng mức 0% theo MFN thì lập luận nào đúng?",
+                          "opts":  [
+                                       "Yêu cầu của nước Z hoàn toàn hợp pháp vì điều khoản MFN trong WTO cấm tuyệt đối mọi ngoại lệ ưu đãi thuế quan song phương hoặc khu vực giữa các thành viên.",
+                                       "Nước X phải mở rộng mức thuế 0% cho nước Z trừ khi nước Z có trình độ phát triển kinh tế cao hơn nước X khiến nước X được viện dẫn chế độ ưu đãi thuế quan phổ cập.",
+                                       "Nước X có quyền từ chối áp dụng mức thuế 0% cho nước Z vì ưu đãi nội khối khu vực mậu dịch tự do FTA giữa nước X và nước Y là một ngoại lệ hợp pháp của MFN.",
+                                       "Nước X chỉ được miễn mở rộng mức thuế 0% cho nước Z nếu chế độ MFN được áp dụng đương nhiên theo tập quán mà không ghi nhận trong điều ước thương mại đa phương."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 34, 35 và ví dụ tại Câu 36 (Việt Nam – Trung Quốc – ASEAN), MFN luôn dựa trên điều ước quốc tế và cho phép ngoại lệ đối với thỏa thuận thương mại khu vực (như khu vực mậu dịch tự do FTA/ASEAN) cũng như chế độ ưu đãi thuế quan phổ cập (GSP) dành cho nước phát triển thấp hơn."
+                      },
+                      {
+                          "id":  "qz_d5_08",
+                          "day":  5,
+                          "q":  "Tại nước sở tại S, ông H là Tham tán Đại sứ quán nước K, ông G là Tổng lãnh sự nước K, còn ông M là giám đốc chi nhánh công ty nước K hưởng đãi ngộ tối huệ quốc (MFN). Nếu cả ba người cùng bị nghi ngờ gây tai nạn giao thông nghiêm trọng ngoài giờ làm việc công vụ, chế độ tài phán áp dụng ra sao?",
+                          "opts":  [
+                                       "Cả ba người đều được miễn trừ tài phán hình sự tuyệt đối tại nước S vì đều là công dân nước K đang làm nhiệm vụ thúc đẩy hợp tác hữu nghị trên lãnh thổ nước S.",
+                                       "Ông M được miễn trừ tài phán như ông G theo quy chế MFN, còn riêng ông H phải chịu xét xử hình sự bình đẳng như công dân nước S để bảo đảm công bằng pháp luật.",
+                                       "Ông H và ông G đều chịu hoàn toàn quyền tài phán hình sự của nước S do tai nạn xảy ra ngoài công vụ, chỉ được ưu tiên hơn ông M ở thủ tục thông báo cho nước K.",
+                                       "Ông H hưởng miễn trừ tài phán hình sự tuyệt đối, ông G chỉ được miễn trừ ở mức độ không tuyệt đối theo chức năng lãnh sự, còn ông M chịu hoàn toàn tài phán nước S."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 35 và Câu 36, chế độ đãi ngộ đặc biệt dành riêng cho viên chức ngoại giao, lãnh sự, trong đó viên chức ngoại giao (ông H) được miễn trừ tài phán hình sự tuyệt đối cao hơn viên chức lãnh sự (ông G, không tuyệt đối), còn thương nhân hưởng MFN (ông M) vẫn chịu đầy đủ quyền tài phán hình sự nước sở tại."
+                      },
+                      {
+                          "id":  "qz_d5_09",
+                          "day":  5,
+                          "q":  "Một người không quốc tịch đang sinh sống tại Việt Nam vừa chịu quy định pháp luật về cư trú của Việt Nam vừa chịu quy tắc nhân quyền quốc tế. Xét khái niệm người nước ngoài theo Câu 36, nhận định nào chính xác nhất?",
+                          "opts":  [
+                                       "Người không quốc tịch được xem là người nước ngoài theo nghĩa rộng vì không mang quốc tịch nước sở tại, nhưng khác người có quốc tịch nước ngoài ở chỗ không chịu luật nước mang quốc tịch.",
+                                       "Người không quốc tịch không thể được coi là người nước ngoài theo cả nghĩa rộng lẫn nghĩa hẹp nên mọi quyền dân sự cơ bản theo chế độ đãi ngộ quốc gia bị tước bỏ hoàn toàn.",
+                                       "Người mang quốc tịch nước khác cư trú tại Việt Nam chỉ chịu sự điều chỉnh của pháp luật Việt Nam mà chấm dứt hoàn toàn nghĩa vụ đối với pháp luật của quốc gia mà họ mang quốc tịch.",
+                                       "Theo nghĩa hẹp của luật quốc tế, người nước ngoài bao gồm toàn bộ các cá nhân không mang quốc tịch nước sở tại kể cả người không quốc tịch lẫn người có hai quốc tịch có quốc tịch sở tại."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 36 và Câu 38, người nước ngoài theo nghĩa hẹp là người mang quốc tịch quốc gia khác, còn theo nghĩa rộng là người không mang quốc tịch nước sở tại (bao gồm cả người không quốc tịch); người có quốc tịch nước ngoài chịu đồng thời 3 hệ thống luật (nước sở tại, nước mang quốc tịch và luật quốc tế)."
+                      },
+                      {
+                          "id":  "qz_d5_10",
+                          "day":  5,
+                          "q":  "Vợ chồng công dân quốc gia A (quốc gia A áp dụng thuần túy nguyên tắc nơi sinh) sang quốc gia B (quốc gia B áp dụng thuần túy nguyên tắc huyết thống) để sinh con. Theo phân tích nguyên tắc sinh đẻ tại tài liệu học, hệ quả pháp lý nào sẽ phát sinh với đứa trẻ?",
+                          "opts":  [
+                                       "Đứa trẻ chắc chắn mang hai quốc tịch của cả nước A và nước B vì hai nguyên tắc huyết thống và nơi sinh đều công nhận tư cách công dân cho trẻ ngay khi vừa lọt lòng.",
+                                       "Đứa trẻ có nguy cơ rơi vào tình trạng không quốc tịch vì nước A không cấp theo huyết thống còn nước B không cấp theo nơi sinh trên lãnh thổ nếu hai nước không có điều khoản bổ sung.",
+                                       "Đứa trẻ đương nhiên hưởng quốc tịch nước B theo nguyên tắc hỗn hợp được các quốc gia áp dụng bắt buộc nhằm bảo đảm mọi trẻ em sinh ra đều có ít nhất một quốc tịch.",
+                                       "Đứa trẻ sẽ bị áp dụng nguyên tắc lựa chọn quốc tịch bắt buộc ngay từ thời điểm khai sinh để cha mẹ chọn đại diện một trong hai quốc gia là nước A hoặc nước B."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 37 và Câu 38, việc áp dụng riêng rẽ nguyên tắc huyết thống hoặc nguyên tắc nơi sinh có thể dẫn đến hai cực đối lập là hai quốc tịch (cha mẹ huyết thống sinh con ở nước nơi sinh) hoặc không quốc tịch (cha mẹ nước nơi sinh thuần túy sinh con ở nước huyết thống thuần túy); do đó đa số nước (như Việt Nam theo Điều 14–18 Luật Quốc tịch 2008) áp dụng nguyên tắc hỗn hợp."
+                      },
+                      {
+                          "id":  "qz_d5_11",
+                          "day":  5,
+                          "q":  "So sánh điều kiện và hệ quả giữa các cách thức hưởng quốc tịch ngoài sự sinh đẻ theo tài liệu môn học, phát biểu nào sau đây đúng?",
+                          "opts":  [
+                                       "Phụ nữ khi kết hôn với người nước ngoài bắt buộc phải theo quốc tịch của chồng và đương nhiên đổi quốc tịch nếu trong hôn nhân người chồng nhập quốc tịch mới.",
+                                       "Trẻ em được người nước ngoài nhận làm con nuôi muốn hưởng quốc tịch cha mẹ nuôi vẫn phải chứng minh đầy đủ điều kiện biết ngôn ngữ, cư trú dài hạn và thu nhập ổn định.",
+                                       "Người được thưởng quốc tịch phải có sự đồng ý của bản thân và tùy quyết định của Nhà nước thưởng mà trở thành công dân thực sự hoặc công dân danh dự mang giá trị tinh thần.",
+                                       "Hưởng quốc tịch theo sự lựa chọn khi có sự chuyển nhượng lãnh thổ là phương thức bị động bắt buộc, không phụ thuộc vào ý chí tự nguyện của cư dân sống tại vùng đất chuyển giao."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 37, việc thưởng quốc tịch đòi hỏi sự đồng ý của người được thưởng và tạo hai hệ quả (công dân thực sự hoặc công dân danh dự); Công ước 1957 bảo đảm bình đẳng cho phụ nữ giữ hoặc chọn quốc tịch khi kết hôn; kết hôn và nhận con nuôi không cần chứng minh đủ điều kiện như xin gia nhập thông thường; còn lựa chọn quốc tịch dựa trên tự nguyện."
+                      },
+                      {
+                          "id":  "qz_d5_12",
+                          "day":  5,
+                          "q":  "Một cá nhân bị mất quốc tịch nước P do định cư lâu năm ở nước ngoài theo luật nước P, nhưng nước Q nơi người này cư trú chỉ cho phép nhập quốc tịch Q nếu nộp được văn bản chấp thuận thôi quốc tịch từ nước P. Nhận định nào phản ánh đúng bản chất vấn đề theo Câu 38?",
+                          "opts":  [
+                                       "Công ước năm 1954 và Công ước năm 1961 đã thiết lập cơ chế cưỡng chế bắt buộc nước P và nước Q sửa nội luật nên tình trạng không quốc tịch từ xung đột pháp luật đã bị xóa bỏ hoàn toàn.",
+                                       "Người này dù không có quốc tịch vẫn được hưởng đầy đủ quyền bầu cử và quyền yêu cầu nước Q tiến hành bảo hộ ngoại giao cho mình nếu đi du lịch sang một quốc gia thứ ba.",
+                                       "Do đã từng mang quốc tịch nước P trước đây nên người này vẫn được xếp vào nhóm người có hai quốc tịch nhưng tạm thời bị đình chỉ quyền công dân trên lãnh thổ nước Q.",
+                                       "Đây là nguyên nhân chủ yếu làm phát sinh tình trạng không quốc tịch do xung đột pháp luật và cộng đồng quốc tế chưa thể giải quyết triệt để vì lập pháp thuộc chủ quyền quốc gia."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 38, xung đột pháp luật quốc tịch giữa các nước là nguyên nhân chủ yếu gây ra tình trạng không quốc tịch; dù có Công ước 1954, 1961 và biện pháp nội luật nhưng chỉ hạn chế chứ không thể giải quyết triệt để vì quy trình lập pháp thuộc chủ quyền từng quốc gia, còn người không quốc tịch không thể yêu cầu bảo hộ ngoại giao và dễ bị trục xuất."
+                      },
+                      {
+                          "id":  "qz_d5_13",
+                          "day":  5,
+                          "q":  "Ông D là giám đốc một doanh nghiệp đang nợ tiền bảo hiểm xã hội của người lao động nộp đơn xin thôi quốc tịch Việt Nam để định cư ở nước ngoài, đồng thời con chưa thành niên của ông gia nhập quốc tịch nước khác theo quy định tại Điều 35 Luật Quốc tịch 2008. Kết luận nào đúng?",
+                          "opts":  [
+                                       "Ông D thuộc trường hợp chưa được phép thôi quốc tịch do còn nghĩa vụ tài chính chưa hoàn thành, còn việc mất quốc tịch theo Điều 35 là đương nhiên mất quốc tịch chứ không phải trừng phạt.",
+                                       "Cả ông D và người con đều bị áp dụng hình thức tước quốc tịch theo Điều 31 vì làm ảnh hưởng đến uy tín tài chính và làm suy giảm nguồn lực dân cư của quốc gia Việt Nam.",
+                                       "Ông D đương nhiên được chấp thuận thôi quốc tịch vì nợ bảo hiểm là nghĩa vụ của pháp nhân doanh nghiệp, còn người con chưa thành niên không bao giờ bị mất quốc tịch theo Điều 35.",
+                                       "Đương nhiên mất quốc tịch là biện pháp trừng phạt hành chính nghiêm khắc hơn thôi quốc tịch, còn giám đốc doanh nghiệp chỉ bị cấm thôi quốc tịch khi đang chấp hành án phạt tù."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 39, giám đốc doanh nghiệp mà doanh nghiệp đó nợ tiền bảo hiểm của người lao động là ví dụ cụ thể về trường hợp chưa hoàn thành nghĩa vụ tài chính nên chưa được phép thôi quốc tịch (Điều 27); còn đương nhiên mất quốc tịch không phải hình phạt từ nhà nước và Điều 35 Luật Quốc tịch 2008 áp dụng chủ yếu với người chưa thành niên."
+                      },
+                      {
+                          "id":  "qz_d5_14",
+                          "day":  5,
+                          "q":  "Phân biệt điều kiện áp dụng giữa tước quốc tịch gốc và tước quốc tịch gia nhập theo phân tích tại Câu 39, khẳng định nào sau đây là chính xác?",
+                          "opts":  [
+                                       "Cả tước quốc tịch gốc lẫn tước quốc tịch gia nhập đều chỉ được phép áp dụng khi công dân đang sinh sống ngoài lãnh thổ quốc gia và phạm tội phản bội tổ quốc.",
+                                       "Tước quốc tịch gốc chỉ áp dụng khi công dân đang cư trú ở nước ngoài và xâm hại lợi ích quốc gia, còn tước quốc tịch gia nhập áp dụng cả khi ở trong nước hoặc gian dối thủ tục.",
+                                       "Tước quốc tịch gia nhập chỉ áp dụng đối với hành vi gian dối hồ sơ xin nhập quốc tịch, còn nếu công dân gia nhập phạm tội an ninh tại nước ngoài thì không thể bị tước quốc tịch.",
+                                       "Theo Luật Quốc tịch Việt Nam 2008, công dân Việt Nam dù mang quốc tịch gốc hay quốc tịch gia nhập đều được bảo đảm tuyệt đối không bao giờ bị tước quốc tịch trong mọi hoàn cảnh."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 39 (và dẫn chiếu Điều 2, Điều 31 Luật Quốc tịch VN 2008), tước quốc tịch gốc chỉ áp dụng khi công dân đang sinh sống ở nước ngoài có hành vi xâm hại lợi ích quốc gia, trong khi tước quốc tịch gia nhập áp dụng dù công dân đang ở trong lãnh thổ hay ở nước ngoài nếu xâm hại lợi ích quốc gia hoặc gian dối thủ tục xin gia nhập."
+                      },
+                      {
+                          "id":  "qz_d6_01",
+                          "day":  6,
+                          "q":  "So sánh quy chế pháp lý của vùng trời phía trên vùng đặc quyền kinh tế (EEZ), kênh đào quốc tế và eo biển quốc tế theo phân loại năm loại lãnh thổ trong luật quốc tế, nhận định nào đúng?",
+                          "opts":  [
+                                       "Vùng trời phía trên EEZ thuộc lãnh thổ có quy chế hỗn hợp giống lớp nước bên dưới, còn kênh đào quốc tế là lãnh thổ quốc tế thuộc sở hữu chung cộng đồng quốc tế.",
+                                       "Eo biển quốc tế và kênh đào quốc tế đều là lãnh thổ đặc thù do tự nhiên tạo ra nên mọi tàu thuyền đi qua đều hưởng quyền quá cảnh liên tục mà không chịu quyền quốc gia sở tại.",
+                                       "Vùng trời phía trên EEZ thuộc lãnh thổ quốc tế, kênh đào quốc tế là lãnh thổ quốc gia sử dụng quốc tế, còn eo biển quốc tế là lãnh thổ đặc thù áp dụng quyền quá cảnh.",
+                                       "Cả vùng trời trên EEZ, kênh đào quốc tế và eo biển quốc tế đều thuộc lãnh thổ quốc gia sử dụng quốc tế nên quốc gia ven biển giữ chủ quyền hoàn toàn nhưng mở cho tàu thương mại."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 40, vùng trời trên vùng đặc quyền kinh tế thuộc lãnh thổ quốc tế (cùng biển quốc tế, vùng trời quốc tế, đáy biển quốc tế, vũ trụ, châu Nam Cực); kênh quốc tế là đường nhân tạo trên lãnh thổ quốc gia nên là lãnh thổ quốc gia sử dụng quốc tế; eo biển quốc tế là đường tự nhiên hẹp thuộc lãnh thổ đặc thù áp dụng nguyên tắc quyền quá cảnh."
+                      },
+                      {
+                          "id":  "qz_d6_02",
+                          "day":  6,
+                          "q":  "Khi so sánh các bộ phận cấu thành lãnh thổ quốc gia tại Câu 41, phát biểu nào sau đây phản ánh chính xác mức độ chủ quyền và giới hạn không gian?",
+                          "opts":  [
+                                       "Vùng nước biên giới như thác Bản Giốc thuộc chủ quyền hoàn toàn và tuyệt đối của từng nước nên mỗi bên tự ấn định quy chế khai thác mà không cần điều ước biên giới.",
+                                       "Biên giới trên cao của vùng trời quốc gia được Công ước Luật Biển 1982 ấn định cứng ở mức 100 km và quốc gia có quyền chủ quyền hạn chế đối với vùng trời này.",
+                                       "Mọi vùng nước nằm bên trong biên giới quốc gia trên biển bao gồm cả vùng nước nội địa lẫn lãnh hải đều đặt dưới chủ quyền hoàn toàn và tuyệt đối không có ngoại lệ.",
+                                       "Vùng đất và lòng đất đến tâm Trái Đất thuộc chủ quyền hoàn toàn tuyệt đối, vùng trời thuộc chủ quyền hoàn toàn riêng biệt đến khoảng 100 km, còn vùng nước biên giới phụ thuộc thỏa thuận."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 41, vùng đất và lòng đất (tới tâm Trái Đất) có chủ quyền hoàn toàn tuyệt đối; vùng trời có chủ quyền hoàn toàn riêng biệt với biên giới trên cao theo tập quán khoảng 100 km (sai số 10 km, trên 110 km là vũ trụ); còn vùng nước biên giới có chủ quyền không hoàn toàn tuyệt đối do phụ thuộc điều ước thỏa thuận giữa các nước láng giềng."
+                      },
+                      {
+                          "id":  "qz_d6_03",
+                          "day":  6,
+                          "q":  "Một quốc gia có đường biên giới đất liền chung với hai nước láng giềng và có đường bờ biển giáp đại dương. Về nguyên tắc xác lập các bộ phận biên giới quốc gia theo Câu 42, kết luận nào đúng?",
+                          "opts":  [
+                                       "Biên giới trên bộ cần điều ước quốc tế hoặc phán quyết tài phán được đồng ý để xác định, trong khi biên giới dưới lòng đất mặc nhiên kéo dài đến tâm Trái Đất không cần ký điều ước riêng.",
+                                       "Biên giới trên biển là đường phân định giữa vùng đặc quyền kinh tế của quốc gia ven biển với vùng biển quốc tế bên ngoài nhằm xác lập phạm vi lãnh thổ quốc gia.",
+                                       "Biên giới dưới lòng đất bắt buộc phải được quy định bằng một điều ước quốc tế chuyên biệt riêng rẽ giữa các quốc gia láng giềng mới có giá trị pháp lý ràng buộc.",
+                                       "Biên giới trên không chỉ gồm biên giới bao quanh dựng thẳng đứng từ biên giới đất liền và không bao gồm mặt cắt phía trên đường biên giới quốc gia trên biển."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 42, biên giới trên bộ thường được ấn định bằng điều ước quốc tế hoặc quyết định tài phán khi các bên đồng ý; biên giới trên biển là ranh giới ngoài vùng biển thuộc chủ quyền (lãnh hải); biên giới trên không dựng vuông góc từ cả biên giới trên bộ và trên biển cùng mặt cong trên cao; còn biên giới dưới lòng đất kéo dài đến tâm Trái Đất được thừa nhận chung mà không cần điều ước riêng."
+                      },
+                      {
+                          "id":  "qz_d6_04",
+                          "day":  6,
+                          "q":  "Năm 1982, quốc gia ven biển K chuyển từ phương pháp đường cơ sở thông thường sang phương pháp đường cơ sở thẳng để xác định nội thủy, khiến một dải biển vốn trước đây là lãnh hải nay nằm bên trong đường cơ sở. Khẳng định nào đúng theo quy chế nội thủy?",
+                          "opts":  [
+                                       "Vì nội thủy đặt dưới chủ quyền hoàn toàn và tuyệt đối nên kể từ thời điểm chuyển đổi, mọi tàu thuyền nước ngoài tuyệt đối không còn quyền đi qua không gây hại tại dải biển đó.",
+                                       "Tàu thuyền nước ngoài vẫn được hưởng quyền đi qua không gây hại tại dải biển vốn trước đây là lãnh hải nay trở thành nội thủy do quốc gia áp dụng đường cơ sở thẳng.",
+                                       "Toàn bộ các vịnh thiên nhiên và vịnh lịch sử nằm phía trong đường cơ sở thẳng đều bị mất quy chế nội thủy nếu không đáp ứng đồng thời mọi tiêu chuẩn địa lý của vịnh thiên nhiên.",
+                                       "Việc áp dụng đường cơ sở thẳng làm vùng biển phía trong trở thành vùng nước có quy chế hỗn hợp như vùng tiếp giáp lãnh hải để tạo thuận lợi cho hàng hải quốc tế."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Lưu ý ở Câu 43 và Câu 44, thông thường trong nội thủy tàu nước ngoài phải xin phép và không có quyền đi qua không gây hại; tuy nhiên ngoại lệ là khi quốc gia chuyển sang đường cơ sở thẳng (từ năm 1951) khiến vùng biển trước kia là lãnh hải theo đường cơ sở thông thường nay thành nội thủy thì tàu thuyền nước ngoài vẫn được hưởng quyền đi qua không gây hại tại vùng nước đó."
+                      },
+                      {
+                          "id":  "qz_d6_05",
+                          "day":  6,
+                          "q":  "Khi tàu thương mại mang cờ nước A đang neo đậu trong cảng nội thủy của nước B, hai thủy thủ cùng tàu đánh nhau trên boong tàu gây thương tích nhẹ và không làm rối loạn an ninh cảng, đồng thời thuyền trưởng không yêu cầu nước B can thiệp; ngoài ra phát sinh tranh chấp hợp đồng giữa tàu nước A với một tàu nước C đang đậu cùng cảng. Nước B có thẩm quyền nào?",
+                          "opts":  [
+                                       "Nước B có thẩm quyền xét xử cả vụ ẩu đả nội bộ trên boong tàu nước A lẫn vụ tranh chấp dân sự giữa hai tàu nước ngoài vì mọi hành vi trong nội thủy đều thuộc tài phán tuyệt đối.",
+                                       "Nước B không có thẩm quyền tài phán đối với cả hai vụ việc trên vì tàu mang cờ nước A được hưởng quyền miễn trừ tài phán tuyệt đối tương tự tàu nhà nước phi thương mại.",
+                                       "Nước B chỉ được xét xử vụ ẩu đả trên boong tàu để bảo vệ trật tự nội thủy, còn tranh chấp dân sự giữa tàu nước A và tàu nước C phải giao cho nước A giải quyết.",
+                                       "Nước B không có thẩm quyền tài phán hình sự với xung đột nội bộ thủy thủ đoàn trên boong tàu nước A, nhưng có thẩm quyền giải quyết tranh chấp dân sự giữa hai tàu nước ngoài."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 43, trong nội thủy nước ven biển không tài phán xung đột hình sự nội bộ thủy thủ đoàn trên boong tàu dân sự/thương mại trừ 4 ngoại lệ (người ngoài, ảnh hưởng trật tự an ninh, thuyền trưởng hoặc ngoại giao/lãnh sự yêu cầu); về dân sự, tranh chấp giữa các nhân viên cùng tàu do nước mang cờ giải quyết, còn tranh chấp giữa các tàu nước ngoài với nhau hoặc với công dân sở tại thuộc thẩm quyền nước ven biển."
+                      },
+                      {
+                          "id":  "qz_d6_06",
+                          "day":  6,
+                          "q":  "Đối chiếu quy định của UNCLOS 1982 về lãnh hải và quy định của Luật Biển Việt Nam 2012 yêu cầu tàu quân sự nước ngoài thông báo trước 48 giờ khi đi qua không gây hại trong lãnh hải Việt Nam, nhận định nào chính xác?",
+                          "opts":  [
+                                       "Quy định thông báo trước 48 giờ vi phạm Điều 17 UNCLOS vì biến quyền đi qua không gây hại thành chế độ xin phép giống nội thủy, đồng thời máy bay quân sự cũng có quyền tương tự.",
+                                       "Mọi quốc gia ven biển bắt buộc phải ký thỏa thuận với các nước láng giềng mới được xác định chiều rộng lãnh hải 12 hải lý ngay cả tại vùng biển không có sự chồng lấn.",
+                                       "Yêu cầu thông báo trước 48 giờ không trái luật quốc tế vì thông báo khác xin phép, tuy nhiên vùng trời phía trên lãnh hải không áp dụng quyền đi qua không gây hại cho máy bay.",
+                                       "Khi hai quốc gia có bờ biển đối diện nhau hẹp hơn 24 hải lý mà chưa đạt thỏa thuận, mỗi bên vẫn được đơn phương mở rộng lãnh hải vượt quá đường trung tuyến đến đủ 12 hải lý."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 44, chỉ khi lãnh hải chồng lấn mới phải thỏa thuận và không được quá đường trung tuyến trừ thỏa thuận khác (Điều 15), còn không chồng lấn thì tự tuyên bố đến 12 hải lý (Điều 4); Luật Biển VN 2012 yêu cầu tàu quân sự thông báo trước 48 giờ không trái LQT vì thông báo khác xin phép; riêng vùng trời trên lãnh hải thuộc chủ quyền hoàn toàn riêng biệt nên phương tiện bay phải xin phép."
+                      },
+                      {
+                          "id":  "qz_d6_07",
+                          "day":  6,
+                          "q":  "Tàu hàng nước X đang hành trình dọc qua lãnh hải nước Y (không vào nội thủy) để đi tới nước Z; lúc này cảnh sát biển nước Y phát hiện một thủy thủ trên tàu từng phạm tội trộm cắp tại nước Z trước khi tàu đi vào lãnh hải nước Y, đồng thời một chủ hàng tại nước Z khởi kiện dân sự đòi giữ tàu này lại. Nước Y được thực hiện biện pháp nào?",
+                          "opts":  [
+                                       "Nước Y có quyền bắt giữ tàu hàng nước X để dự thẩm vụ trộm cắp đã xảy ra tại nước Z và buộc tàu dừng hành trình để bảo đảm thi hành nghĩa vụ dân sự.",
+                                       "Nước Y không được bắt giữ hay dự thẩm tội phạm xảy ra trước khi tàu vào lãnh hải và cũng không được bắt tàu dừng lại hoặc đổi hành trình để tài phán dân sự.",
+                                       "Nước Y được quyền tài phán hình sự ngay lập tức vì tàu hàng đi dọc lãnh hải luôn chịu chế độ tài phán hình sự toàn diện tương tự tàu đi từ nội thủy ra.",
+                                       "Nước Y chỉ bị cấm thực hiện quyền tài phán dân sự với tàu đi ngang qua lãnh hải nhưng được toàn quyền bắt giữ điều tra mọi tội phạm xảy ra ở bất cứ đâu trước đó."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 44, với tàu đi từ vùng biển ngoài vào lãnh hải, nước ven biển không được bắt giữ hay dự thẩm vụ vi phạm hình sự xảy ra trước khi tàu vào lãnh hải (chỉ tàu đi từ nội thủy ra hoặc đi dọc thỏa 4 trường hợp mới có quyền tài phán hình sự); về dân sự, nếu tàu chỉ đi ngang lãnh hải mà không vào nội thủy thì không được bắt tàu dừng lại hay đổi hành trình."
+                      },
+                      {
+                          "id":  "qz_d6_08",
+                          "day":  6,
+                          "q":  "Một tàu nước ngoài di chuyển qua khu vực biển cách đường cơ sở của quốc gia ven biển A khoảng 18 hải lý (biết lãnh hải nước A rộng 12 hải lý). Vùng biển tại vị trí con tàu có đặc điểm pháp lý nào theo Câu 45 và Câu 47?",
+                          "opts":  [
+                                       "Vị trí này thuộc vùng tiếp giáp lãnh hải (giới hạn tối đa 24 hải lý) nằm trọn trong EEZ nên có quy chế pháp lý kép, nơi nước A kiểm soát 4 lĩnh vực thuế, hải quan, y tế, nhập cư.",
+                                       "Vị trí này thuộc vùng đặc quyền kinh tế thuần túy bên ngoài vùng tiếp giáp lãnh hải vì vùng tiếp giáp chỉ mở rộng tối đa 12 hải lý tính từ ranh giới ngoài của lãnh hải hoặc nội thủy.",
+                                       "Tại vị trí 18 hải lý này, nước A có chủ quyền hoàn toàn và đầy đủ tương tự lãnh hải nên tàu thuyền nước ngoài phải thực hiện chế độ đi qua không gây hại và xin phép nhập cảnh.",
+                                       "Vị trí này không nằm trong vùng đặc quyền kinh tế của nước A vì vùng đặc quyền kinh tế chỉ bắt đầu tính từ ranh giới ngoài 24 hải lý của vùng tiếp giáp lãnh hải trở ra tới 200 hải lý."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 45 và đoạn cuối Câu 47, lãnh hải rộng tối đa 12 hải lý, vùng tiếp giáp lãnh hải nối tiếp ra tối đa 24 hải lý từ đường cơ sở, còn EEZ cũng bắt đầu từ ranh giới ngoài lãnh hải (12nm) ra tối đa 200 hải lý từ đường cơ sở. Vì vậy vị trí 18 hải lý nằm trong vùng tiếp giáp đồng thời nằm trọn trong EEZ, mang quy chế pháp lý kép với 4 lĩnh vực kiểm soát (thuế, hải quan, y tế, nhập cư)."
+                      },
+                      {
+                          "id":  "qz_d6_09",
+                          "day":  6,
+                          "q":  "Quốc gia ven biển M có bờ ngoài rìa lục địa kéo dài tự nhiên ra tới 380 hải lý tính từ đường cơ sở và đường đẳng sâu 2500 m nằm ở vị trí cách đường cơ sở 240 hải lý. Để thiết lập ranh giới ngoài thềm lục địa mở rộng ràng buộc pháp lý theo UNCLOS 1982, nước M cần đáp ứng chuẩn mực nào?",
+                          "opts":  [
+                                       "Nước M tự tuyên bố mở rộng thềm lục địa ra trọn vẹn 380 hải lý theo tiêu chuẩn kéo dài tự nhiên vốn có mà không cần nộp báo cáo cho Ủy ban Ranh giới Thềm lục địa.",
+                                       "Nước M phải dùng phương pháp cách chân dốc lục địa tối đa 60 hải lý và không được vượt quá 200 hải lý tính từ đường cơ sở trong mọi trường hợp địa hình đáy biển.",
+                                       "Dù tính theo phương pháp 60 hải lý từ chân dốc hay bề dày đá trầm tích 1%, ranh giới ngoài không quá 350 hải lý từ đường cơ sở hoặc 100 hải lý từ đường đẳng sâu 2500 m, và cần nộp báo cáo lên CLCS.",
+                                       "Nước M chỉ được chọn giới hạn tối đa là 350 hải lý tính từ đường cơ sở vì UNCLOS không cho phép lựa chọn phương án tính từ đường đẳng sâu 2500 m đối với thềm lục địa mở rộng."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 46, khi rìa lục địa vượt quá 200 hải lý, thềm lục địa mở rộng xác định theo mốc chân dốc lục địa (cách tối đa 60 hải lý hoặc bề dày đá trầm tích tối thiểu 1% khoảng cách tới chân dốc), không được vượt quá trần tối đa (350 hải lý từ đường cơ sở hoặc 100 hải lý từ đường đẳng sâu 2500 m), và phải nộp báo cáo lên CLCS để nhận khuyến nghị tạo giá trị ràng buộc."
+                      },
+                      {
+                          "id":  "qz_d6_10",
+                          "day":  6,
+                          "q":  "Quốc gia ven biển V chưa đủ năng lực khai thác hết nguồn dầu khí ở thềm lục địa và đồng thời bắt đầu khai thác tài nguyên khoáng sản (không sinh vật) tại thềm lục địa mở rộng ở khoảng cách 260 hải lý tính từ đường cơ sở. Nghĩa vụ và quyền lợi nào của nước V phù hợp UNCLOS 1982?",
+                          "opts":  [
+                                       "Nước V buộc phải chia sẻ phần dầu khí còn dư cho các quốc gia khác tương tự nguyên tắc chia sẻ cá dư ở vùng đặc quyền kinh tế, nhưng được miễn nộp đóng góp quốc tế.",
+                                       "Các quốc gia khác được tự do tiến hành khoan thăm dò khoáng sản tại thềm lục địa nước V mà không cần xin phép miễn là không làm ảnh hưởng đến tự do hàng hải trên mặt biển.",
+                                       "Nước V có toàn quyền cấm tàu thuyền và máy bay nước ngoài đi qua cột nước và vùng trời phía trên thềm lục địa mở rộng ở vị trí 260 hải lý để bảo vệ giàn khoan.",
+                                       "Nước V không có nghĩa vụ chia sẻ tài nguyên còn dư tại thềm lục địa cho nước khác, nhưng phải nộp đóng góp tiền hoặc hiện vật cho Cơ quan quyền lực đáy đại dương khi khai thác ngoài 200 hải lý."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 46, khác với vùng đặc quyền kinh tế phải chia sẻ phần dư tài nguyên sinh vật, ở thềm lục địa quốc gia ven biển có đặc quyền tuyệt đối và không có nghĩa vụ chia sẻ nếu không khai thác hoặc còn dư; các nước khác muốn khoan hay đặt tuyến ống dẫn ngầm phải xin phép/thỏa thuận; đồng thời khi khai thác tài nguyên không sinh vật bên ngoài 200 hải lý thì nước ven biển phải nộp đóng góp bằng tiền hoặc hiện vật cho Cơ quan quyền lực đáy đại dương, và không được cản trở quy chế vùng nước, không phận phía trên."
+                      },
+                      {
+                          "id":  "qz_d6_11",
+                          "day":  6,
+                          "q":  "Trên vùng biển quốc tế (biển cả), một tàu chiến quốc gia K bắt gặp tàu thương mại S đang treo đồng thời ba quốc kỳ của các nước khác nhau mà không xuất trình được đăng ký hợp lệ. Nhận định nào phù hợp với quy chế biển quốc tế tại Câu 47?",
+                          "opts":  [
+                                       "Tàu S bị coi là tàu không quốc tịch nên tàu chiến quốc gia K có quyền khám xét, bắt giữ; nếu xảy ra án mạng trên tàu không quốc tịch thì xét tài phán theo nước thủy thủ nạn nhân rồi chủ tàu.",
+                                       "Mọi tàu thương mại trên biển cả đều chỉ chịu quyền tài phán của quốc gia mà tàu treo cờ đầu tiên nên tàu chiến quốc gia K bị nghiêm cấm tuyệt đối hành vi tiếp cận khám xét tàu S.",
+                                       "Biển quốc tế luôn bắt đầu từ ranh giới ngoài 200 hải lý kể cả khi quốc gia ven biển gần nhất chưa từng tuyên bố thiết lập vùng đặc quyền kinh tế của mình.",
+                                       "Chỉ tàu chiến của quốc gia ven biển gần vị trí tàu S nhất mới được quyền khám xét, còn quốc gia không có biển không có quyền đưa tàu treo cờ đi lại hay kiểm tra trên biển cả."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 47, tàu không treo cờ hoặc treo nhiều cờ khác nhau bị coi là tàu không quốc tịch — một trong 6 trường hợp tàu chiến của tất cả các quốc gia được quyền khám xét và bắt giữ trên biển cả; ngoài ra theo phân tích tình huống tàu Saiga, nếu tàu không quốc tịch mà xảy ra sự cố giết người thì quyền tài phán kế tiếp thuộc về quốc gia của thủy thủ thiệt mạng rồi đến quốc gia chủ sở hữu tàu."
+                      },
+                      {
+                          "id":  "qz_d6_12",
+                          "day":  6,
+                          "q":  "Tàu chiến nước A phát hiện tàu đánh cá nước B vi phạm đánh bắt trái phép trong vùng đặc quyền kinh tế (EEZ) nước A và lập tức truy đuổi; khi tàu chiến nước A phải tạm dừng tiếp nhiên liệu rồi tiếp tục bám đuổi thì tàu B chạy thoát sang vùng tiếp giáp lãnh hải và EEZ của nước thứ ba C. Quyền truy đuổi của nước A chấm dứt khi nào?",
+                          "opts":  [
+                                       "Quyền truy đuổi chấm dứt ngay từ lúc tàu chiến nước A tạm dừng tiếp nhiên liệu trên đường truy đuổi vì hành vi này đã làm gián đoạn tính liên tục bắt buộc của Điều 111.",
+                                       "Việc tạm dừng tiếp nhiên liệu vẫn được coi là truy đuổi liên tục và nước A vẫn được đuổi tiếp trong EEZ, vùng tiếp giáp nước C, chỉ chấm dứt khi tàu B vào lãnh hải nước C.",
+                                       "Quyền truy đuổi của nước A lập tức chấm dứt ngay khi tàu B vượt qua ranh giới vào vùng đặc quyền kinh tế của nước C và tàu chiến nước A được phép bắn chìm để ngăn chặn.",
+                                       "Nước A chỉ được thực hiện quyền truy đuổi nếu vi phạm ban đầu của tàu B xảy ra trong lãnh hải hoặc nội thủy nước A chứ không áp dụng đối với vi phạm trong EEZ."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 47 (Điều 111 UNCLOS 1982), quyền truy đuổi bắt đầu từ vùng thuộc chủ quyền hoặc quyền chủ quyền (gồm cả EEZ và thềm lục địa); tạm dừng để tiếp nhiên liệu vẫn tính là liên tục (chỉ tự ý nửa chừng bỏ dở hôm sau đuổi lại mới sai); việc truy đuổi vẫn tiếp tục trong EEZ hay tiếp giáp lãnh hải của nước khác và chỉ chấm dứt khi tàu vi phạm đi vào lãnh hải của quốc gia khác, đồng thời cấm bắn chìm hoặc bắn hư hỏng trừ tự vệ chính đáng."
+                      },
+                      {
+                          "id":  "qz_d7_01",
+                          "day":  7,
+                          "q":  "Khi đi qua vùng lãnh hải của quốc gia ven biển A mà không tiến vào nội thủy, phương tiện nào sau đây vi phạm chế độ đi qua không gây hại theo UNCLOS 1982?",
+                          "opts":  [
+                                       "Tàu chiến nước ngoài thông báo trước 48 giờ theo luật nội địa của quốc gia ven biển A rồi đi qua liên tục.",
+                                       "Tàu ngầm nước ngoài lặn ở độ sâu an toàn nhằm tránh va chạm hàng hải và không treo cờ quốc tịch khi đi qua.",
+                                       "Tàu dân sự nước ngoài buộc phải dừng lại thả neo trong lãnh hải để cứu giúp một thuyền viên tàu khác đang lâm nguy.",
+                                       "Tàu buôn nước ngoài đi qua nhanh chóng, liên tục theo đúng tuyến phân chia luồng giao thông mà không xin phép trước."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 48, khi thực hiện quyền đi qua không gây hại trong lãnh hải, tàu ngầm và phương tiện đi ngầm khác bắt buộc phải đi nổi và treo cờ quốc tịch. Tàu quân sự thông báo trước không phải là xin phép, còn dừng cứu người lâm nguy thuộc ngoại lệ hợp pháp."
+                      },
+                      {
+                          "id":  "qz_d7_02",
+                          "day":  7,
+                          "q":  "Một tàu hàng mang quốc tịch nước X đang đi dọc qua lãnh hải nước Y (không đi vào nội thủy) thì thủy thủ đánh nhau gây thương tích. Nước Y có quyền tài phán hình sự trong trường hợp nào?",
+                          "opts":  [
+                                       "Mọi trường hợp xảy ra ẩu đả trên tàu hàng nước X đều thuộc thẩm quyền tài phán mặc nhiên của quốc gia ven biển Y.",
+                                       "Quốc gia Y được bắt giữ tàu X nếu vụ xô xát đó diễn ra trước khi con tàu tiến vào phạm vi lãnh hải của nước Y.",
+                                       "Thuyền trưởng tàu X hoặc viên chức ngoại giao, lãnh sự của nước X có yêu cầu sự giúp đỡ từ chính quyền nước Y.",
+                                       "Quốc gia Y có quyền tài phán tuyệt đối tương tự như đối với các hành vi vi phạm xảy ra bên trong vùng nội thủy."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 48, khi tàu dân sự chỉ đi dọc lãnh hải (không từ nội thủy ra), quốc gia ven biển chỉ có quyền tài phán hình sự trong 4 trường hợp: hậu quả mở rộng đến nước ven biển; phá hoại hòa bình, trật tự lãnh hải; thuyền trưởng hoặc viên chức ngoại giao, lãnh sự nước mang cờ yêu cầu giúp đỡ; hoặc cần trấn áp buôn lậu ma túy, chất kích thích."
+                      },
+                      {
+                          "id":  "qz_d7_03",
+                          "day":  7,
+                          "q":  "Nhận định nào sau đây phản ánh ĐÚNG quy chế pháp lý của lãnh hải và vùng trời bên trên lãnh hải theo quy định của UNCLOS 1982?",
+                          "opts":  [
+                                       "Quốc gia ven biển không được bắt tàu đi ngang lãnh hải dừng lại để tài phán dân sự, nhưng máy bay phải xin phép khi bay qua.",
+                                       "Tàu thuyền nước ngoài được đi qua không gây hại trong lãnh hải, nên máy bay dân dụng cũng được bay qua vùng trời phía trên không cần xin phép.",
+                                       "Nếu tàu hàng nước ngoài từ nội thủy đi qua lãnh hải để ra biển, quốc gia ven biển vẫn bị hạn chế quyền tài phán dân sự như tàu đi ngang qua.",
+                                       "Chủ quyền của quốc gia ven biển đối với lãnh hải mang tính hoàn toàn và tuyệt đối tương tự như đối với vùng nội thủy và vùng trời phía trên."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 48, quyền đi qua không gây hại không áp dụng với phương tiện bay vì chủ quyền vùng trời là hoàn toàn và riêng biệt nên mọi máy bay phải xin phép. Về dân sự, nước ven biển không được bắt tàu đi ngang lãnh hải dừng lại hay đổi hướng, trừ khi đang đậu lại hoặc từ nội thủy ra biển."
+                      },
+                      {
+                          "id":  "qz_d7_04",
+                          "day":  7,
+                          "q":  "Một tàu nước ngoài đang hoạt động tại khu vực cách đường cơ sở 20 hải lý bị lực lượng chức năng quốc gia ven biển kiểm tra. Thẩm quyền nào thuộc về quốc gia ven biển tại vùng này?",
+                          "opts":  [
+                                       "Thực thi chủ quyền hoàn toàn và đầy đủ, đồng thời áp dụng mọi biện pháp xử lý hình sự đối với vi phạm trên boong tàu.",
+                                       "Cấm toàn bộ tàu thuyền và máy bay của quốc gia khác tự do qua lại nếu chưa thông báo trước về lộ trình di chuyển.",
+                                       "Áp dụng mọi biện pháp ngăn ngừa vi phạm an ninh quốc phòng và kiểm soát độc quyền việc đặt mọi tuyến dây cáp ngầm.",
+                                       "Ngăn ngừa, trừng trị vi phạm về hải quan, thuế khóa, y tế, nhập cư và thực hiện đặc quyền đối với hiện vật lịch sử, khảo cổ."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 49, khu vực cách đường cơ sở từ ngoài 12 đến 24 hải lý là vùng tiếp giáp lãnh hải có quy chế kép. Tại đây quốc gia ven biển được ngăn ngừa, trừng trị vi phạm trong 4 lĩnh vực (hải quan, thuế khóa, y tế, nhập cư), có đặc quyền với hiện vật lịch sử, khảo cổ trên đáy biển và hưởng quyền vùng đặc quyền kinh tế."
+                      },
+                      {
+                          "id":  "qz_d7_05",
+                          "day":  7,
+                          "q":  "Tàu cá nước A vào đánh bắt hải sản trái phép trong vùng đặc quyền kinh tế của quốc gia B và bị bắt giữ. Theo UNCLOS 1982, quốc gia B được áp dụng biện pháp nào sau đây?",
+                          "opts":  [
+                                       "Áp dụng ngay hình phạt tù giam đối với thuyền trưởng tàu cá nước A dù hai quốc gia không có thỏa thuận riêng về việc này.",
+                                       "Xử phạt theo pháp luật nước B nhưng không được áp dụng hình phạt bắt giam hay hình phạt thân thể nếu hai nước chưa thỏa thuận khác.",
+                                       "Cho phép tàu nước A tự do đánh bắt nếu nước B chưa khai thác hết sản lượng cá mà không cần xin phép chính quyền nước B.",
+                                       "Áp dụng hình phạt thân thể đối với thủy thủ đoàn tương tự như hành vi đánh bắt trái phép xảy ra ngay trong vùng nội thủy."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 50, quốc gia ven biển có quyền chủ quyền hoàn toàn với nguồn hải sản ở EEZ; tàu nước ngoài đánh bắt phải xin phép và tuân theo điều kiện quy định (phần dư chia sẻ qua thỏa thuận). Các chế tài đối với vi phạm đánh bắt cá ở EEZ không bao gồm hình phạt bắt giam (trừ khi có thỏa thuận khác) và không bao gồm hình phạt thân thể."
+                      },
+                      {
+                          "id":  "qz_d7_06",
+                          "day":  7,
+                          "q":  "Một tàu chở dầu nước ngoài đi qua vùng đặc quyền kinh tế cách bờ biển nước X 35 hải lý thì bị rò rỉ dầu loang vào lãnh hải nước X. Theo khoản 3 Điều 220 UNCLOS 1982, nước X được làm gì?",
+                          "opts":  [
+                                       "Chỉ được quyền ghi nhận tọa độ để gửi công hàm ngoại giao cho quốc gia tàu mang cờ, tuyệt đối không được kiểm tra tàu.",
+                                       "Chỉ được quyền khám xét con tàu sau khi vết dầu loang đã đi sâu vào bên trong vùng nội thủy do ranh giới 35 hải lý là biển cả.",
+                                       "Được tiến hành kiểm tra vật lý nếu có bằng chứng rõ ràng về nguy cơ thiệt hại nghiêm trọng và bắt giữ tàu nếu gây thiệt hại lớn.",
+                                       "Có quyền bắt giữ và trưng thu ngay con tàu mà không cần bằng chứng khách quan vì vùng 35 hải lý thuộc chủ quyền lãnh thổ nước X."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 50 (tình huống tàu ELIZABETH và khoản 3 Điều 220 UNCLOS), khi có bằng chứng rõ ràng và khách quan cho thấy tàu đi qua EEZ vi phạm quy tắc chống ô nhiễm gây nguy cơ thiệt hại nghiêm trọng, quốc gia ven biển được kiểm tra vật lý tàu và bắt giữ tàu nếu vi phạm gây thiệt hại lớn cho bờ biển hoặc lợi ích liên quan."
+                      },
+                      {
+                          "id":  "qz_d7_07",
+                          "day":  7,
+                          "q":  "Khi thực hiện dự án thăm dò tại thềm lục địa nằm bên ngoài ranh giới 200 hải lý tính từ đường cơ sở, quốc gia ven biển phải tuân thủ quy định nào theo UNCLOS 1982?",
+                          "opts":  [
+                                       "Phải chia sẻ phần tài nguyên khoáng sản chưa khai thác hết cho các quốc gia không có biển hoặc khó khăn về mặt địa lý.",
+                                       "Phải xin phép Cơ quan quyền lực đáy đại dương trước khi cấp phép mọi hoạt động khoan trên thềm lục địa của mình.",
+                                       "Được phép hạn chế quyền tự do hàng hải và đánh bắt cá của quốc gia khác tại lớp nước phía trên thềm lục địa mở rộng.",
+                                       "Phải nộp các khoản đóng góp bằng tiền hoặc hiện vật cho Cơ quan quyền lực đáy đại dương khi khai thác tài nguyên không sinh vật."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 51, khi khai thác tài nguyên thiên nhiên không sinh vật của thềm lục địa bên ngoài 200 hải lý tính từ đường cơ sở, quốc gia ven biển phải nộp đóng góp bằng tiền hoặc hiện vật cho Cơ quan quyền lực đáy đại dương; đồng thời không phải chia sẻ tài nguyên dư nhưng không được cản trở tự do đánh bắt cá, hàng hải ở lớp nước phía trên."
+                      },
+                      {
+                          "id":  "qz_d7_08",
+                          "day":  7,
+                          "q":  "Trên biển quốc tế, tàu chiến của một quốc gia được UNCLOS 1982 cho phép khám xét và bắt giữ tàu thương mại mang cờ nước khác khi có đủ căn cứ chứng minh trường hợp nào?",
+                          "opts":  [
+                                       "Tàu đang thực hiện hành vi cướp biển, buôn bán nô lệ, buôn bán ma túy hoặc tiến hành phát sóng trái phép trên biển cả.",
+                                       "Tàu đang đánh bắt cá ngừ đại dương hoặc lắp đặt dây cáp viễn thông mà chưa thông báo cho các quốc gia ven biển gần nhất.",
+                                       "Tàu thuộc sở hữu của một quốc gia không có biển nhưng lại treo cờ của chính quốc gia đó khi di chuyển trên biển quốc tế.",
+                                       "Tàu đang vận chuyển hàng hóa thương mại thông thường nhưng thuyền trưởng từ chối cung cấp lộ trình cho tàu chiến nước khác."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 52, dù tàu trên biển cả chịu quyền tài phán của nước mang cờ (kể cả nước không có biển), UNCLOS cho phép tàu chiến mọi quốc gia khám xét, bắt giữ nếu đủ căn cứ chứng minh tàu không quốc tịch, phát sóng trái phép, buôn bán ma túy, buôn bán nô lệ, cướp biển hoặc giả cờ nhưng thực tế cùng quốc tịch với tàu khám xét."
+                      },
+                      {
+                          "id":  "qz_d7_09",
+                          "day":  7,
+                          "q":  "Tàu cá nước M vi phạm quy định đánh bắt trong vùng đặc quyền kinh tế của nước N và bỏ chạy ra biển quốc tế. Việc truy đuổi của tàu công vụ nước N phải chấm dứt tại thời điểm nào?",
+                          "opts":  [
+                                       "Ngay khi tàu cá nước M vượt qua ranh giới ngoài vùng đặc quyền kinh tế của nước N để tiến ra vùng biển quốc tế.",
+                                       "Ngay khi tàu cá nước M chạy vào bên trong vùng lãnh hải thuộc chủ quyền của một quốc gia ven biển thứ ba khác.",
+                                       "Ngay khi tàu công vụ nước N phải giảm tốc độ hoặc tạm dừng giữa biển để tiếp thêm nhiên liệu phục vụ truy đuổi.",
+                                       "Ngay khi tàu cá nước M chạy vào bên trong vùng đặc quyền kinh tế hoặc vùng tiếp giáp lãnh hải của một nước thứ ba."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 52 (Điều 111 UNCLOS), việc truy đuổi phải bắt đầu trong vùng chủ quyền hoặc quyền chủ quyền, tiến hành liên tục (tạm dừng để tiếp nhiên liệu vẫn tính là liên tục) và chỉ chấm dứt khi tàu vi phạm đi vào lãnh hải của một quốc gia khác; vẫn được truy đuổi qua vùng tiếp giáp hay EEZ của nước khác."
+                      },
+                      {
+                          "id":  "qz_d7_10",
+                          "day":  7,
+                          "q":  "So sánh quy chế pháp lý giữa vùng nội thủy và vùng lãnh hải của quốc gia ven biển, nhận định nào sau đây thể hiện chính xác điểm khác biệt cơ bản nhất?",
+                          "opts":  [
+                                       "Nội thủy là bộ phận lãnh thổ thuộc chủ quyền quốc gia, còn lãnh hải chỉ là vùng biển quốc gia có quyền chủ quyền.",
+                                       "Tàu quân sự nước ngoài muốn vào nội thủy phải xin phép, còn khi đi qua lãnh hải hoàn toàn chịu tài phán hình sự của nước sở tại.",
+                                       "Chủ quyền ở nội thủy là hoàn toàn và tuyệt đối, còn ở lãnh hải là hoàn toàn và đầy đủ do có quyền đi qua không gây hại.",
+                                       "Nội thủy được xác định dựa trên đường cơ sở quốc gia, còn lãnh hải được xác định tính từ ranh giới ngoài vùng tiếp giáp."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 53, cả nội thủy và lãnh hải đều nằm bên trong biên giới quốc gia trên biển, xác định từ đường cơ sở, thuộc chủ quyền quốc gia và tàu quân sự được miễn trừ tuyệt đối. Điểm khác là chủ quyền nội thủy hoàn toàn và tuyệt đối, còn chủ quyền lãnh hải hoàn toàn và đầy đủ vì tàu thuyền nước ngoài có quyền đi qua không gây hại."
+                      },
+                      {
+                          "id":  "qz_d7_11",
+                          "day":  7,
+                          "q":  "Quốc gia ven biển K chỉ công bố chiều rộng lãnh hải 12 hải lý mà chưa ban hành bất kỳ tuyên bố nào về vùng đặc quyền kinh tế và thềm lục địa. Theo UNCLOS 1982, hệ quả pháp lý là gì?",
+                          "opts":  [
+                                       "Quốc gia K đương nhiên có cả vùng đặc quyền kinh tế và thềm lục địa rộng 200 hải lý mà không cần bất kỳ tuyên bố nào.",
+                                       "Quốc gia K không có quyền chủ quyền đối với cả hai vùng vì mọi vùng ngoài lãnh hải đều phải có tuyên bố yêu sách.",
+                                       "Quốc gia K có sẵn vùng đặc quyền kinh tế 200 hải lý nhưng phải đàm phán công nhận thì mới hình thành thềm lục địa.",
+                                       "Quốc gia K vẫn có quyền chủ quyền đương nhiên đối với thềm lục địa theo Điều 77 khoản 3, nhưng chưa có vùng đặc quyền kinh tế."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 54, vùng đặc quyền kinh tế không tồn tại đương nhiên mà hình thành trên cơ sở tuyên bố đơn phương hoặc thỏa thuận của các bên hữu quan. Ngược lại, quyền chủ quyền với thềm lục địa tồn tại đương nhiên (khoản 3 Điều 77 UNCLOS), không phụ thuộc bất kỳ sự chiếm hữu hay tuyên bố nào."
+                      },
+                      {
+                          "id":  "qz_d7_12",
+                          "day":  7,
+                          "q":  "Trong quy trình ba bước xác định biên giới quốc gia trên bộ, nhận định nào sau đây phản ánh ĐÚNG bản chất pháp lý của từng giai đoạn?",
+                          "opts":  [
+                                       "Về khía cạnh pháp lý, đường biên giới quốc gia thực chất được tạo ra từ giai đoạn hoạch định thông qua điều ước quốc tế.",
+                                       "Giai đoạn phân giới thực địa là bước đặt các cột mốc quốc giới để tạo lập hiệu lực pháp lý cho đường biên giới quốc gia.",
+                                       "Nguyên tắc Uti Possidetis đòi hỏi các quốc gia mới giành độc lập phải xóa bỏ toàn bộ địa giới hành chính thời kỳ thuộc địa.",
+                                       "Giai đoạn cắm mốc bắt buộc phải hoàn tất phân giới trên toàn tuyến trước rồi mới được phép tiến hành đặt từng cột mốc."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 55, giai đoạn hoạch định lập ĐƯQT xác định phương hướng, vị trí đường biên giới và về pháp lý đường biên giới thực chất tạo ra từ bước này. Phân giới là kiểm tra thống nhất bản đồ với thực địa; cắm mốc có thể làm cuốn chiếu hoặc sau toàn tuyến; Uti Possidetis chuyển địa giới hành chính thời thuộc địa thành biên giới quốc tế."
+                      },
+                      {
+                          "id":  "qz_d7_13",
+                          "day":  7,
+                          "q":  "Khi so sánh cách xác định biên giới quốc gia trên bộ và biên giới quốc gia trên biển, điểm khác biệt đúng theo pháp luật quốc tế là gì?",
+                          "opts":  [
+                                       "Biên giới trên bộ cần thỏa thuận giữa các quốc gia, còn biên giới trên biển không bao giờ cần đàm phán ngay cả khi chồng lấn.",
+                                       "Biên giới trên bộ được thể hiện bằng hệ thống cột mốc thực địa, còn biên giới trên biển thể hiện bằng tọa độ trên bản đồ.",
+                                       "Biên giới trên bộ chỉ giới hạn vùng đất liền, còn biên giới trên biển không dùng để xác định giới hạn vùng trời quốc gia.",
+                                       "Biên giới trên bộ gắn với chủ quyền hoàn toàn và đầy đủ, còn biên giới trên biển gắn với chủ quyền hoàn toàn và tuyệt đối."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 56, biên giới trên bộ phân định vùng đất chủ quyền tuyệt đối thông qua điều ước và hệ thống cột mốc thực địa; biên giới trên biển là ranh giới ngoài lãnh hải (chủ quyền đầy đủ), được công bố bằng bản kê tọa độ địa lý trên bản đồ (hoặc thỏa thuận khi chồng lấn) và không cắm mốc thực địa."
+                      },
+                      {
+                          "id":  "qz_d7_14",
+                          "day":  7,
+                          "q":  "Quốc gia ven biển A chuyển từ đường cơ sở thông thường sang vạch đường cơ sở thẳng, làm một vùng biển trước đây là lãnh hải bị gộp vào bên trong đường cơ sở mới. Quy chế vùng nước mới gộp này ra sao?",
+                          "opts":  [
+                                       "Trở thành nội thủy tuyệt đối, tàu thuyền nước ngoài từ nay buộc phải xin phép trước mới được phép đi qua vùng nước đó.",
+                                       "Vẫn giữ nguyên tên gọi là vùng lãnh hải và không chịu bất kỳ sự thay đổi nào về ranh giới nội thủy của quốc gia A.",
+                                       "Chuyển thành vùng nội thủy nhưng tàu thuyền nước ngoài vẫn được bảo đảm giữ nguyên quyền đi qua không gây hại tại vùng này.",
+                                       "Chỉ giữ quyền đi qua không gây hại cho tàu dân sự nếu đường cơ sở thẳng kéo qua bãi cạn nửa nổi nửa chìm không có đèn biển."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 57 (và Câu 48), khi sử dụng phương pháp đường cơ sở thẳng dẫn đến sáp nhập những vùng biển trước kia là bộ phận của lãnh hải vào nội thủy thì quyền đi qua không gây hại dành cho tàu thuyền nước ngoài vẫn được giữ nguyên tại vùng nước đó. Đường cơ sở thẳng cũng không được xuất phát từ bãi cạn lúc nổi lúc chìm thiếu đèn biển."
+                      },
+                      {
+                          "id":  "qz_d7_15",
+                          "day":  7,
+                          "q":  "Phương pháp xác định đường cơ sở thông thường theo Điều 5 UNCLOS 1982 có đặc điểm và hạn chế nổi bật nào?",
+                          "opts":  [
+                                       "Cho phép nối các điểm nhô ra nhất của chuỗi đảo ven bờ nên mở rộng tối đa diện tích nội thủy của quốc gia ven biển.",
+                                       "Áp dụng hiệu quả nhất tại những bờ biển bị khoét sâu khúc khuỷu, có đồng bằng châu thổ bất thường và nhiều đảo sát bờ.",
+                                       "Bảo đảm tính chính xác tuyệt đối về mặt kỹ thuật vì các điểm tọa độ ngấn nước thủy triều do Liên Hợp Quốc tự đo đạc.",
+                                       "Phản ánh sát địa hình bờ biển bằng phẳng, hạn chế mở rộng biển thái quá nhưng khó áp dụng ở bờ biển khúc khuỷu, nhiều đảo."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 58, đường cơ sở thông thường là ngấn nước thủy triều xuống thấp nhất dọc bờ biển trên hải đồ tỷ lệ lớn. Ưu điểm là phản ánh tương đối chính xác địa hình bờ biển và hạn chế mở rộng thái quá các vùng biển; hạn chế là khó áp dụng ở bờ biển khúc khuỷu, nhiều đảo và độ chính xác phụ thuộc việc tự công bố của quốc gia ven biển."
+                      },
+                      {
+                          "id":  "qz_d7_16",
+                          "day":  7,
+                          "q":  "Theo phương thức chiếm cứ hữu hiệu trong luật quốc tế, vì sao việc Việt Nam liên tục đưa ra tuyên bố ngoại giao phản đối hành vi xâm phạm Hoàng Sa và Trường Sa có ý nghĩa pháp lý quan trọng?",
+                          "opts":  [
+                                       "Ngăn chặn hành vi chiếm đóng trái phép tạo danh nghĩa hợp pháp vì theo thông lệ, sự im lặng đồng nghĩa không phản đối.",
+                                       "Thay thế hoàn toàn nghĩa vụ quản lý thực tế và xác lập phương thức chuyển nhượng lãnh thổ hòa bình giữa hai quốc gia.",
+                                       "Biến vùng biển quanh hai quần đảo thành vùng lãnh thổ quốc tế không thuộc quyền tài phán của bất kỳ quốc gia ven biển nào.",
+                                       "Hợp pháp hóa việc sử dụng vũ lực để thu hồi lãnh thổ nhằm thay thế nguyên tắc toàn vẹn lãnh thổ trong luật quốc tế."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 59, chiếm cứ hữu hiệu đòi hỏi chiếm cứ hợp pháp, thực sự trên lãnh thổ vô chủ hoặc bị bỏ rơi, liên tục và hòa bình không tranh chấp; theo thông lệ quốc tế, thái độ im lặng đồng nghĩa không phản đối nên phản đối liên tục của Việt Nam ngăn nước khác thụ đắc hợp pháp (ngoài ra dùng vũ lực năm 1974, 1988 hoàn toàn bất hợp pháp)."
+                      },
+                      {
+                          "id":  "qz_d8_01",
+                          "day":  8,
+                          "q":  "Theo Điều 3 Công ước Viên năm 1961 và Luật Cơ quan đại diện Việt Nam ở nước ngoài năm 2009, chức năng nào sau đây KHÔNG thuộc phạm vi hoạt động hợp pháp của cơ quan đại diện ngoại giao?",
+                          "opts":  [
+                                       "Đại diện cho nước cử đi, đàm phán với chính phủ nước tiếp nhận và bảo vệ lợi ích của công dân nước mình.",
+                                       "Thu thập thông tin về tình hình nước sở tại bằng mọi biện pháp tình báo bí mật bất chấp pháp luật nước tiếp nhận.",
+                                       "Thực hiện đồng thời một số chức năng lãnh sự bên cạnh các chức năng đại diện ngoại giao chính tại nước sở tại.",
+                                       "Thúc đẩy và phát triển quan hệ hữu nghị hợp tác về kinh tế, văn hóa, khoa học giữa nước cử và nước tiếp nhận."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 60, cơ quan đại diện ngoại giao chỉ được tìm hiểu thông tin về tình hình phát triển của nước sở tại bằng những phương thức hợp pháp để báo cáo về nước, đồng thời có thể thực hiện cả chức năng lãnh sự bên cạnh các chức năng đại diện, bảo vệ quyền lợi, đàm phán và thúc đẩy hợp tác."
+                      },
+                      {
+                          "id":  "qz_d8_02",
+                          "day":  8,
+                          "q":  "Một Tổng lãnh sự quán đóng tại thành phố trực thuộc trung ương của nước tiếp nhận cần làm việc trực tiếp với Bộ Ngoại giao nước tiếp nhận về vấn đề chính sách trung ương. Thủ tục đúng là gì?",
+                          "opts":  [
+                                       "Tổng lãnh sự quán được quyền gửi công hàm làm việc trực tiếp với chính quyền trung ương mà không cần bước trung gian.",
+                                       "Tổng lãnh sự quán hoàn toàn bị cấm liên hệ với chính quyền trung ương ngay cả khi được nước tiếp nhận chấp thuận.",
+                                       "Phải thông qua cơ quan đại diện ngoại giao của nước mình tại nước tiếp nhận và phải có sự đồng ý của nước tiếp nhận.",
+                                       "Chỉ cần xin phép chính quyền địa phương trong khu vực lãnh sự là đủ điều kiện làm việc trực tiếp với cơ quan trung ương."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 61, cơ quan lãnh sự chỉ quan hệ trực tiếp với chính quyền địa phương trong khu vực lãnh sự. Khi cần quan hệ với chính quyền trung ương hoặc địa phương khác của nước nhận đại diện, cơ quan lãnh sự phải thông qua cơ quan đại diện ngoại giao nước mình và có sự đồng ý của nước nhận đại diện."
+                      },
+                      {
+                          "id":  "qz_d8_03",
+                          "day":  8,
+                          "q":  "Đại sứ quán nước A tại nước B mua một lô hàng hóa tiêu dùng tại siêu thị nước B có tính thuế giá trị gia tăng (VAT) trong giá bán. Quyền miễn thuế của Đại sứ quán áp dụng như thế nào?",
+                          "opts":  [
+                                       "Được miễn hoàn toàn thuế giá trị gia tăng ngay tại quầy vì trụ sở và mọi giao dịch của cơ quan ngoại giao đều miễn thuế.",
+                                       "Không được miễn thuế đối với trụ sở cơ quan đại diện nhưng được miễn toàn bộ các loại thuế gián thu khi mua sắm hàng hóa.",
+                                       "Chỉ phải nộp phí đối với các dịch vụ công ích cụ thể còn mọi loại thuế trực thu và gián thu đều được miễn trừ tuyệt đối.",
+                                       "Không được miễn trừ loại thuế gián thu cộng sẵn vào giá thành hàng hóa dịch vụ như VAT hay thuế tiêu thụ đặc biệt."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 62, cơ quan đại diện ngoại giao được miễn các loại thuế và lệ phí đối với trụ sở của mình, trừ các loại thuế gián thu (cộng luôn vào giá thành hàng hóa, dịch vụ như thuế giá trị gia tăng, thuế tiêu thụ đặc biệt vì rất khó xác định giá trị miễn giảm) và các khoản thu về dịch vụ cụ thể."
+                      },
+                      {
+                          "id":  "qz_d8_04",
+                          "day":  8,
+                          "q":  "Nhận định nào sau đây phản ánh ĐÚNG nội dung quyền bất khả xâm phạm dành cho cơ quan đại diện ngoại giao theo Công ước Viên năm 1961?",
+                          "opts":  [
+                                       "Hồ sơ lưu trữ, tài liệu được bảo vệ bất khả xâm phạm bất kể địa điểm, thời gian và phương tiện đi lại không thể bị tịch thu.",
+                                       "Lực lượng an ninh nước tiếp nhận có thể tự động vào trụ sở Đại sứ quán nếu nghi ngờ có người vi phạm pháp luật trốn bên trong.",
+                                       "Túi ngoại giao có thể được chứa cả hàng hóa thương mại cá nhân miễn là có dán tem niêm phong của cơ quan đại diện ngoại giao.",
+                                       "Cơ quan đại diện ngoại giao không được sử dụng điện tín bằng mật mã hoặc số liệu nếu chưa báo trước nội dung cho nước sở tại."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 62, trụ sở, đồ đạc, tài sản và phương tiện đi lại của cơ quan đại diện ngoại giao không thể bị lục soát, tịch thu, xử lý; chính quyền nước sở tại không được vào trụ sở nếu thiếu sự đồng ý của người đứng đầu; hồ sơ tài liệu bất khả xâm phạm mọi nơi mọi lúc; túi ngoại giao chỉ chứa tài liệu và đồ dùng chính thức."
+                      },
+                      {
+                          "id":  "qz_d8_05",
+                          "day":  8,
+                          "q":  "Khi thực hiện quyền ưu đãi và miễn trừ của cơ quan lãnh sự theo Công ước Viên năm 1963, quy định nào sau đây là CHÍNH XÁC?",
+                          "opts":  [
+                                       "Cơ quan lãnh sự được tự do lắp đặt và vận hành máy vô tuyến điện phát tín hiệu mà không cần sự đồng ý của nước tiếp nhận.",
+                                       "Khi xảy ra hỏa hoạn hoặc thiên tai cần bảo vệ gấp rút, nước tiếp nhận được giả định người đứng đầu lãnh sự đã đồng ý cho vào.",
+                                       "Miễn mọi loại thuế đối với trụ sở cơ quan lãnh sự bao gồm cả các khoản tiền phải trả cho những công việc phục vụ cụ thể.",
+                                       "Thành viên cơ quan lãnh sự được tự do đi lại trên toàn lãnh thổ nước tiếp nhận kể cả các khu vực cấm vì an ninh quốc phòng."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 63, trụ sở lãnh sự có ngoại lệ hỏa hoạn hoặc thiên tai cần biện pháp bảo vệ gấp rút thì được giả định người đứng đầu đã đồng ý. Cơ quan lãnh sự chỉ được đặt và dùng máy vô tuyến điện phát tín hiệu khi nước tiếp nhận đồng ý, phải trả phí dịch vụ cụ thể và tôn trọng khu vực cấm an ninh quốc phòng."
+                      },
+                      {
+                          "id":  "qz_d8_06",
+                          "day":  8,
+                          "q":  "Một viên chức ngoại giao nước X công tác tại nước Y mua một căn hộ thuộc sở hữu riêng tại thủ đô nước Y rồi phát sinh tranh chấp quyền sở hữu với người bán. Quyền miễn trừ tư pháp của viên chức này ra sao?",
+                          "opts":  [
+                                       "Được hưởng quyền miễn trừ xét xử dân sự tuyệt đối như miễn trừ hình sự nên tòa án nước Y không có quyền thụ lý vụ kiện.",
+                                       "Chỉ có thể bị khởi kiện nếu chính phủ nước X ra văn bản từ bỏ quyền miễn trừ dân sự cho viên chức ngoại giao đó.",
+                                       "Không được hưởng miễn trừ dân sự vì đây là vụ kiện về bất động sản thuộc sở hữu riêng của cá nhân trên lãnh thổ nước sở tại.",
+                                       "Chỉ bị nước Y yêu cầu nước X triệu hồi về nước chứ không phải chịu thẩm quyền xét xử dân sự của tòa án nước Y."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 64, viên chức ngoại giao được miễn trừ dân sự trừ 3 trường hợp: kiện về bất động sản thuộc sở hữu riêng của viên chức trên lãnh thổ nước sở tại; kiện thừa kế với tư cách cá nhân; và kiện về nghề tự do hoặc hoạt động thương mại ngoài chức năng chính tại nước tiếp nhận."
+                      },
+                      {
+                          "id":  "qz_d8_07",
+                          "day":  8,
+                          "q":  "Cơ quan hải quan nước sở tại có cơ sở khẳng định vali hành lý cá nhân của một viên chức ngoại giao chứa đồ vật thuộc danh mục cấm nhập khẩu. Việc xử lý nào phù hợp với quy định?",
+                          "opts":  [
+                                       "Tuyệt đối không được kiểm tra vali cá nhân trong mọi tình huống vì hành lý cá nhân đồng nhất với túi thư tín ngoại giao.",
+                                       "Được quyền giữ lại vali cá nhân đó và tự ý mở kiểm tra kín tại phòng hải quan mà không cần thông báo cho viên chức ngoại giao.",
+                                       "Chỉ được kiểm tra hành lý nếu viên chức ngoại giao đó đồng thời mang quốc tịch của chính quốc gia sở tại.",
+                                       "Được tiến hành khám xét hành lý đó nhưng chỉ được thực hiện trước sự chứng kiến của viên chức ngoại giao hoặc người được ủy quyền."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 64, hành lý cá nhân của viên chức ngoại giao được miễn kiểm tra hải quan trừ khi có cơ sở khẳng định chứa đồ không dùng cho công việc cơ quan, nhu cầu cá nhân hoặc hàng cấm xuất nhập khẩu; khi đó chỉ được khám xét trước sự chứng kiến của viên chức ngoại giao hoặc người được họ ủy quyền."
+                      },
+                      {
+                          "id":  "qz_d8_08",
+                          "day":  8,
+                          "q":  "Viên chức lãnh sự nước P công tác tại nước Q bị cơ quan tư pháp nước Q triệu tập ra tòa làm nhân chứng trong một vụ án dân sự địa phương. Quyền và nghĩa vụ của viên chức này là gì?",
+                          "opts":  [
+                                       "Có nghĩa vụ đến tòa làm nhân chứng, nhưng được từ chối khai về vấn đề liên quan chức năng lãnh sự, tài liệu lãnh sự hoặc luật nước P.",
+                                       "Được quyền khước từ hoàn toàn việc đến tòa làm nhân chứng trong mọi vụ án tương tự như quyền của viên chức ngoại giao.",
+                                       "Bắt buộc phải khai báo đầy đủ toàn bộ thông tin liên quan đến hồ sơ lưu trữ lãnh sự quán nếu tòa án nước Q yêu cầu.",
+                                       "Có thể bị cơ quan hành chính địa phương ra lệnh tạm giam ngay lập tức dù vụ việc không thuộc trường hợp phạm tội nghiêm trọng."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 65, viên chức lãnh sự có nghĩa vụ đến tòa khi có giấy gọi và làm nhân chứng khi được triệu tập, nhưng có quyền từ chối đưa ra lời khai về vấn đề liên quan đến chức năng lãnh sự, tài liệu của lãnh sự quán hoặc giải thích pháp luật nước mình; đồng thời chỉ bị bắt giữ chờ xét xử khi phạm tội nghiêm trọng theo quyết định tư pháp."
+                      },
+                      {
+                          "id":  "qz_d8_09",
+                          "day":  8,
+                          "q":  "Viên chức lãnh sự nước A khi tự lái xe ô tô cá nhân trên đường phố nước tiếp nhận B đã gây tai nạn giao thông làm hư hỏng tài sản của công dân nước B. Trách nhiệm tư pháp được xác định thế nào?",
+                          "opts":  [
+                                       "Được miễn trừ hoàn toàn khỏi vụ kiện dân sự của bên thứ ba vì đang cư trú thực hiện nhiệm vụ lãnh sự tại nước B.",
+                                       "Không được hưởng quyền miễn trừ xét xử dân sự đối với vụ kiện của bên thứ ba đòi bồi thường thiệt hại do tai nạn xe cộ tại nước B.",
+                                       "Chỉ phải chịu xét xử dân sự tại tòa án nước B nếu trước đó có ký hợp đồng không ghi rõ danh nghĩa đại diện cho nước cử.",
+                                       "Được miễn trừ mọi trách nhiệm xét xử dân sự và hành chính tại nước B nhưng có thể bị yêu cầu triệu hồi về nước A."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 65, viên chức và nhân viên lãnh sự chỉ được miễn trừ xét xử về hành vi thi hành chức năng lãnh sự và vẫn chịu vụ kiện dân sự trong 2 ngoại lệ cụ thể: kiện từ hợp đồng không ký rõ hoặc hàm ý danh nghĩa người được ủy quyền của nước cử, và kiện do bên thứ ba tiến hành về thiệt hại do tai nạn xe cộ, tàu thủy hoặc tàu bay tại nước tiếp nhận."
+                      },
+                      {
+                          "id":  "qz_d8_10",
+                          "day":  8,
+                          "q":  "Nhận định nào sau đây nêu đúng sự khác biệt giữa cơ quan đại diện ngoại giao và cơ quan lãnh sự về tổ chức và tính chất hoạt động?",
+                          "opts":  [
+                                       "Một quốc gia có thể lập nhiều Đại sứ quán tại nhiều tỉnh thành của nước sở tại, còn Lãnh sự quán chỉ lập một cơ quan ở thủ đô.",
+                                       "Hoạt động của cơ quan đại diện ngoại giao thiên về hành chính sự vụ, còn cơ quan lãnh sự chuyên trách quyết sách chính trị.",
+                                       "Mỗi nước chỉ lập một cơ quan đại diện ngoại giao phụ trách toàn lãnh thổ, còn có thể lập nhiều cơ quan lãnh sự theo khu vực.",
+                                       "Cơ quan lãnh sự thực hiện chức năng bao trùm mọi lĩnh vực hợp tác song phương, còn cơ quan ngoại giao chỉ làm hộ tịch và thị thực."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 66, mỗi quốc gia chỉ thiết lập một cơ quan đại diện ngoại giao (thường đặt tại thủ đô) phụ trách toàn lãnh thổ với hoạt động mang tính chính trị - pháp lý bao trùm mọi lĩnh vực; còn có thể thiết lập nhiều cơ quan lãnh sự tại các tỉnh thành phát triển kinh tế, hoạt động mang tính hành chính - pháp lý trong từng khu vực lãnh sự."
+                      },
+                      {
+                          "id":  "qz_d8_11",
+                          "day":  8,
+                          "q":  "Khi hai quốc gia xảy ra bất đồng và cắt đứt quan hệ ngoại giao nhưng nước cử chưa kịp chuyển giao lại trụ sở, tài sản cũ của Đại sứ quán, nước sở tại được xử lý như thế nào?",
+                          "opts":  [
+                                       "Được quyền quốc hữu hóa ngay trụ sở và tài sản đó nếu việc cắt đứt quan hệ ngoại giao kéo dài quá sáu tháng.",
+                                       "Có quyền trưng mua, trưng dụng toàn bộ tài sản của Đại sứ quán vì lý do công ích miễn là đền bù một khoản hợp lý.",
+                                       "Được quyền tịch thu tài sản và mở xem toàn bộ hồ sơ lưu trữ để phục vụ công tác bảo đảm an ninh quốc gia sở tại.",
+                                       "Không được quốc hữu hóa hay xâm phạm tài sản, đồng thời có trách nhiệm bảo mật hồ sơ tài liệu đến khi khôi phục quan hệ."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Theo Câu 67, tài sản cơ quan đại diện ngoại giao bất khả xâm phạm tuyệt đối, không bị tịch thu hay quốc hữu hóa ngay cả khi cắt đứt quan hệ ngoại giao (như ví dụ số nhà 300 Kim Mã) và nước sở tại phải bảo mật hồ sơ để trao trả khi lập lại quan hệ. Ngược lại, tài sản cơ quan lãnh sự có thể bị trưng mua, trưng dụng vì công ích có đền bù hợp lý."
+                      },
+                      {
+                          "id":  "qz_d8_12",
+                          "day":  8,
+                          "q":  "Khi kiểm tra an ninh hàng không phát hiện qua máy soi chiếu rằng bên trong túi bưu chính có dấu hiệu chứa vật phẩm nghi ngờ là hàng cấm, hải quan nước sở tại được xử lý khác nhau thế nào?",
+                          "opts":  [
+                                       "Không được mở hay giữ túi ngoại giao mà chỉ cho đi qua hoặc trả lại kèm lý do; còn túi lãnh sự có quyền yêu cầu mở trước mặt họ.",
+                                       "Có quyền bắt buộc mở cả túi ngoại giao lẫn túi lãnh sự để kiểm tra trực tiếp nếu có sự chứng kiến của nhân viên an ninh sân bay.",
+                                       "Được giữ lại túi ngoại giao vô thời hạn để điều tra, còn túi lãnh sự phải cho đi qua ngay vì được bảo vệ tuyệt đối hơn.",
+                                       "Chỉ được quyền yêu cầu mở túi ngoại giao trước mặt đại diện Đại sứ quán, còn túi lãnh sự chỉ được phép gửi trả lại nguyên niêm phong."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Câu 67, túi ngoại giao bất khả xâm phạm tuyệt đối, dù soi chụp phát hiện hàng cấm cũng không được giữ lại hay mở kiểm tra mà chỉ cho đi qua hoặc gửi trả lại kèm lý do. Với túi lãnh sự, nếu nhà chức trách có lý do chính đáng tin rằng túi chứa đồ ngoài thư từ, tài liệu chính thức thì có quyền yêu cầu mở túi trước mặt họ."
+                      },
+                      {
+                          "id":  "qz_d8_13",
+                          "day":  8,
+                          "q":  "Cảnh sát giao thông nước sở tại phát hiện hai người lái xe vi phạm giao thông: một là viên chức ngoại giao và một là viên chức lãnh sự đang đi việc riêng ngoài công vụ. Việc xử phạt hành chính áp dụng ra sao?",
+                          "opts":  [
+                                       "Cả viên chức ngoại giao và viên chức lãnh sự đều được miễn trừ xử phạt hành chính tuyệt đối do mang thân phận đại diện nhà nước.",
+                                       "Viên chức ngoại giao được miễn trừ xử phạt hành chính tuyệt đối, còn viên chức lãnh sự không được miễn trừ do không thi hành công vụ.",
+                                       "Cả hai đều bị xử phạt hành chính như công dân bình thường vì quy định miễn trừ chỉ áp dụng đối với hành vi phạm tội hình sự.",
+                                       "Viên chức lãnh sự được miễn trừ nhờ quyền công vụ mở rộng, còn viên chức ngoại giao chỉ được miễn trừ nếu xe có treo quốc kỳ."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Theo Câu 68, viên chức ngoại giao được miễn trừ xét xử hình sự và xử phạt hành chính tuyệt đối (ví dụ vi phạm giao thông cũng không bị phạt), trong khi viên chức lãnh sự chỉ được miễn trừ hình sự và hành chính khi đang thi hành công vụ (trừ phạm tội nghiêm trọng)."
+                      },
+                      {
+                          "id":  "qz_d8_14",
+                          "day":  8,
+                          "q":  "Điểm khác biệt nào sau đây giữa người đứng đầu hoặc viên chức ngoại giao với người đứng đầu hoặc viên chức lãnh sự là CHÍNH XÁC theo tài liệu?",
+                          "opts":  [
+                                       "Viên chức lãnh sự có quyền bất khả xâm phạm thân thể tuyệt đối như viên chức ngoại giao nhưng không được miễn thuế thu nhập.",
+                                       "Viên chức lãnh sự được hưởng quyền bất khả xâm phạm về nhà ở tương tự trụ sở, còn viên chức ngoại giao không có quyền này.",
+                                       "Nhà ở người đứng đầu cơ quan ngoại giao bất khả xâm phạm như trụ sở, còn viên chức lãnh sự không được miễn trừ về nhà ở.",
+                                       "Phương tiện đi lại của người đứng đầu cơ quan lãnh sự được treo quốc kỳ suốt ngày đêm cả khi đi việc riêng tư ngoài công vụ."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo Câu 68 (và Câu 67), quyền bất khả xâm phạm về nhà ở tương tự trụ sở chỉ áp dụng với người đứng đầu cơ quan đại diện ngoại giao (viên chức ngoại giao được bảo vệ nơi ở theo quy chế ngoại giao), còn viên chức lãnh sự không được hưởng quyền miễn trừ này; phương tiện người đứng đầu cơ quan lãnh sự chỉ được treo quốc kỳ khi thi hành công vụ."
+                      },
+                      {
+                          "id":  "qz_d9_01",
+                          "day":  9,
+                          "q":  "Một tổ chức kinh tế liên chính phủ như WTO chấp nhận Hồng Kông và Ma Cao tham gia làm thành viên bên cạnh các quốc gia có chủ quyền. Nhận định nào phản ánh chính xác nhất về đặc điểm thành viên và quyền năng của tổ chức quốc tế liên chính phủ?",
+                          "opts":  [
+                                       "Quy chế thành viên rộng mở chứng tỏ tổ chức liên chính phủ có quyền năng đồng nhất và ngang bằng với các tổ chức phi chính phủ quốc tế.",
+                                       "Việc chấp nhận một số vùng lãnh thổ kinh tế đặc biệt đồng nghĩa quyền năng của tổ chức liên chính phủ không còn bị giới hạn bởi điều ước thành lập.",
+                                       "Thành viên tổ chức liên chính phủ chủ yếu là quốc gia độc lập có chủ quyền, còn quyền năng chủ thể mang tính phái sinh, hạn chế và khác nhau giữa các tổ chức.",
+                                       "Quyền năng chủ thể của tổ chức liên chính phủ hợp nhất trực tiếp từ quyền năng của các quốc gia thành viên chứ không tồn tại độc lập với thành viên."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Thành viên IGO chủ yếu là quốc gia độc lập (ngoại lệ một số tổ chức kinh tế như WTO nhận Hồng Kông, Ma Cao), quyền năng độc lập với thành viên, mang tính phái sinh và hạn chế (Câu 69)."
+                      },
+                      {
+                          "id":  "qz_d9_02",
+                          "day":  9,
+                          "q":  "Khi so sánh quyền năng chủ thể Luật Quốc tế giữa quốc gia và tổ chức quốc tế liên chính phủ, điểm khác biệt cốt lõi nhất về nguồn gốc và phạm vi quyền năng thể hiện ở nội dung nào?",
+                          "opts":  [
+                                       "Quốc gia chỉ có quyền năng trong lĩnh vực đối ngoại, còn tổ chức liên chính phủ có quyền năng toàn diện trong mọi quan hệ quốc tế.",
+                                       "Quốc gia mang quyền năng gốc và đầy đủ từ chủ quyền tự thân, còn tổ chức liên chính phủ chỉ có quyền năng phái sinh, hạn chế trong phạm vi điều lệ.",
+                                       "Cả hai chủ thể đều sở hữu quyền năng gốc, nhưng quyền năng của quốc gia bị giới hạn bởi Hiến chương còn quyền năng tổ chức thì không bị giới hạn.",
+                                       "Tổ chức liên chính phủ tự tạo lập quyền năng chủ thể bằng nghị quyết nội bộ mà không phụ thuộc vào sự trao quyền trong điều lệ của thành viên."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Quốc gia là chủ thể duy nhất có quyền năng gốc và đầy đủ nhờ chủ quyền, còn quyền năng của IGO mang tính phái sinh và hạn chế do điều lệ quy định (Câu 70)."
+                      },
+                      {
+                          "id":  "qz_d9_03",
+                          "day":  9,
+                          "q":  "Trong hoạt động hợp tác quốc tế đấu tranh phòng chống tội phạm, một hội nghị quốc tế thông qua bản tuyên bố khuyến nghị các biện pháp phòng ngừa tội phạm mới. Giá trị pháp lý của văn kiện này được xác định như thế nào?",
+                          "opts":  [
+                                       "Tự động trở thành điều ước quốc tế đa phương có hiệu lực bắt buộc đối với mọi quốc gia tham dự hội nghị bỏ phiếu tán thành.",
+                                       "Trở thành tập quán quốc tế bắt buộc áp dụng thay thế pháp luật hình sự quốc gia ngay sau khi được tổ chức quốc tế công bố.",
+                                       "Hoàn toàn không có bất kỳ giá trị sử dụng nào trong quan hệ hợp tác tư pháp hình sự vì thiếu chế tài xử phạt kèm theo.",
+                                       "Không mang giá trị pháp lý ràng buộc nhưng đóng vai trò là nguồn tham khảo bổ trợ quan trọng bên cạnh điều ước, tập quán và luật quốc gia."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Các nghị quyết, tuyên bố khuyến nghị thông qua tại tổ chức hoặc hội nghị quốc tế không ràng buộc pháp lý nhưng là nguồn tham khảo có giá trị bổ trợ (Câu 71)."
+                      },
+                      {
+                          "id":  "qz_d9_04",
+                          "day":  9,
+                          "q":  "Hai quốc gia ký hiệp định dẫn độ trong đó vừa liệt kê danh sách các tội phạm cụ thể cần chuyển giao, vừa đặt ngưỡng mức hình phạt tù tối thiểu từ một năm trở lên cho các tội danh khác. Cách thức này thuộc đặc điểm nào của dẫn độ?",
+                          "opts":  [
+                                       "Phương thức hỗn hợp kết hợp giữa thỏa thuận danh mục tội phạm cụ thể với căn cứ tính chất nghiêm trọng và khung hình phạt.",
+                                       "Phương thức dẫn độ đơn phương dựa hoàn toàn vào luật quốc gia nơi người phạm tội bị bắt giữ mà không cần điều ước quốc tế.",
+                                       "Phương thức chuyển giao người bị kết án nhằm mục đích nhân đạo dựa trên mức hình phạt còn lại của bản án đã tuyên.",
+                                       "Phương thức tương trợ tư pháp hình sự về thu thập chứng cứ và thẩm vấn bị can trước khi mở phiên tòa xét xử sơ thẩm."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Dẫn độ có ba phương thức xác định tội phạm: thỏa thuận danh mục cụ thể, căn cứ tính chất nghiêm trọng và khung hình phạt, hoặc phương thức hỗn hợp kết hợp cả hai (Câu 72)."
+                      },
+                      {
+                          "id":  "qz_d9_05",
+                          "day":  9,
+                          "q":  "Quốc gia X yêu cầu Quốc gia Y dẫn độ cá nhân K về hành vi có khung hình phạt tối đa 6 tháng tù. Luật Quốc gia Y quy định hành vi này là tội phạm dưới tên gọi khác nhưng chỉ dẫn độ nếu mức phạt từ 1 năm tù trở lên, dù hai nước đã có điều ước dẫn độ. Theo nguyên tắc định danh kép, hướng xử lý đúng là gì?",
+                          "opts":  [
+                                       "Quốc gia Y buộc phải dẫn độ vì hai nước đã ký hiệp định song phương và hành vi của K đều cấu thành tội phạm theo luật hai nước.",
+                                       "Quốc gia Y từ chối dẫn độ chỉ vì tên gọi tội danh giữa luật hai nước không trùng khớp hoàn toàn về mặt thuật ngữ pháp lý.",
+                                       "Quốc gia Y có quyền từ chối dẫn độ vì dù khác tên gọi vẫn chấp nhận nhưng mức án không đạt ngưỡng tối thiểu; đây là nguyên tắc quan trọng nhất kể cả khi có điều ước.",
+                                       "Quốc gia Y phải dẫn độ tạm thời để Quốc gia X điều tra bổ sung chứng cứ nâng khung hình phạt lên trên một năm tù rồi mới xét xử."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Theo nguyên tắc định danh kép (quan trọng nhất, thiếu thì không dẫn độ dù có điều ước), luật hai nước có thể định danh khác nhau nhưng bắt buộc đạt mức án trừng phạt quy định (Câu 73)."
+                      },
+                      {
+                          "id":  "qz_d9_06",
+                          "day":  9,
+                          "q":  "Công dân A của Quốc gia M bị cáo buộc phạm tội ác chiến tranh tại Quốc gia N rồi bỏ trốn về Quốc gia M. Khi Quốc gia N yêu cầu dẫn độ, Quốc gia M viện dẫn nguyên tắc không dẫn độ công dân để từ chối cả chuyển giao lẫn xét xử. Lập luận của Quốc gia M đúng hay sai?",
+                          "opts":  [
+                                       "Sai hoàn toàn, vì đối với tội ác quốc tế như tội ác chiến tranh thì cá nhân phải bị dẫn độ bất kể có là công dân nước được yêu cầu; ngay cả tội thông thường nếu không dẫn độ cũng phải chuyển giao xét xử trong nước.",
+                                       "Đúng hoàn toàn, vì nguyên tắc không dẫn độ công dân là tuyệt đối không có ngoại lệ và chỉ những nước như Áo, Anh, Ấn Độ mới phải giao nộp công dân mình.",
+                                       "Đúng một phần, vì Quốc gia M không bắt buộc dẫn độ công dân phạm tội ác quốc tế nhưng có nghĩa vụ dẫn độ nếu A mang đồng thời quốc tịch của nước thứ ba.",
+                                       "Sai vì mọi quốc gia trên thế giới đều có nghĩa vụ bắt buộc dẫn độ công dân nước mình cho quốc gia nơi tội phạm xảy ra mà không có ngoại lệ nào."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Không dẫn độ công dân có nghĩa vụ đi kèm là chuyển giao cơ quan trong nước xét xử và thông báo; riêng cá nhân phạm tội ác quốc tế là ngoại lệ bắt buộc phải dẫn độ (Câu 73)."
+                      },
+                      {
+                          "id":  "qz_d9_07",
+                          "day":  9,
+                          "q":  "Cá nhân P thực hiện vụ sát hại nguyên thủ của Quốc gia A rồi trốn sang Quốc gia B xin cư trú chính trị. Khi Quốc gia A yêu cầu dẫn độ, nhận định nào sau đây phù hợp với nguyên tắc không dẫn độ tội phạm chính trị?",
+                          "opts":  [
+                                       "Quốc gia B bắt buộc công nhận quyền cư trú chính trị cho P vì động cơ hành động của P nhằm chống lại chính quyền đương nhiệm tại Quốc gia A.",
+                                       "Tính chất chính trị của hành vi do Quốc gia A quyết định đơn phương và buộc Quốc gia B phải tuân theo khi xem xét hồ sơ dẫn độ.",
+                                       "Nếu giữa hai nước chưa ký điều ước quốc tế thì việc dẫn độ trở thành nghĩa vụ pháp lý quốc tế đương nhiên đối với mọi tội phạm chính trị.",
+                                       "P không được hưởng quyền không bị dẫn độ hay cư trú chính trị vì thủ phạm giết hại nguyên thủ quốc gia và tội phạm khủng bố đều là ngoại lệ không được bảo hộ."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Thủ phạm giết hại nguyên thủ, người đứng đầu chính phủ hay lãnh đạo cấp cao không được hưởng quyền không bị dẫn độ; tội phạm khủng bố cũng không được cư trú chính trị (Câu 73)."
+                      },
+                      {
+                          "id":  "qz_d9_08",
+                          "day":  9,
+                          "q":  "Theo thủ tục tương trợ tư pháp về hình sự, khi Quốc gia A gửi văn bản yêu cầu Quốc gia B tiến hành thẩm vấn nhân chứng và chuyển giao vật chứng liên quan vụ án đang thụ lý tại Quốc gia A, hoạt động trợ giúp tại Quốc gia B phải tuân theo quy định nào?",
+                          "opts":  [
+                                       "Áp dụng trực tiếp Bộ luật Tố tụng hình sự của Quốc gia A ngay trên lãnh thổ Quốc gia B để đảm bảo giá trị chứng cứ cho phiên tòa tại Quốc gia A.",
+                                       "Quốc gia B thực hiện hành vi trợ giúp ngay trên lãnh thổ nước mình và phải tuân theo các quy định tố tụng của chính Quốc gia B.",
+                                       "Chỉ áp dụng quy trình tố tụng do Ban thư ký của tổ chức cảnh sát quốc tế ban hành thay cho luật tố tụng của cả hai quốc gia hữu quan.",
+                                       "Bắt buộc chuyển giao nhân chứng về lãnh thổ Quốc gia A để cơ quan điều tra nước yêu cầu trực tiếp thẩm vấn theo quy chế dẫn độ."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Quốc gia được yêu cầu tương trợ tư pháp hình sự xem xét và thực hiện hành vi trợ giúp ngay trên lãnh thổ nước mình theo đúng quy định tố tụng của quốc gia đó (Câu 74)."
+                      },
+                      {
+                          "id":  "qz_d9_09",
+                          "day":  9,
+                          "q":  "Quốc gia X (đã bãi bỏ hình phạt tử hình) nhận yêu cầu dẫn độ bị can K từ Quốc gia Y (vẫn duy trì án tử hình đối với tội danh của K), đồng thời Quốc gia Y không cam kết loại trừ xét xử thêm một tội khác trong quá khứ của K. Phương án nào đúng với các trường hợp không dẫn độ?",
+                          "opts":  [
+                                       "Quốc gia X từ chối dẫn độ vì nguy cơ áp dụng án tử hình nếu không có cam kết loại trừ của Quốc gia Y, cũng như nguyên tắc không được xét xử tội phạm khác ngoài yêu cầu dẫn độ.",
+                                       "Quốc gia X bắt buộc vẫn phải dẫn độ K ngay lập tức vì sự khác biệt về hình phạt tử hình giữa các hệ thống pháp luật không phải lý do từ chối hợp lệ.",
+                                       "Quốc gia X chỉ được từ chối dẫn độ nếu K là công dân nước thứ ba, còn nếu K mang quốc tịch Quốc gia Y thì mặc nhiên phải chấp nhận mọi tội danh truy tố bổ sung.",
+                                       "Quốc gia X chỉ từ chối nếu vụ việc liên quan nghĩa vụ dân sự, còn trường hợp bị đe dọa nhục hình hay đã có bản án cũ vẫn phải dẫn độ bình thường."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Nước được yêu cầu có quyền từ chối dẫn độ nếu người bị dẫn độ bị kết án về tội khác hoặc có khả năng thực tế bị áp dụng án tử hình mà không có bảo đảm không tuyên hay không thi hành (Câu 75)."
+                      },
+                      {
+                          "id":  "qz_d9_10",
+                          "day":  9,
+                          "q":  "Sau khi tiếp nhận lệnh truy nã mã màu từ Interpol đối với một nghi phạm tội phạm công nghệ cao đang lẩn trốn tại Quốc gia Z, quan điểm cho rằng lực lượng Interpol có quyền trực tiếp bắt giữ và dẫn độ nghi phạm sang nước có yêu cầu mắc sai sót ở điểm nào?",
+                          "opts":  [
+                                       "Interpol là tổ chức phi chính phủ thành lập năm 1923 nên chỉ hoạt động trong lĩnh vực dân sự, không liên quan tội phạm công nghệ cao hay khủng bố.",
+                                       "Interpol chỉ có quyền tiến hành bắt giữ nghi phạm tại hiện trường mà không có quyền chia sẻ thông tin truy vết tài sản giữa các quốc gia thành viên.",
+                                       "Interpol chỉ được quyền tự động dẫn độ nghi phạm nếu hành vi phạm tội xảy ra đồng thời trên lãnh thổ của hơn hai quốc gia thành viên.",
+                                       "Interpol chỉ là tổ chức liên chính phủ kết nối phối hợp cảnh sát và truyền gửi thông tin truy tìm tội phạm, hoàn toàn không có thẩm quyền bắt giữ hay dẫn độ."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Interpol (194 quốc gia thành viên) không có thẩm quyền bắt giữ hay dẫn độ tội phạm mà chỉ đóng vai trò trung gian truyền gửi thông tin và phối hợp cơ quan cảnh sát các nước (Câu 75)."
+                      },
+                      {
+                          "id":  "qz_d9_11",
+                          "day":  9,
+                          "q":  "Khi phân biệt tội phạm quốc tế với tội phạm hình sự có tính chất quốc tế, nhận định nào sau đây phản ánh chính xác bản chất trách nhiệm pháp lý phát sinh từ hai loại tội phạm này?",
+                          "opts":  [
+                                       "Mọi tội phạm có tính chất quốc tế như buôn bán ma túy luôn mặc nhiên làm phát sinh trách nhiệm pháp lý quốc tế của quốc gia nơi tội phạm sinh sống.",
+                                       "Tội phạm quốc tế làm phát sinh trách nhiệm kép cho cá nhân và quốc gia, còn tội phạm có tính chất quốc tế chỉ phát sinh trách nhiệm cá nhân trừ khi có quốc gia giúp sức.",
+                                       "Chủ thể của tội phạm quốc tế có thể là bất kỳ cá nhân bình thường nào, còn chủ thể tội phạm có tính chất quốc tế bắt buộc phải là nguyên thủ quốc gia hoặc tướng lĩnh.",
+                                       "Tội phạm có tính chất quốc tế chỉ được xét xử tại tòa án hình sự quốc tế theo luật quốc tế vì đã được ghi nhận trong các điều ước quốc tế."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Tội phạm quốc tế tạo trách nhiệm kép (TNHS quốc tế cá nhân và TNPL quốc tế quốc gia); tội phạm có tính chất quốc tế chỉ phát sinh TNHS cá nhân trừ khi có quốc gia giúp sức như vụ Nicaragua-Mỹ (Câu 76)."
+                      },
+                      {
+                          "id":  "qz_d9_12",
+                          "day":  9,
+                          "q":  "Phạm nhân V mang quốc tịch Quốc gia A đang chấp hành án phạt tù tại Quốc gia B có nguyện vọng về nước thi hành phần án còn lại để phù hợp ngôn ngữ, phong tục và có sự trông nom của gia đình. Cơ chế áp dụng ở đây khác với dẫn độ tội phạm ở điểm cốt lõi nào?",
+                          "opts":  [
+                                       "Dẫn độ phải có sự đồng ý của người phạm tội và vì mục đích nhân đạo, còn chuyển giao người bị kết án chỉ cần sự thỏa thuận giữa hai chính phủ.",
+                                       "Cả dẫn độ và chuyển giao người bị kết án đều không cần ý kiến của người phạm tội và đều do quốc gia đang giữ phạm nhân thực hiện xét xử lại từ đầu.",
+                                       "Chuyển giao người bị kết án xuất phát từ mục đích nhân đạo cho người đã có bản án nên bắt buộc có sự đồng ý của họ, ngược lại dẫn độ không cần ý kiến cá nhân đó.",
+                                       "Chuyển giao người bị kết án chỉ áp dụng cho bốn tội ác quốc tế gồm diệt chủng, chống loài người, tội ác chiến tranh và tội xâm lược mà không áp dụng cho án tù thường."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Chuyển giao người bị kết án vì mục đích nhân đạo nên bắt buộc có sự đồng ý của người có nhu cầu chuyển giao, trong khi dẫn độ không vì mục đích nhân đạo và không cần ý kiến người phạm tội (Câu 76)."
+                      },
+                      {
+                          "id":  "qz_d9_13",
+                          "day":  9,
+                          "q":  "Theo Điều 1 Quy chế Rome về Tòa án Hình sự quốc tế (ICC), quốc gia thành viên Q đã tiến hành điều tra nghiêm túc, đúng pháp luật và có đầy đủ năng lực xét xử một vụ án tội ác chống lại loài người xảy ra trên lãnh thổ mình. Tòa ICC xác định thẩm quyền ra sao?",
+                          "opts":  [
+                                       "Tòa ICC không thụ lý vụ việc vì chỉ có thẩm quyền bổ sung cho tài phán quốc gia, trừ khi quốc gia Q không muốn hoặc không đủ khả năng điều tra truy tố thực sự.",
+                                       "Tòa ICC đương nhiên giành quyền xét xử thay cho tòa án Quốc gia Q vì Tòa hình sự quốc tế có thẩm quyền tối cao và ưu tiên tuyệt đối hơn tài phán quốc gia.",
+                                       "Tòa ICC được thành lập theo Nghị quyết Hội đồng Bảo an giống Tòa Rwanda nên có quyền thu hồi hồ sơ từ tòa án quốc gia ở mọi giai đoạn tố tụng.",
+                                       "Tòa ICC chỉ có thể thụ lý vụ việc nếu Hội đồng Bảo an và Chính phủ nước Q ký thỏa thuận thành lập một tòa án hỗn hợp tương tự Tòa ECCC tại Campuchia."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Theo Điều 1 Quy chế Rome, Tòa ICC chỉ bổ sung cho quyền tài phán hình sự quốc gia và không thụ lý nếu vụ việc đã được quốc gia điều tra, truy tố thực sự (Câu 76)."
+                      },
+                      {
+                          "id":  "qz_d9_14",
+                          "day":  9,
+                          "q":  "Một công dân nước X bị đối tượng mang quốc tịch nước Y thực hiện hành vi phạm tội gây thương tích nghiêm trọng trên lãnh thổ nước Z rồi trốn sang nước W. Nếu Quốc gia X tuyên bố có thẩm quyền xét xử nhằm bảo vệ chính công dân mình bị hại ở nước ngoài, Quốc gia X đang viện dẫn nguyên tắc nào?",
+                          "opts":  [
+                                       "Nguyên tắc quốc tịch chủ động gắn với hệ thống pháp luật dân luật khi xét xử hành vi phạm tội do công dân nước mình gây ra ở nước ngoài.",
+                                       "Nguyên tắc bảo vệ lợi ích quốc gia nhằm ngăn chặn các hành vi xâm hại trực tiếp đến an ninh, độc lập và toàn vẹn lãnh thổ của nhà nước.",
+                                       "Nguyên tắc quốc tịch thụ động cho phép quốc gia có thẩm quyền xét xử hành vi phạm tội xảy ra ở nước ngoài nhưng gây hại trực tiếp đến công dân nước mình.",
+                                       "Nguyên tắc phổ quát cho phép quốc gia nơi nghi phạm hiện diện xét xử các tội ác đặc biệt nghiêm trọng bất kể nơi xảy ra và quốc tịch nạn nhân."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Nguyên tắc quốc tịch thụ động cho phép quốc gia xét xử hành vi phạm tội xảy ra ở nước ngoài gây hại đến công dân nước mình bất kể thủ phạm là ai (Câu 77)."
+                      },
+                      {
+                          "id":  "qz_d10_01",
+                          "day":  10,
+                          "q":  "Một tập đoàn đa quốc gia tại nước A khởi kiện chính quyền nước B về hợp đồng thương mại; đồng thời nước C và nước D bất đồng và đưa ra đòi hỏi trái ngược về giải thích một điều ước phân định biên giới. Căn cứ đặc điểm và phân loại tranh chấp quốc tế, nhận định nào đúng?",
+                          "opts":  [
+                                       "Cả hai vụ việc đều là tranh chấp quốc tế thuộc đối tượng điều chỉnh của Luật Quốc tế và đều thuộc nhóm tranh chấp có tính chất chính trị.",
+                                       "Chỉ bất đồng giữa nước C và nước D là tranh chấp quốc tế mang tính chất pháp lý chủ yếu, còn tranh chấp của tập đoàn nước A không phải tranh chấp giữa các chủ thể Luật Quốc tế.",
+                                       "Tranh chấp giữa nước C và nước D bắt buộc giải quyết chỉ bằng luật quốc gia của bên có chủ quyền lãnh thổ tương tự vụ Trail Smelter năm 1939–1941.",
+                                       "Mọi tranh chấp về giải thích điều ước quốc tế luôn tách bạch tuyệt đối với yếu tố chính trị và không bao giờ gắn với quyền, nghĩa vụ các bên."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Tranh chấp quốc tế phải phát sinh giữa các chủ thể Luật Quốc tế kèm yêu cầu trái ngược nhau (khác tranh chấp của cá nhân, pháp nhân); bất đồng giải thích điều ước là tranh chấp pháp lý (Câu 78)."
+                      },
+                      {
+                          "id":  "qz_d10_02",
+                          "day":  10,
+                          "q":  "Nhận định nào phân biệt đúng về địa vị pháp lý và thẩm quyền của các cơ quan tài phán quốc tế hiện nay?",
+                          "opts":  [
+                                       "Mọi cơ quan tài phán quốc tế đều nằm trong cơ cấu tổ chức của Liên hợp quốc và có thẩm quyền đương nhiên đối với tất cả quốc gia thành viên.",
+                                       "Cơ quan tài phán vụ việc như Tòa trọng tài vụ Philippines kiện Trung Quốc có trụ sở cố định và hoạt động thường xuyên sau khi đã ra phán quyết.",
+                                       "Phán quyết của cơ quan tài phán chuyên môn như Tòa án Luật Biển có thể bị kháng cáo lên cơ quan tài phán có thẩm quyền chung là Tòa án Công lý quốc tế.",
+                                       "Cơ quan tài phán quốc tế không có thẩm quyền đương nhiên; về địa vị có nhóm tồn tại độc lập như PCA, ITLOS và nhóm thuộc tổ chức liên chính phủ như ICJ, CJEU."
+                                   ],
+                          "ans":  3,
+                          "exp":  "CQTPQT không có thẩm quyền đương nhiên và ra phán quyết chung thẩm; về địa vị gồm nhóm độc lập (PCA, ITLOS) và nhóm là cơ quan của IGO (ICJ, CJEU) (Câu 79)."
+                      },
+                      {
+                          "id":  "qz_d10_03",
+                          "day":  10,
+                          "q":  "Sau khi Hội đồng trọng tài quốc tế gồm ba trọng tài viên ban hành phán quyết chung thẩm giải quyết tranh chấp, một bên phát hiện đối phương đã hối lộ trọng tài viên và hội đồng vượt quá phạm vi thẩm quyền được giao. Hậu quả pháp lý đối với phán quyết này là gì?",
+                          "opts":  [
+                                       "Phán quyết trọng tài quốc tế có thể bị vô hiệu vì vướng hai căn cứ là tòa vượt quá thẩm quyền và có dấu hiệu mua chuộc trọng tài, khác với phán quyết của tòa án quốc gia.",
+                                       "Phán quyết vẫn giữ nguyên hiệu lực bắt buộc tuyệt đối vì phán quyết của trọng tài quốc tế cũng như tòa án quốc gia đều không bao giờ có thể bị vô hiệu.",
+                                       "Bên bị thiệt hại phải làm đơn kháng cáo theo thủ tục phúc thẩm lên một hội đồng trọng tài cấp cao hơn để xét xử lại toàn bộ vụ việc từ đầu.",
+                                       "Phán quyết chỉ được xem xét sửa đổi theo thủ tục tái thẩm nếu hai bên cùng thỏa thuận bổ sung thêm một trọng tài viên nữa để tạo thành số chẵn."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Khác tòa án quốc gia, phán quyết trọng tài quốc tế có thể bị vô hiệu trong 4 trường hợp: vượt quá thẩm quyền, mua chuộc trọng tài, điều khoản vô hiệu hoặc vi phạm nghiêm trọng thủ tục (Câu 80)."
+                      },
+                      {
+                          "id":  "qz_d10_04",
+                          "day":  10,
+                          "q":  "Một tổ chức quốc tế liên chính phủ muốn đứng nguyên đơn khởi kiện một quốc gia ra trước Tòa án Công lý quốc tế (ICJ) để giải quyết tranh chấp, đồng thời đề nghị Ban phụ thẩm bỏ phiếu quyết định phán quyết. Đề nghị này có phù hợp Quy chế ICJ không?",
+                          "opts":  [
+                                       "Phù hợp cả hai điểm, vì tổ chức liên chính phủ là chủ thể Luật Quốc tế nên có quyền kiện tranh chấp và Ban phụ thẩm có quyền bỏ phiếu như 15 thẩm phán.",
+                                       "Phù hợp quyền khởi kiện của tổ chức quốc tế nếu tổ chức thuộc hệ thống Liên hợp quốc, nhưng Ban phụ thẩm chỉ tham gia tư vấn không bỏ phiếu.",
+                                       "Không phù hợp, vì chỉ có các quốc gia mới có quyền kiện tranh chấp tại ICJ (cơ quan LHQ chỉ nhận kết luận tư vấn) và Ban phụ thẩm tham gia quá trình giải quyết nhưng không có quyền bỏ phiếu.",
+                                       "Không phù hợp quyền khởi kiện của tổ chức quốc tế, nhưng quốc gia là thành viên ngoài Liên hợp quốc cũng bị cấm tuyệt đối không được tham gia kiện tại ICJ."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Chỉ các quốc gia (thành viên LHQ hoặc nước ngoài LHQ chấp nhận Quy chế ICJ) mới có quyền kiện tranh chấp tại ICJ; chức năng tư vấn dành cho cơ quan LHQ và Ban phụ thẩm không có quyền bỏ phiếu (Câu 81)."
+                      },
+                      {
+                          "id":  "qz_d10_05",
+                          "day":  10,
+                          "q":  "Hai quốc gia ký kết điều ước song phương có điều khoản đưa tranh chấp phát sinh từ điều ước đó ra Tòa ICJ (không bên nào bảo lưu). Sau đó giữa hai nước nổ ra thêm một tranh chấp lãnh thổ nằm hoàn toàn ngoài phạm vi điều ước trên. Thẩm quyền của ICJ được xác định ra sao?",
+                          "opts":  [
+                                       "ICJ đương nhiên có thẩm quyền giải quyết cả tranh chấp ngoài điều ước vì hai nước đã thừa nhận thẩm quyền chung của Tòa qua điều ước ban đầu.",
+                                       "ICJ chỉ có thẩm quyền giải quyết nội dung thuộc phạm vi điều ước đã chấp nhận; muốn giải quyết tranh chấp ngoài phạm vi cần tuyên bố đơn phương hoặc thỏa thuận theo vụ việc.",
+                                       "ICJ mất hoàn toàn thẩm quyền ngay cả với tranh chấp thuộc điều ước ban đầu vì phát sinh tranh chấp mới làm chấm dứt hiệu lực điều khoản tài phán.",
+                                       "ICJ chỉ có thể giải quyết tranh chấp ngoài phạm vi điều ước thông qua việc tự động chuyển hồ sơ sang Tòa án Luật Biển quốc tế xét xử thay."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Khi chấp nhận thẩm quyền ICJ trong khuôn khổ điều ước quốc tế, Tòa chỉ có thẩm quyền giải quyết nội dung thuộc phạm vi điều ước đó; tranh chấp khác phải xác lập theo tuyên bố đơn phương hoặc từng vụ việc (Câu 81)."
+                      },
+                      {
+                          "id":  "qz_d10_06",
+                          "day":  10,
+                          "q":  "So sánh phạm vi chủ thể được tiếp cận cơ chế giải quyết tranh chấp giữa Tòa án Công lý quốc tế (ICJ) và Tòa án Luật Biển quốc tế (ITLOS), điểm khác biệt đặc thù của ITLOS thể hiện rõ nhất ở trường hợp nào?",
+                          "opts":  [
+                                       "ITLOS chỉ cho phép các quốc gia thành viên Liên hợp quốc khởi kiện, còn các quốc gia ngoài Liên hợp quốc không được tham gia tranh tụng tại Tòa.",
+                                       "ITLOS có thẩm quyền chung rộng hơn ICJ khi giải quyết mọi tranh chấp thương mại, đầu tư và nhân quyền không liên quan đến lĩnh vực biển.",
+                                       "ITLOS không thành lập bộ phận chuyên trách nào mà chuyển toàn bộ tranh chấp đáy biển sang cho Tòa trọng tài thường trực La Haye xét xử.",
+                                       "ITLOS có thẩm quyền giải quyết tranh chấp giữa quốc gia thành viên lẫn tất cả các thực thể khác không phải quốc gia thành viên liên quan quản lý, khai thác Vùng – Di sản chung của nhân loại."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Khác với ICJ chỉ xét xử tranh chấp giữa quốc gia, ITLOS (với Viện tranh chấp đáy biển 11 thành viên) tiếp nhận cả các thực thể không phải quốc gia thành viên trong tranh chấp về Vùng (Câu 82)."
+                      },
+                      {
+                          "id":  "qz_d10_07",
+                          "day":  10,
+                          "q":  "Khi Tòa án Luật Biển quốc tế (ITLOS) thụ lý vụ kiện theo thủ tục toàn thể và thủ tục rút gọn, các quy định về số lượng thẩm phán tham gia và cách thức thông qua phán quyết được áp dụng như thế nào?",
+                          "opts":  [
+                                       "Tòa gồm 21 thành viên, thủ tục toàn thể cần ít nhất 11 thẩm phán ngồi xử án, thủ tục rút gọn lập Viện đặc biệt từ 3 hoặc Viện thường niên 5 thành viên; phán quyết thông qua theo đa số.",
+                                       "Tòa gồm 15 thành viên, thủ tục toàn thể bắt buộc có mặt đủ toàn bộ thành viên và nếu số phiếu thuận chống ngang nhau thì vụ án bị hủy bỏ.",
+                                       "Viện giải quyết tranh chấp đáy biển gồm 5 thành viên do Tổng thư ký Liên hợp quốc chỉ định theo từng vụ việc, còn Chánh án không có lá phiếu quyết định khi ngang phiếu.",
+                                       "Tòa gồm 21 thành viên nhưng chỉ được xét xử theo thủ tục rút gọn khi toàn bộ các bên trong Công ước 1982 cùng bỏ phiếu đồng ý thay đổi Quy chế."
+                                   ],
+                          "ans":  0,
+                          "exp":  "ITLOS có 21 thành viên; Điều 13 Phụ lục VI quy định thủ tục toàn thể cần ít nhất 11 thẩm phán, thủ tục rút gọn gồm Viện đặc biệt ≥ 3 hoặc Viện thường niên 5 thành viên; ngang phiếu thì Chánh án quyết định (Câu 82)."
+                      },
+                      {
+                          "id":  "qz_d10_08",
+                          "day":  10,
+                          "q":  "Một nhận định cho rằng \"Tòa trọng tài thường trực La Haye (PCA) là tòa án quốc tế có một hội đồng thẩm phán thường trực cố định chuyên xét xử các tranh chấp chỉ giữa các quốc gia\". Nhận định này mắc những sai sót nào?",
+                          "opts":  [
+                                       "Chỉ sai ở chỗ trụ sở PCA đặt tại Hamburg chứ không phải La Haye, còn hội đồng xét xử cố định và chủ thể chỉ là quốc gia đều hoàn toàn chính xác.",
+                                       "Sai vì PCA không cho phép quốc gia thành viên đề cử trọng tài viên vào danh sách, mà toàn bộ trọng tài viên do Bộ trưởng Ngoại giao Hà Lan tự bổ nhiệm.",
+                                       "Sai ở hai điểm: thực chất chỉ Hội đồng điều hành và Ban thư ký lập danh sách trọng tài viên (tối đa 4 người/nước) là thường trực, còn PCA còn xử tranh chấp thương mại đầu tư với thực thể không phải quốc gia.",
+                                       "Sai vì PCA không giải quyết tranh chấp giữa các quốc gia thành viên mà chỉ đóng vai trò cơ quan hành chính tư vấn pháp luật cho Tòa án Công lý quốc tế."
+                                   ],
+                          "ans":  2,
+                          "exp":  "PCA không hẳn là cơ quan tài phán thường trực cố định: chỉ Hội đồng điều hành và Ban thư ký (lập danh sách tối đa 4 trọng tài viên/nước, nhiệm kỳ 6 năm) thường trực; thẩm quyền mở rộng sang tranh chấp IGO, tư nhân (Câu 83)."
+                      },
+                      {
+                          "id":  "qz_d10_09",
+                          "day":  10,
+                          "q":  "Trong hệ thống các phương thức giải quyết tranh chấp quốc tế thuộc khuôn khổ Liên hợp quốc, đặc điểm nào phản ánh đúng cơ chế tổ chức và bảo đảm thi hành phán quyết của cơ quan tài phán quốc tế?",
+                          "opts":  [
+                                       "Phán quyết của cơ quan tài phán quốc tế được thi hành cưỡng chế thông qua một lực lượng cảnh sát tư pháp quốc tế độc lập tương tự bộ máy cưỡng chế trong quốc gia.",
+                                       "Việc thi hành phán quyết dựa trên các nguyên tắc của Luật Quốc tế mà không thông qua bộ máy cưỡng chế giống nhà nước; ngoài chức năng giải quyết tranh chấp, một số cơ quan có thêm chức năng tư vấn.",
+                                       "Tất cả cơ quan tài phán quốc tế kể cả trọng tài quốc tế đều có chức năng tư vấn giải thích pháp luật bên cạnh chức năng xét xử vụ án tranh chấp.",
+                                       "Trong khuôn khổ Liên hợp quốc, chỉ duy nhất Hội đồng Bảo an có quyền tham gia giải quyết tranh chấp quốc tế, còn Đại hội đồng hay Ban thư ký không có thẩm quyền này."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Phán quyết CQTPQT chung thẩm và bắt buộc nhưng bảo đảm thi hành dựa trên nguyên tắc LQT chứ không có bộ máy cưỡng chế như quốc gia; trọng tài không có chức năng tư vấn (Câu 84)."
+                      },
+                      {
+                          "id":  "qz_d10_10",
+                          "day":  10,
+                          "q":  "Hai quốc gia có tranh chấp muốn giữ bí mật quá trình giải quyết, tự do lựa chọn người xét xử, linh hoạt rút gọn thủ tục tố tụng và thỏa thuận áp dụng một phần luật quốc gia. Thiết chế nào đáp ứng yêu cầu trên và khác biệt gì so với thiết chế còn lại?",
+                          "opts":  [
+                                       "Tòa án quốc tế đáp ứng tốt hơn vì cho phép các bên chọn toàn bộ thành phần xét xử thay vì chỉ chọn thẩm phán ad hoc, đồng thời chi phí luôn rẻ hơn trọng tài.",
+                                       "Cả Tòa án quốc tế và Trọng tài quốc tế đều cho phép áp dụng luật quốc gia tùy ý và đều có trụ sở, lịch trình xét xử cố định không thể thay đổi.",
+                                       "Trọng tài quốc tế có thủ tục cứng nhắc theo quy chế định sẵn nên chỉ Tòa án quốc tế mới cho phép các bên tự thỏa thuận thời gian, địa điểm và rút gọn thủ tục.",
+                                       "Trọng tài quốc tế đáp ứng phù hợp vì có tính bảo mật cao hơn, linh hoạt thủ tục, tự chọn trọng tài viên và áp dụng được luật quốc gia nếu thỏa thuận, dù chi phí thường đắt hơn."
+                                   ],
+                          "ans":  3,
+                          "exp":  "So với Tòa án quốc tế (cố định trụ sở, quy chế chặt chẽ, chỉ chọn ad hoc khi thiếu người đồng hương, dùng LQT), Trọng tài quốc tế linh hoạt, bảo mật, tự chọn trọng tài viên, có thể dùng LQG nhưng đắt hơn (Câu 85)."
+                      },
+                      {
+                          "id":  "qz_d10_11",
+                          "day":  10,
+                          "q":  "So sánh giữa cơ quan tài phán quốc tế và cơ quan tài phán quốc gia, nhận định nào mô tả chính xác sự khác nhau về thẩm quyền, cơ cấu và quyền kháng cáo?",
+                          "opts":  [
+                                       "Cơ quan quốc gia có thẩm quyền đương nhiên theo luật định, tổ chức theo ngành dọc nhiều cấp và cho phép kháng cáo; cơ quan quốc tế hoạt động độc lập, không có thẩm quyền đương nhiên và phán quyết chung thẩm.",
+                                       "Cơ quan quốc tế được thành lập trên cơ sở quyền lực nhà nước và phân cấp xét xử sơ thẩm, phúc thẩm, còn cơ quan quốc gia hình thành từ sự thỏa thuận của các chủ thể.",
+                                       "Cả cơ quan tài phán quốc gia và quốc tế đều thực hiện chức năng tư vấn giải thích pháp luật song song với hoạt động xét xử và tổ chức thi hành án cưỡng chế.",
+                                       "Phán quyết của cơ quan tài phán quốc gia có tính chung thẩm không thể bị kháng cáo ngay từ cấp xét xử đầu tiên, còn phán quyết quốc tế luôn bị kháng cáo lên cấp cao hơn."
+                                   ],
+                          "ans":  0,
+                          "exp":  "CQTPQG dựa trên quyền lực nhà nước, có thẩm quyền đương nhiên, phân cấp theo ngành dọc và phán quyết có thể bị kháng cáo; CQTPQT hoạt động độc lập theo thỏa thuận và phán quyết chung thẩm (Câu 86)."
+                      },
+                      {
+                          "id":  "qz_d10_12",
+                          "day":  10,
+                          "q":  "Hai quốc gia có chênh lệch lớn về sức mạnh kinh tế, quân sự đang tranh chấp phức tạp về lãnh thổ và một bên có biểu hiện trì hoãn, thiếu thiện chí. Nếu chỉ áp dụng đàm phán trực tiếp, nhược điểm nào bộc lộ rõ nhất?",
+                          "opts":  [
+                                       "Đàm phán trực tiếp buộc các bên phải công khai toàn bộ hồ sơ nhạy cảm và chịu sự can thiệp áp đặt từ các bên thứ ba bên ngoài cuộc tranh chấp.",
+                                       "Thủ tục đàm phán quá cứng nhắc về mặt thời gian, địa điểm và luôn kết thúc bằng một bản phán quyết mang tính ràng buộc pháp lý cao hơn cả phán quyết tòa án.",
+                                       "Khó giải quyết triệt để tranh chấp phức tạp hoặc thiếu thiện chí, dễ dẫn đến kết quả chỉ có lợi cho bên có vị thế mạnh hơn và kết quả đàm phán không bắt buộc thi hành.",
+                                       "Đàm phán trực tiếp không thể chuyển hóa sang bất kỳ phương thức giải quyết tranh chấp quốc tế nào khác một khi các bên đã bước vào giai đoạn đàm phán chính thức."
+                                   ],
+                          "ans":  2,
+                          "exp":  "Đàm phán trực tiếp khó giải quyết triệt để khi tranh chấp quá phức tạp hoặc thiếu thiện chí, dễ bất lợi cho bên yếu thế khi vị thế không ngang bằng và kết quả không bắt buộc thi hành (Câu 87)."
+                      },
+                      {
+                          "id":  "qz_d10_13",
+                          "day":  10,
+                          "q":  "Trong tranh chấp biên giới, một cựu nguyên thủ quốc gia tham gia toàn bộ tiến trình đàm phán giữa hai nước và đưa ra phương án đề xuất giải quyết, khác với trường hợp Tổng thư ký chỉ gặp gỡ tác động để hai nước đồng ý ngồi vào bàn đàm phán mà không tham dự tiến trình đó. Hai biện pháp tương ứng là gì?",
+                          "opts":  [
+                                       "Trung gian (giữ hòa khí) và Ủy ban điều tra (làm rõ nguyên nhân vụ việc mà không tham gia vào quá trình đàm phán giữa hai bên).",
+                                       "Hòa giải (tham gia toàn bộ đàm phán và đưa đề xuất, có vai trò tích cực nhất) và Môi giới (tác động để các bên chấp nhận đàm phán nhưng không tham gia vào đàm phán).",
+                                       "Ủy ban hòa giải (vừa điều tra nguyên nhân vừa đưa đề xuất) và Trọng tài vụ việc (ban hành phán quyết chung thẩm có hiệu lực pháp lý ràng buộc bắt buộc thi hành).",
+                                       "Môi giới (đưa ra đề xuất ràng buộc bắt buộc) và Trung gian (tham gia với tư cách đại diện chính thức của tổ chức quốc tế thay vì tư cách cá nhân)."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Hòa giải tham gia toàn bộ quá trình đàm phán và đưa đề xuất (vai trò tích cực nhất), còn Môi giới chỉ tác động để các bên chấp nhận đàm phán chứ không tham gia đàm phán (Câu 87)."
+                      },
+                      {
+                          "id":  "qz_d10_14",
+                          "day":  10,
+                          "q":  "Trong vụ khủng hoảng con tin tại Đại sứ quán Mỹ ở Iran năm 1980, ICJ kết luận Iran phải gánh chịu trách nhiệm pháp lý quốc tế vì đã không thực hiện các biện pháp cần thiết trong bối cảnh cụ thể. Dựa vào cơ sở xác định trách nhiệm pháp lý quốc tế chủ quan, kết luận nào đúng?",
+                          "opts":  [
+                                       "Trách nhiệm chủ quan chỉ phát sinh khi quốc gia thực hiện hành vi hành động tích cực chứ không áp dụng đối với hành vi không hành động; thiệt hại luôn là điều kiện tiên quyết duy nhất.",
+                                       "Hành vi pháp lý đơn phương của quốc gia không thể làm phát sinh trách nhiệm chủ quan vì chỉ điều ước quốc tế mới có giá trị ràng buộc pháp lý đối với quốc gia đưa ra cam kết.",
+                                       "Không cần tồn tại mối quan hệ nhân quả giữa hành vi trái pháp luật quốc tế và thiệt hại xảy ra miễn là cơ quan tài phán xác định được thiệt hại vật chất thực tế.",
+                                       "Hành vi trái pháp luật quốc tế (kể cả dưới dạng không hành động) là cơ sở cơ bản nhất; còn thiệt hại không bắt buộc để xác định trách nhiệm nhưng bắt buộc chứng minh khi đòi bồi thường."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Hành vi trái PLQT (gồm hành động hoặc không hành động như vụ con tin Mỹ tại Iran 1980) là cơ sở quan trọng nhất; thiệt hại không bắt buộc để xác định TNPL nhưng bắt buộc chứng minh khi đòi bồi thường (Câu 88)."
+                      },
+                      {
+                          "id":  "qz_d10_15",
+                          "day":  10,
+                          "q":  "Sau khi một quốc gia vi phạm nghiêm trọng hòa bình, an ninh quốc tế và các biện pháp cấm vận kinh tế tỏ ra không thích hợp, Hội đồng Bảo an Liên hợp quốc áp dụng biện pháp quân sự bằng lực lượng hải quân, không quân, lục quân. Hình thức này thuộc nhóm nào trong trách nhiệm pháp lý quốc tế chủ quan?",
+                          "opts":  [
+                                       "Là phương thức trừng phạt nghiêm khắc nhất (trừng phạt vũ trang theo Điều 42 Hiến chương Liên hợp quốc), bên cạnh trừng phạt phi vũ trang hoặc hạn chế chủ quyền.",
+                                       "Là hình thức trách nhiệm vật chất khôi phục nguyên trạng nhằm hoàn trả lại tài sản bị chiếm đóng và làm sạch môi trường ô nhiễm cho quốc gia bị thiệt hại.",
+                                       "Là biện pháp đáp ứng yêu cầu phi vật chất dưới dạng xin lỗi công khai, bày tỏ sự đáng tiếc tương tự phát biểu của Thủ tướng Nhật Bản năm 2007.",
+                                       "Là biện pháp trả đũa đơn phương do quốc gia bị thiệt hại tự thực hiện nhằm áp thuế thương mại tương xứng như vụ EU đáp trả Mỹ năm 2018."
+                                   ],
+                          "ans":  0,
+                          "exp":  "Trừng phạt là phương thức nghiêm khắc nhất gồm trừng phạt phi vũ trang, trừng phạt vũ trang theo Điều 42 Hiến chương LHQ và hạn chế chủ quyền (Câu 88)."
+                      },
+                      {
+                          "id":  "qz_d10_16",
+                          "day":  10,
+                          "q":  "Quốc gia A vận hành một nhà máy điện hạt nhân vì mục đích hòa bình hoàn toàn hợp pháp trên lãnh thổ mình, nhưng sự cố kỹ thuật ngoài ý muốn gây thiệt hại nặng xuyên biên giới cho cư dân Quốc gia B. Cơ chế xác định trách nhiệm pháp lý ở đây có đặc trưng gì?",
+                          "opts":  [
+                                       "Quốc gia A không phải chịu bất kỳ trách nhiệm bồi thường nào vì việc vận hành nhà máy hạt nhân hòa bình không bị Luật Quốc tế ngăn cấm.",
+                                       "Cần chứng minh hành vi của Quốc gia A là trái pháp luật quốc tế theo Dự thảo năm 2001 và áp dụng biện pháp trừng phạt vũ trang tương ứng.",
+                                       "Đây là trách nhiệm pháp lý quốc tế khách quan xuất phát từ nguồn nguy hiểm cao độ; luật không chú ý tính hợp pháp của hành vi mà tập trung vào hậu quả thiệt hại vật chất có quan hệ nhân quả.",
+                                       "Trách nhiệm này chỉ được điều chỉnh bởi một công ước duy nhất năm 1972 về phương tiện bay vũ trụ và không có điều ước nào khác trong lĩnh vực hạt nhân hay chất thải."
+                                   ],
+                          "ans":  2,
+                          "exp":  "TNPLQT khách quan áp dụng cho hành vi Luật Quốc tế không cấm nhưng chứa nguồn nguy hiểm cao độ gây thiệt hại vật chất xuyên biên giới, tập trung vào hậu quả thiệt hại thay vì tính hợp pháp của hành vi (Câu 89)."
+                      },
+                      {
+                          "id":  "qz_d10_17",
+                          "day":  10,
+                          "q":  "Tình huống nào sau đây KHÔNG thuộc một trong bốn trường hợp được miễn trách nhiệm pháp lý quốc tế chủ quan theo tài liệu?",
+                          "opts":  [
+                                       "Quốc gia thực hiện hành vi sử dụng vũ lực đáp ứng đầy đủ các điều kiện tự vệ chính đáng theo quy định tại Điều 51 Hiến chương Liên hợp quốc.",
+                                       "Quốc gia không thực hiện nghĩa vụ điều ước quốc tế vì tự thấy việc tuân thủ điều ước gây tốn kém ngân sách hơn so với dự tính kinh tế ban đầu.",
+                                       "Thiên tai lũ lụt hoặc biến cố chiến tranh, đảo chính xảy ra ngoài ý muốn, không thể dự đoán hay khắc phục khiến quốc gia không thể thi hành nghĩa vụ.",
+                                       "Hành vi tuy trái nghĩa vụ pháp lý quốc tế nhưng được thực hiện trên cơ sở có sự đồng ý của chính quốc gia liên quan là bên bị thiệt hại."
+                                   ],
+                          "ans":  1,
+                          "exp":  "Bốn trường hợp miễn TNPLQT chủ quan gồm: sự kiện bất khả kháng, trả đũa tương xứng, tự vệ chính đáng (Điều 51 Hiến chương LHQ) và sự đồng ý của bên bị thiệt hại (Câu 90)."
+                      },
+                      {
+                          "id":  "qz_d10_18",
+                          "day":  10,
+                          "q":  "Khi đối chiếu toàn diện giữa trách nhiệm pháp lý quốc tế chủ quan và trách nhiệm pháp lý quốc tế khách quan, nhận định nào chỉ ra ĐÚNG đồng thời cả điểm giống nhau và điểm khác biệt cốt lõi nhất?",
+                          "opts":  [
+                                       "Điểm giống là đều phát sinh từ hành vi vi phạm pháp luật quốc tế, nhưng khác ở chỗ trách nhiệm khách quan có bốn trường hợp miễn còn chủ quan thì không có miễn trừ.",
+                                       "Điểm giống là đều áp dụng biện pháp trả đũa và trừng phạt quốc tế, nhưng khác ở chỗ trách nhiệm khách quan không bao giờ áp dụng hình thức khôi phục nguyên trạng.",
+                                       "Điểm giống là đều không quan tâm đến mối quan hệ nhân quả, nhưng khác ở chỗ trách nhiệm chủ quan chỉ đặt ra bồi thường thiệt hại vật chất bằng tiền.",
+                                       "Điểm giống là đều có hình thức trách nhiệm vật chất nhằm bảo vệ lợi ích bên bị hại, nhưng khác ở chỗ trách nhiệm khách quan xuất phát từ hành vi luật không cấm và không đặt ra vấn đề miễn trách nhiệm."
+                                   ],
+                          "ans":  3,
+                          "exp":  "Cả hai đều có hình thức trách nhiệm vật chất nhằm bảo vệ lợi ích bên bị hại; khác nhau cốt lõi là TNPLQT khách quan phát sinh từ hành vi LQT không cấm và không đặt ra miễn trừ như 4 trường hợp của TNPLQT chủ quan (Câu 91)."
                       }
                   ]
 };
