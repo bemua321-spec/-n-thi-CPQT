@@ -542,6 +542,67 @@
     });
   }
 
+  const BOTTOM_VIEWS = ["roadmap", "study", "flashcards", "oral", "customize"];
+  let pillGlideTimer = null;
+
+  function updateLiquidPills(animate) {
+    requestAnimationFrame(() => {
+      const navPill = document.getElementById("nav-liquid-pill");
+      const activeNav = document.querySelector("#nav-list .nav-btn.active");
+      if (navPill && activeNav && activeNav.offsetHeight > 0) {
+        if (!animate) navPill.style.transition = "none";
+        navPill.style.transform = `translate3d(0, ${activeNav.offsetTop}px, 0)`;
+        navPill.style.height = `${activeNav.offsetHeight}px`;
+        if (!animate) {
+          void navPill.offsetWidth;
+          navPill.style.transition = "";
+        }
+      }
+
+      const bottomPill = document.getElementById("bottom-liquid-pill");
+      if (bottomPill) {
+        const bIdx = BOTTOM_VIEWS.indexOf(state.view);
+        if (bIdx >= 0) {
+          bottomPill.style.opacity = "1";
+          if (!animate) bottomPill.style.transition = "none";
+          bottomPill.style.setProperty("--tab-idx", String(bIdx));
+          if (!animate) {
+            void bottomPill.offsetWidth;
+            bottomPill.style.transition = "";
+          }
+        } else {
+          bottomPill.style.opacity = "0";
+        }
+      }
+
+      if (animate) {
+        clearTimeout(pillGlideTimer);
+        navPill?.classList.add("is-gliding");
+        bottomPill?.classList.add("is-gliding");
+        pillGlideTimer = setTimeout(() => {
+          navPill?.classList.remove("is-gliding");
+          bottomPill?.classList.remove("is-gliding");
+        }, 260);
+      }
+
+      updateCustomizePill(false);
+    });
+  }
+
+  function updateCustomizePill(animate) {
+    const czPill = document.getElementById("cz-liquid-pill");
+    const activeSub = document.querySelector("#cz-subtabs .subtab-btn.active");
+    if (czPill && activeSub && activeSub.offsetWidth > 0) {
+      if (!animate) czPill.style.transition = "none";
+      czPill.style.transform = `translate3d(${activeSub.offsetLeft}px, 0, 0)`;
+      czPill.style.width = `${activeSub.offsetWidth}px`;
+      if (!animate) {
+        void czPill.offsetWidth;
+        czPill.style.transition = "";
+      }
+    }
+  }
+
   function setView(viewName, opts) {
     const prevView = state.view;
     const prevIdx = VIEW_ORDER.indexOf(prevView);
@@ -573,6 +634,7 @@
     document.querySelectorAll(".nav-btn, .bottom-tab-btn").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.view === viewName);
     });
+    updateLiquidPills(true);
     closeMobileMenu();
     if (window.scrollY > 8) {
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -583,6 +645,7 @@
   function openMobileMenu() {
     document.getElementById("sidebar")?.classList.add("open");
     document.getElementById("backdrop")?.classList.add("open");
+    updateLiquidPills(false);
   }
 
   function closeMobileMenu() {
@@ -1238,18 +1301,9 @@
   }
 
   // ==================== VIEW 6: CUSTOMIZE STUDIO ====================
-  function renderCustomize() {
+  function renderCustomizePanel() {
     const s = state.progress.settings;
     const tab = state.customize.tab;
-
-    const subtabsHtml = `
-      <div class="subtabs">
-        <button class="btn btn-sm ${tab === "theme" ? "btn-primary" : "btn-outline"}" data-cz-tab="theme">🎨 Giao diện &amp; Hoạt ảnh</button>
-        <button class="btn btn-sm ${tab === "questions" ? "btn-primary" : "btn-outline"}" data-cz-tab="questions">✏️ Sửa Câu hỏi &amp; Đáp án</button>
-        <button class="btn btn-sm ${tab === "quiz" ? "btn-primary" : "btn-outline"}" data-cz-tab="quiz">⚡ Sửa Test nhanh &amp; Sao lưu</button>
-      </div>
-    `;
-
     let panelHtml = "";
 
     if (tab === "theme") {
@@ -1510,6 +1564,20 @@
       `;
     }
 
+      return panelHtml;
+  }
+
+  function renderCustomize() {
+    const tab = state.customize.tab;
+    const subtabsHtml = `
+      <div class="subtabs" id="cz-subtabs">
+        <div class="liquid-pill sub-liquid-pill" id="cz-liquid-pill" aria-hidden="true"></div>
+        <button class="subtab-btn ${tab === "theme" ? "active" : ""}" data-cz-tab="theme">🎨 Giao diện &amp; Hoạt ảnh</button>
+        <button class="subtab-btn ${tab === "questions" ? "active" : ""}" data-cz-tab="questions">✏️ Sửa Câu hỏi &amp; Đáp án</button>
+        <button class="subtab-btn ${tab === "quiz" ? "active" : ""}" data-cz-tab="quiz">⚡ Sửa Test nhanh &amp; Sao lưu</button>
+      </div>
+    `;
+
     return `
       <div class="page-head">
         <div>
@@ -1518,7 +1586,9 @@
         </div>
       </div>
       ${subtabsHtml}
-      <div class="anim-soft-reveal">${panelHtml}</div>
+      <div class="sub-stage" id="cz-sub-stage">
+        <div class="sub-pane is-incoming is-settled">${renderCustomizePanel()}</div>
+      </div>
     `;
   }
 
@@ -2066,291 +2136,311 @@
 
     // Customize Studio
     if (state.view === "customize") {
-      document.querySelectorAll("[data-cz-tab]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          sfxClick();
-          state.customize.tab = btn.dataset.czTab;
-          state.customize.statusMsg = "";
-          render(false);
-        });
-      });
+      const CZ_TAB_ORDER = ["theme", "questions", "quiz"];
+      const slideCzSub = (dir) => {
+        const st = document.getElementById("cz-sub-stage");
+        if (!st) { render(false); return; }
+        runCanvaSlide(st, "sub-pane", renderCustomizePanel(), dir, bindCzPanelEvents);
+      };
 
-      // Tab 1: Theme & FX
-      document.querySelectorAll("[data-set-preset]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          sfxClick();
-          state.progress.settings.preset = btn.dataset.setPreset;
+      const bindCzPanelEvents = () => {
+        // Tab 1: Theme & FX
+        document.querySelectorAll("[data-set-preset]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            sfxClick();
+            state.progress.settings.preset = btn.dataset.setPreset;
+            state.progress.settings.customPrimary = "";
+            applyVisualSettings();
+            saveProgress();
+            slideCzSub(false);
+          });
+        });
+
+        document.getElementById("cz-primary-color")?.addEventListener("input", (e) => {
+          state.progress.settings.customPrimary = e.target.value;
+          applyVisualSettings();
+          saveProgress();
+        });
+        document.getElementById("cz-clear-color")?.addEventListener("click", () => {
           state.progress.settings.customPrimary = "";
           applyVisualSettings();
           saveProgress();
-          render(false);
+          slideCzSub(false);
         });
-      });
-
-      document.getElementById("cz-primary-color")?.addEventListener("input", (e) => {
-        state.progress.settings.customPrimary = e.target.value;
-        applyVisualSettings();
-        saveProgress();
-      });
-      document.getElementById("cz-clear-color")?.addEventListener("click", () => {
-        state.progress.settings.customPrimary = "";
-        applyVisualSettings();
-        saveProgress();
-        render(false);
-      });
-      document.getElementById("cz-fontsize")?.addEventListener("input", (e) => {
-        state.progress.settings.fontSize = Number(e.target.value);
-        document.getElementById("val-fontsize").textContent = `${e.target.value}px`;
-        applyVisualSettings();
-        saveProgress();
-      });
-      document.getElementById("cz-lineheight")?.addEventListener("input", (e) => {
-        state.progress.settings.lineHeight = Number(e.target.value);
-        document.getElementById("val-lineheight").textContent = e.target.value;
-        applyVisualSettings();
-        saveProgress();
-      });
-      document.getElementById("cz-opacity")?.addEventListener("input", (e) => {
-        state.progress.settings.cardOpacity = Number(e.target.value);
-        document.getElementById("val-opacity").textContent = `${Math.round(Number(e.target.value) * 100)}%`;
-        applyVisualSettings();
-        saveProgress();
-      });
-      document.getElementById("cz-radius")?.addEventListener("input", (e) => {
-        state.progress.settings.radius = Number(e.target.value);
-        document.getElementById("val-radius").textContent = `${e.target.value}px`;
-        applyVisualSettings();
-        saveProgress();
-      });
-      document.getElementById("cz-anim-style")?.addEventListener("change", (e) => {
-        state.progress.settings.animStyle = e.target.value;
-        saveProgress();
-      });
-      document.getElementById("cz-anim-dur")?.addEventListener("change", (e) => {
-        state.progress.settings.animDur = Number(e.target.value);
-        applyVisualSettings();
-        saveProgress();
-      });
-      document.getElementById("cz-pixel-motion")?.addEventListener("change", (e) => {
-        state.progress.settings.pixelMotion = e.target.checked;
-        applyVisualSettings();
-        saveProgress();
-        render(false);
-      });
-      document.getElementById("cz-sky-speed")?.addEventListener("input", (e) => {
-        state.progress.settings.skySpeed = Number(e.target.value);
-        applyVisualSettings();
-        saveProgress();
-      });
-      document.getElementById("cz-sound-fx")?.addEventListener("change", (e) => {
-        state.progress.settings.soundFx = e.target.checked;
-        if (e.target.checked) sfxWin();
-        saveProgress();
-      });
-      document.getElementById("cz-show-hud")?.addEventListener("change", (e) => {
-        state.progress.settings.showHud = e.target.checked;
-        saveProgress();
-      });
-      document.getElementById("cz-reset-theme")?.addEventListener("click", () => {
-        sfxClick();
-        state.progress.settings = defaultSettings();
-        applyVisualSettings();
-        saveProgress();
-        render(false);
-      });
-
-      // Tab 2: Question & Answer Editor
-      document.getElementById("cz-q-select")?.addEventListener("change", (e) => {
-        state.customize.selectedQNum = Number(e.target.value);
-        state.customize.statusMsg = "";
-        render(false);
-      });
-
-      document.getElementById("cz-q-add")?.addEventListener("click", () => {
-        sfxClick();
-        const maxNum = DATA.questions.reduce((mx, q) => Math.max(mx, q.num), 91);
-        const newNum = maxNum + 1;
-        state.progress.extraQuestions.push({
-          num: newNum,
-          day: 1,
-          type: "Lý thuyết & Phân tích",
-          title: `Câu ${newNum}: Câu hỏi ôn tập tự thêm`,
-          outline: ["1. Khái niệm / Định nghĩa", "2. Nội dung chính & Cơ sở pháp lý", "3. Ví dụ minh họa"],
-          keywords: ["Luật quốc tế"],
-          html: "<p><strong>1. Định nghĩa:</strong> Nhập nội dung tại đây...</p>"
+        document.getElementById("cz-fontsize")?.addEventListener("input", (e) => {
+          state.progress.settings.fontSize = Number(e.target.value);
+          document.getElementById("val-fontsize").textContent = `${e.target.value}px`;
+          applyVisualSettings();
+          saveProgress();
         });
-        rebuildMergedData();
-        state.flashcards.order = DATA.questions.map((q) => q.num);
-        state.customize.selectedQNum = newNum;
-        state.customize.statusMsg = `Đã thêm Câu ${newNum}! Hãy sửa nội dung và bấm Lưu.`;
-        saveProgress();
-        render(false);
-      });
-
-      document.querySelectorAll("[data-fmt]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const ta = document.getElementById("cz-q-body");
-          if (!ta) return;
-          const snippets = {
-            heading: "\n1. Mục mới:\n",
-            bullet: "\n• Ý chính mới",
-            vd: "\nVD: Ví dụ minh họa thực tiễn...",
-            luuy: "\nLưu ý: Điểm cần nhớ khi thi..."
-          };
-          const ins = snippets[btn.dataset.fmt] || "";
-          const pos = ta.selectionStart || ta.value.length;
-          ta.value = ta.value.slice(0, pos) + ins + ta.value.slice(pos);
-          ta.focus();
+        document.getElementById("cz-lineheight")?.addEventListener("input", (e) => {
+          state.progress.settings.lineHeight = Number(e.target.value);
+          document.getElementById("val-lineheight").textContent = e.target.value;
+          applyVisualSettings();
+          saveProgress();
         });
-      });
-
-      document.getElementById("cz-q-save")?.addEventListener("click", () => {
-        const num = state.customize.selectedQNum;
-        const currQ = getQuestion(num);
-        if (!currQ) return;
-
-        const title = document.getElementById("cz-q-title")?.value.trim() || currQ.title;
-        const day = Number(document.getElementById("cz-q-day")?.value) || currQ.day;
-        const type = document.getElementById("cz-q-type")?.value || currQ.type;
-        const outlineRaw = document.getElementById("cz-q-outline")?.value || "";
-        const kwRaw = document.getElementById("cz-q-keywords")?.value || "";
-        const bodyRaw = document.getElementById("cz-q-body")?.value || "";
-
-        const outline = outlineRaw.split(/\r?\n/).map((x) => x.trim()).filter(Boolean);
-        const keywords = kwRaw.split(",").map((x) => x.trim()).filter(Boolean);
-        const html = simpleTextToHtml(bodyRaw);
-
-        if (currQ.isCustom) {
-          const idx = state.progress.extraQuestions.findIndex((x) => Number(x.num) === num);
-          if (idx >= 0) {
-            state.progress.extraQuestions[idx] = { num, day, type, title, outline, keywords, html };
-          }
-        } else {
-          state.progress.customQuestions[num] = { day, type, title, outline, keywords, html };
-        }
-
-        rebuildMergedData();
-        state.customize.statusMsg = `✓ Đã lưu thay đổi cho Câu ${num}!`;
-        sfxWin();
-        saveProgress();
-        render(false);
-      });
-
-      document.getElementById("cz-q-preview")?.addEventListener("click", () => {
-        const currQ = getQuestion(state.customize.selectedQNum);
-        if (currQ) setView("study", { dayFilter: currQ.day, activeNum: currQ.num });
-      });
-
-      document.getElementById("cz-q-restore")?.addEventListener("click", () => {
-        const num = state.customize.selectedQNum;
-        const currQ = getQuestion(num);
-        if (!currQ) return;
-        if (currQ.isCustom) {
-          if (!window.confirm(`Xóa Câu ${num} bạn đã thêm?`)) return;
-          state.progress.extraQuestions = state.progress.extraQuestions.filter((x) => Number(x.num) !== num);
-          state.customize.selectedQNum = 1;
-        } else {
-          if (!window.confirm(`Khôi phục Câu ${num} về đúng nguyên bản ban đầu?`)) return;
-          delete state.progress.customQuestions[num];
-        }
-        rebuildMergedData();
-        state.flashcards.order = DATA.questions.map((q) => q.num);
-        state.customize.statusMsg = "Đã khôi phục về nguyên bản!";
-        sfxClick();
-        saveProgress();
-        render(false);
-      });
-
-      // Tab 3: Quiz Editor & Backup
-      document.getElementById("cz-qz-select")?.addEventListener("change", (e) => {
-        state.customize.selectedQuizId = e.target.value;
-        state.customize.statusMsg = "";
-        render(false);
-      });
-
-      document.getElementById("cz-qz-add")?.addEventListener("click", () => {
-        sfxClick();
-        const extra = Array.isArray(state.progress.customQuiz.__extra) ? state.progress.customQuiz.__extra : [];
-        const newId = `qz_custom_${Date.now()}`;
-        extra.push({
-          id: newId,
-          day: 1,
-          q: "Câu hỏi trắc nghiệm mới?",
-          opts: ["Đáp án A", "Đáp án B", "Đáp án C", "Đáp án D"],
-          ans: 0,
-          exp: "Giải thích ngắn gọn..."
+        document.getElementById("cz-opacity")?.addEventListener("input", (e) => {
+          state.progress.settings.cardOpacity = Number(e.target.value);
+          document.getElementById("val-opacity").textContent = `${Math.round(Number(e.target.value) * 100)}%`;
+          applyVisualSettings();
+          saveProgress();
         });
-        state.progress.customQuiz.__extra = extra;
-        rebuildMergedData();
-        buildQuiz();
-        state.customize.selectedQuizId = newId;
-        state.customize.statusMsg = "Đã thêm câu test mới!";
-        saveProgress();
-        render(false);
-      });
+        document.getElementById("cz-radius")?.addEventListener("input", (e) => {
+          state.progress.settings.radius = Number(e.target.value);
+          document.getElementById("val-radius").textContent = `${e.target.value}px`;
+          applyVisualSettings();
+          saveProgress();
+        });
+        document.getElementById("cz-anim-style")?.addEventListener("change", (e) => {
+          state.progress.settings.animStyle = e.target.value;
+          saveProgress();
+        });
+        document.getElementById("cz-anim-dur")?.addEventListener("change", (e) => {
+          state.progress.settings.animDur = Number(e.target.value);
+          applyVisualSettings();
+          saveProgress();
+        });
+        document.getElementById("cz-pixel-motion")?.addEventListener("change", (e) => {
+          state.progress.settings.pixelMotion = e.target.checked;
+          applyVisualSettings();
+          saveProgress();
+          slideCzSub(false);
+        });
+        document.getElementById("cz-sky-speed")?.addEventListener("input", (e) => {
+          state.progress.settings.skySpeed = Number(e.target.value);
+          applyVisualSettings();
+          saveProgress();
+        });
+        document.getElementById("cz-sound-fx")?.addEventListener("change", (e) => {
+          state.progress.settings.soundFx = e.target.checked;
+          if (e.target.checked) sfxWin();
+          saveProgress();
+        });
+        document.getElementById("cz-show-hud")?.addEventListener("change", (e) => {
+          state.progress.settings.showHud = e.target.checked;
+          saveProgress();
+        });
+        document.getElementById("cz-reset-theme")?.addEventListener("click", () => {
+          sfxClick();
+          state.progress.settings = defaultSettings();
+          applyVisualSettings();
+          saveProgress();
+          slideCzSub(false);
+        });
 
-      document.getElementById("cz-qz-save")?.addEventListener("click", () => {
-        const id = state.customize.selectedQuizId;
-        const day = Number(document.getElementById("cz-qz-day")?.value) || 1;
-        const q = document.getElementById("cz-qz-q")?.value.trim() || "";
-        const opts = [0, 1, 2, 3].map((i) => document.getElementById(`cz-qz-opt-${i}`)?.value.trim() || `Đáp án ${i + 1}`);
-        const ansChecked = document.querySelector('input[name="cz-qz-ans"]:checked');
-        const ans = ansChecked ? Number(ansChecked.value) : 0;
-        const exp = document.getElementById("cz-qz-exp")?.value.trim() || "";
+        // Tab 2: Question & Answer Editor
+        document.getElementById("cz-q-select")?.addEventListener("change", (e) => {
+          state.customize.selectedQNum = Number(e.target.value);
+          state.customize.statusMsg = "";
+          slideCzSub(false);
+        });
 
-        if (id.startsWith("qz_custom_")) {
-          const extra = state.progress.customQuiz.__extra || [];
-          const idx = extra.findIndex((x) => x.id === id);
-          if (idx >= 0) extra[idx] = { id, day, q, opts, ans, exp };
-        } else {
-          state.progress.customQuiz[id] = { day, q, opts, ans, exp };
-        }
+        document.getElementById("cz-q-add")?.addEventListener("click", () => {
+          sfxClick();
+          const maxNum = DATA.questions.reduce((mx, q) => Math.max(mx, q.num), 91);
+          const newNum = maxNum + 1;
+          state.progress.extraQuestions.push({
+            num: newNum,
+            day: 1,
+            type: "Lý thuyết & Phân tích",
+            title: `Câu ${newNum}: Câu hỏi ôn tập tự thêm`,
+            outline: ["1. Khái niệm / Định nghĩa", "2. Nội dung chính & Cơ sở pháp lý", "3. Ví dụ minh họa"],
+            keywords: ["Luật quốc tế"],
+            html: "<p><strong>1. Định nghĩa:</strong> Nhập nội dung tại đây...</p>"
+          });
+          rebuildMergedData();
+          state.flashcards.order = DATA.questions.map((q) => q.num);
+          state.customize.selectedQNum = newNum;
+          state.customize.statusMsg = `Đã thêm Câu ${newNum}! Hãy sửa nội dung và bấm Lưu.`;
+          saveProgress();
+          slideCzSub(false);
+        });
 
-        rebuildMergedData();
-        buildQuiz();
-        state.customize.statusMsg = "✓ Đã lưu câu trắc nghiệm!";
-        sfxWin();
-        saveProgress();
-        render(false);
-      });
-
-      document.getElementById("cz-export-btn")?.addEventListener("click", () => {
-        sfxClick();
-        const blob = new Blob([JSON.stringify(state.progress, null, 2)], { type: "application/json" });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement("a");
-        a.href = url;
-        a.download = `cpqt-quest-backup-${new Date().toISOString().slice(0, 10)}.json`;
-        a.click();
-        URL.revokeObjectURL(url);
-      });
-
-      document.getElementById("cz-import-input")?.addEventListener("change", (e) => {
-        const file = e.target.files?.[0];
-        if (!file) return;
-        const reader = new FileReader();
-        reader.onload = () => {
-          try {
-            const parsed = JSON.parse(String(reader.result || "{}"));
-            const base = defaultProgress();
-            state.progress = {
-              ...base,
-              ...parsed,
-              settings: { ...defaultSettings(), ...(parsed.settings || {}) }
+        document.querySelectorAll("[data-fmt]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const ta = document.getElementById("cz-q-body");
+            if (!ta) return;
+            const snippets = {
+              heading: "\n1. Mục mới:\n",
+              bullet: "\n• Ý chính mới",
+              vd: "\nVD: Ví dụ minh họa thực tiễn...",
+              luuy: "\nLưu ý: Điểm cần nhớ khi thi..."
             };
-            rebuildMergedData();
-            state.flashcards.order = DATA.questions.map((q) => q.num);
-            buildQuiz();
-            applyVisualSettings();
-            saveProgress();
-            sfxWin();
-            state.customize.statusMsg = "✓ Đã khôi phục dữ liệu sao lưu thành công!";
-            render(false);
-          } catch {
-            window.alert("Tệp JSON sao lưu không hợp lệ!");
+            const ins = snippets[btn.dataset.fmt] || "";
+            const pos = ta.selectionStart || ta.value.length;
+            ta.value = ta.value.slice(0, pos) + ins + ta.value.slice(pos);
+            ta.focus();
+          });
+        });
+
+        document.getElementById("cz-q-save")?.addEventListener("click", () => {
+          const num = state.customize.selectedQNum;
+          const currQ = getQuestion(num);
+          if (!currQ) return;
+
+          const title = document.getElementById("cz-q-title")?.value.trim() || currQ.title;
+          const day = Number(document.getElementById("cz-q-day")?.value) || currQ.day;
+          const type = document.getElementById("cz-q-type")?.value || currQ.type;
+          const outlineRaw = document.getElementById("cz-q-outline")?.value || "";
+          const kwRaw = document.getElementById("cz-q-keywords")?.value || "";
+          const bodyRaw = document.getElementById("cz-q-body")?.value || "";
+
+          const outline = outlineRaw.split(/\r?\n/).map((x) => x.trim()).filter(Boolean);
+          const keywords = kwRaw.split(",").map((x) => x.trim()).filter(Boolean);
+          const html = simpleTextToHtml(bodyRaw);
+
+          if (currQ.isCustom) {
+            const idx = state.progress.extraQuestions.findIndex((x) => Number(x.num) === num);
+            if (idx >= 0) {
+              state.progress.extraQuestions[idx] = { num, day, type, title, outline, keywords, html };
+            }
+          } else {
+            state.progress.customQuestions[num] = { day, type, title, outline, keywords, html };
           }
-        };
-        reader.readAsText(file);
+
+          rebuildMergedData();
+          state.customize.statusMsg = `✓ Đã lưu thay đổi cho Câu ${num}!`;
+          sfxWin();
+          saveProgress();
+          slideCzSub(false);
+        });
+
+        document.getElementById("cz-q-preview")?.addEventListener("click", () => {
+          const currQ = getQuestion(state.customize.selectedQNum);
+          if (currQ) setView("study", { dayFilter: currQ.day, activeNum: currQ.num });
+        });
+
+        document.getElementById("cz-q-restore")?.addEventListener("click", () => {
+          const num = state.customize.selectedQNum;
+          const currQ = getQuestion(num);
+          if (!currQ) return;
+          if (currQ.isCustom) {
+            if (!window.confirm(`Xóa Câu ${num} bạn đã thêm?`)) return;
+            state.progress.extraQuestions = state.progress.extraQuestions.filter((x) => Number(x.num) !== num);
+            state.customize.selectedQNum = 1;
+          } else {
+            if (!window.confirm(`Khôi phục Câu ${num} về đúng nguyên bản ban đầu?`)) return;
+            delete state.progress.customQuestions[num];
+          }
+          rebuildMergedData();
+          state.flashcards.order = DATA.questions.map((q) => q.num);
+          state.customize.statusMsg = "Đã khôi phục về nguyên bản!";
+          sfxClick();
+          saveProgress();
+          slideCzSub(false);
+        });
+
+        // Tab 3: Quiz Editor & Backup
+        document.getElementById("cz-qz-select")?.addEventListener("change", (e) => {
+          state.customize.selectedQuizId = e.target.value;
+          state.customize.statusMsg = "";
+          slideCzSub(false);
+        });
+
+        document.getElementById("cz-qz-add")?.addEventListener("click", () => {
+          sfxClick();
+          const extra = Array.isArray(state.progress.customQuiz.__extra) ? state.progress.customQuiz.__extra : [];
+          const newId = `qz_custom_${Date.now()}`;
+          extra.push({
+            id: newId,
+            day: 1,
+            q: "Câu hỏi trắc nghiệm mới?",
+            opts: ["Đáp án A", "Đáp án B", "Đáp án C", "Đáp án D"],
+            ans: 0,
+            exp: "Giải thích ngắn gọn..."
+          });
+          state.progress.customQuiz.__extra = extra;
+          rebuildMergedData();
+          buildQuiz();
+          state.customize.selectedQuizId = newId;
+          state.customize.statusMsg = "Đã thêm câu test mới!";
+          saveProgress();
+          slideCzSub(false);
+        });
+
+        document.getElementById("cz-qz-save")?.addEventListener("click", () => {
+          const id = state.customize.selectedQuizId;
+          const day = Number(document.getElementById("cz-qz-day")?.value) || 1;
+          const q = document.getElementById("cz-qz-q")?.value.trim() || "";
+          const opts = [0, 1, 2, 3].map((i) => document.getElementById(`cz-qz-opt-${i}`)?.value.trim() || `Đáp án ${i + 1}`);
+          const ansChecked = document.querySelector('input[name="cz-qz-ans"]:checked');
+          const ans = ansChecked ? Number(ansChecked.value) : 0;
+          const exp = document.getElementById("cz-qz-exp")?.value.trim() || "";
+
+          if (id.startsWith("qz_custom_")) {
+            const extra = state.progress.customQuiz.__extra || [];
+            const idx = extra.findIndex((x) => x.id === id);
+            if (idx >= 0) extra[idx] = { id, day, q, opts, ans, exp };
+          } else {
+            state.progress.customQuiz[id] = { day, q, opts, ans, exp };
+          }
+
+          rebuildMergedData();
+          buildQuiz();
+          state.customize.statusMsg = "✓ Đã lưu câu trắc nghiệm!";
+          sfxWin();
+          saveProgress();
+          slideCzSub(false);
+        });
+
+        document.getElementById("cz-export-btn")?.addEventListener("click", () => {
+          sfxClick();
+          const blob = new Blob([JSON.stringify(state.progress, null, 2)], { type: "application/json" });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = `cpqt-quest-backup-${new Date().toISOString().slice(0, 10)}.json`;
+          a.click();
+          URL.revokeObjectURL(url);
+        });
+
+        document.getElementById("cz-import-input")?.addEventListener("change", (e) => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            try {
+              const parsed = JSON.parse(String(reader.result || "{}"));
+              const base = defaultProgress();
+              state.progress = {
+                ...base,
+                ...parsed,
+                settings: { ...defaultSettings(), ...(parsed.settings || {}) }
+              };
+              rebuildMergedData();
+              state.flashcards.order = DATA.questions.map((q) => q.num);
+              buildQuiz();
+              applyVisualSettings();
+              saveProgress();
+              sfxWin();
+              state.customize.statusMsg = "✓ Đã khôi phục dữ liệu sao lưu thành công!";
+              slideCzSub(false);
+            } catch {
+              window.alert("Tệp JSON sao lưu không hợp lệ!");
+            }
+          };
+          reader.readAsText(file);
+        });
+      };
+
+      requestAnimationFrame(() => updateCustomizePill(false));
+      bindCzPanelEvents();
+
+      document.querySelectorAll("[data-cz-tab]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const prevTab = state.customize.tab;
+          const nextTab = btn.dataset.czTab;
+          if (prevTab === nextTab) return;
+          sfxClick();
+          const dir = CZ_TAB_ORDER.indexOf(nextTab) > CZ_TAB_ORDER.indexOf(prevTab) ? "forward" : "backward";
+          state.customize.tab = nextTab;
+          state.customize.statusMsg = "";
+          document.querySelectorAll("#cz-subtabs .subtab-btn").forEach((b) => {
+            b.classList.toggle("active", b.dataset.czTab === nextTab);
+          });
+          updateCustomizePill(true);
+          slideCzSub(dir);
+        });
       });
     }
   }
@@ -2431,6 +2521,8 @@
     });
 
     render(false);
+    updateLiquidPills(false);
+    window.addEventListener("resize", () => updateLiquidPills(false));
 
     try {
       window.Capacitor?.Plugins?.SplashScreen?.hide();
