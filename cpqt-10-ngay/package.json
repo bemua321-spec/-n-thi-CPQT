@@ -1,0 +1,20 @@
+{
+  "name": "cpqt-quest-ios",
+  "version": "1.0.0",
+  "description": "CPQT Quest — Ứng dụng ôn thi Công pháp quốc tế (91 câu chuẩn) phong cách Pixel RPG, đóng gói Capacitor iOS (.ipa)",
+  "private": true,
+  "scripts": {
+    "prepare:www": "node scripts/prepare-www.js",
+    "ios:sync": "npm run prepare:www && npx cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/haptics": "^6.0.1",
+    "@capacitor/ios": "^6.1.2",
+    "@capacitor/splash-screen": "^6.0.1",
+    "@capacitor/status-bar": "^6.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

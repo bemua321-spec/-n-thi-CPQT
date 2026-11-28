@@ -1,0 +1,26 @@
+{
+  "name": "CPQT Quest — Ôn Thi Công Pháp Quốc Tế",
+  "short_name": "CPQT Quest",
+  "description": "Ứng dụng ôn thi vấn đáp Công pháp quốc tế (91 câu chuẩn ĐH Luật Hà Nội) phong cách Pixel RPG, lộ trình 10 ngày, hỗ trợ offline trên iOS.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#1d093d",
+  "theme_color": "#240a48",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
