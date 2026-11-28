@@ -149,12 +149,14 @@
     quiz: {
       dayFilter: "all",
       modeFilter: "all", // all | review
+      limit: "20",       // 10 | 20 | all
       questions: [],
       index: 0,
       selected: null,
       revealed: false,
       correctCount: 0,
-      answeredCount: 0
+      answeredCount: 0,
+      wrongItems: []     // [{ item, selected }]
     },
     customize: {
       tab: "theme",     // theme | questions | quiz
@@ -432,7 +434,7 @@
     });
     const quizCorrect = Object.values(state.progress.quizAnswers).filter((x) => x.correct).length;
     const xp = mastered * 10 + quizCorrect * 5;
-    const level = Math.min(10, Math.floor(xp / 90) + 1);
+    const level = Math.min(10, Math.floor(xp / 150) + 1);
     const rank = LEVEL_TITLES[level - 1] || "TẬP SỰ";
     const pct = total ? Math.round((mastered / total) * 100) : 0;
     return { total, mastered, vague, unseen: total - mastered - vague, pct, xp, level, rank, quizCorrect };
@@ -646,6 +648,7 @@
     document.querySelectorAll(".nav-btn, .bottom-tab-btn").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.view === viewName);
     });
+    document.getElementById("mobile-quiz-btn")?.classList.toggle("active", viewName === "quiz");
     updateLiquidPills(true);
     closeMobileMenu();
     if (window.scrollY > 8) {
@@ -961,6 +964,7 @@
         if (!q) return false;
         if (state.flashcards.dayFilter !== "all" && q.day !== Number(state.flashcards.dayFilter)) return false;
         if (state.flashcards.modeFilter === "unmastered" && getMastery(q.num) === "mastered") return false;
+        if (state.flashcards.modeFilter === "vague" && getMastery(q.num) !== "vague") return false;
         if (state.flashcards.modeFilter === "starred" && !state.progress.starred.includes(q.num)) return false;
         return true;
       });
@@ -1048,6 +1052,7 @@
         <select class="select" id="fc-mode-filter">
           <option value="all" ${state.flashcards.modeFilter === "all" ? "selected" : ""}>Tất cả thẻ</option>
           <option value="unmastered" ${state.flashcards.modeFilter === "unmastered" ? "selected" : ""}>Chưa thuộc</option>
+          <option value="vague" ${state.flashcards.modeFilter === "vague" ? "selected" : ""}>Chỉ câu mơ hồ 🤔</option>
           <option value="starred" ${state.flashcards.modeFilter === "starred" ? "selected" : ""}>Gắn sao ⭐</option>
         </select>
         <button class="btn btn-outline btn-sm" id="fc-shuffle-btn">🔀 Xáo trộn</button>
@@ -1091,11 +1096,20 @@
       if (!state.oral.timerRunning) return;
       state.oral.secondsLeft -= 1;
       const pill = document.getElementById("oral-timer-pill");
+      if (state.oral.secondsLeft <= 0) {
+        stopOralTimer();
+        if (pill) {
+          pill.textContent = "⏰ Hết giờ!";
+          pill.classList.add("urgent");
+        }
+        sfxWin();
+        showXpToast("⏰ Hết giờ chuẩn bị — Bắt đầu trình bày!");
+        return;
+      }
       if (pill) {
         pill.textContent = `⏱️ ${formatTime(state.oral.secondsLeft)}`;
         pill.classList.toggle("urgent", state.oral.secondsLeft <= 60);
       }
-      if (state.oral.secondsLeft <= 0) stopOralTimer();
     }, 1000);
 
     sfxWin();
@@ -1114,7 +1128,15 @@
             <h3 style="margin-top:0;">Lịch sử bốc đề gần đây</h3>
             <ul class="outline-list">
               ${state.progress.oralHistory
-                .map((h) => `<li><strong>${escapeHtml(h.date)}</strong> — Bốc Câu ${h.nums.join(", ")} · Đạt ${h.masteredCount}/${h.total}</li>`)
+                .map((h) => {
+                  const noteEntries = h.notes ? Object.entries(h.notes) : [];
+                  const notesHtml = noteEntries.length
+                    ? `<details class="oral-notes-details"><summary>Xem dàn ý nháp (${noteEntries.length} câu)</summary><ul class="outline-list" style="margin-top:6px;">${noteEntries
+                        .map(([n, txt]) => `<li><strong>Câu ${escapeHtml(n)}:</strong> ${escapeHtml(txt)}</li>`)
+                        .join("")}</ul></details>`
+                    : "";
+                  return `<li><strong>${escapeHtml(h.date)}</strong> — Bốc Câu ${h.nums.join(", ")} · Đạt ${h.masteredCount}/${h.total}${notesHtml}</li>`;
+                })
                 .join("")}
             </ul>
           </div>
@@ -1221,17 +1243,25 @@
   }
 
   // ==================== VIEW 5: QUICK QUIZ ====================
-  function buildQuiz() {
-    let pool = DATA.quickQuiz.filter((x) => state.quiz.dayFilter === "all" || x.day === Number(state.quiz.dayFilter));
-    if (state.quiz.modeFilter === "review") {
+  function buildQuiz(customPool) {
+    let pool = Array.isArray(customPool)
+      ? customPool.slice()
+      : DATA.quickQuiz.filter((x) => state.quiz.dayFilter === "all" || x.day === Number(state.quiz.dayFilter));
+    if (!Array.isArray(customPool) && state.quiz.modeFilter === "review") {
       pool = pool.filter((x) => !state.progress.quizAnswers[x.id]?.correct);
     }
-    state.quiz.questions = shuffle(pool);
+    let mixed = shuffle(pool);
+    const lim = Number(state.quiz.limit);
+    if (!Array.isArray(customPool) && lim > 0) {
+      mixed = mixed.slice(0, lim);
+    }
+    state.quiz.questions = mixed;
     state.quiz.index = 0;
     state.quiz.selected = null;
     state.quiz.revealed = false;
     state.quiz.correctCount = 0;
     state.quiz.answeredCount = 0;
+    state.quiz.wrongItems = [];
   }
 
   function renderQuizBody() {
@@ -1252,11 +1282,36 @@
     }
     if (state.quiz.index >= list.length) {
       const pct = state.quiz.answeredCount ? Math.round((state.quiz.correctCount / state.quiz.answeredCount) * 100) : 0;
+      const wrongList = state.quiz.wrongItems || [];
+      const letters = ["A", "B", "C", "D"];
+      const reviewHtml = wrongList.length
+        ? `
+          <div class="quiz-review-list">
+            <h3 style="margin:6px 0 2px; font-size:1rem;">📌 Điểm lại ${wrongList.length} câu vừa làm chưa đúng</h3>
+            ${wrongList
+              .map(
+                ({ item, selected }) => `
+              <div class="quiz-review-item">
+                <div style="font-weight:750; margin-bottom:5px;">[Ngày ${item.day}] ${escapeHtml(item.q)}</div>
+                <div style="color:var(--danger);">✗ Bạn chọn (${letters[selected]}): ${escapeHtml(item.opts[selected] || "")}</div>
+                <div style="color:var(--success); margin-top:2px;">✓ Đáp án đúng (${letters[item.ans]}): ${escapeHtml(item.opts[item.ans] || "")}</div>
+                <div style="color:var(--text-soft); margin-top:4px;">💡 ${escapeHtml(item.exp)}</div>
+              </div>
+            `
+              )
+              .join("")}
+          </div>
+        `
+        : "";
       return `
-        <div class="card" style="max-width:700px; text-align:center; padding:34px 20px;">
+        <div class="card" style="max-width:760px; text-align:center; padding:30px 22px;">
           <h2 style="margin-top:0;">🎉 Hoàn thành bài test!</h2>
-          <p style="font-size:1.12rem;">Đúng <strong>${state.quiz.correctCount} / ${state.quiz.answeredCount}</strong> câu (${pct}%).</p>
-          <button class="btn btn-primary" id="qz-restart-btn">Làm lượt mới</button>
+          <p style="font-size:1.12rem; margin-bottom:16px;">Đúng <strong>${state.quiz.correctCount} / ${state.quiz.answeredCount}</strong> câu (${pct}%) · <strong>+${state.quiz.correctCount * 5} XP</strong></p>
+          <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:10px;">
+            <button class="btn btn-primary" id="qz-restart-btn">Làm lượt mới</button>
+            ${wrongList.length ? `<button class="btn btn-warning" id="qz-retry-wrong-btn">🔁 Làm lại ${wrongList.length} câu vừa sai</button>` : ""}
+          </div>
+          ${reviewHtml}
         </div>
       `;
     }
@@ -1323,6 +1378,11 @@
         <select class="select" id="qz-mode-filter">
           <option value="all" ${state.quiz.modeFilter === "all" ? "selected" : ""}>Tất cả câu</option>
           <option value="review" ${state.quiz.modeFilter === "review" ? "selected" : ""}>Chưa đúng / Chưa làm</option>
+        </select>
+        <select class="select" id="qz-limit-filter">
+          <option value="10" ${state.quiz.limit === "10" ? "selected" : ""}>10 câu / lượt</option>
+          <option value="20" ${state.quiz.limit === "20" ? "selected" : ""}>20 câu / lượt</option>
+          <option value="all" ${state.quiz.limit === "all" ? "selected" : ""}>Tất cả câu trong mục</option>
         </select>
         <button class="btn btn-outline btn-sm" id="qz-shuffle-btn">🔀 Trộn lại</button>
       </div>
@@ -2099,11 +2159,17 @@
         sfxClick();
         stopOralTimer();
         const masteredCount = state.oral.drawnNums.filter((n) => getMastery(n) === "mastered").length;
+        const notes = {};
+        state.oral.drawnNums.forEach((n) => {
+          const val = (state.oral.drafts[n] || "").trim();
+          if (val) notes[n] = val.slice(0, 400);
+        });
         state.progress.oralHistory.unshift({
           date: new Date().toLocaleString("vi-VN"),
           nums: state.oral.drawnNums.slice(),
           masteredCount,
-          total: state.oral.drawnNums.length
+          total: state.oral.drawnNums.length,
+          notes
         });
         state.progress.oralHistory = state.progress.oralHistory.slice(0, 10);
         saveProgress();
@@ -2128,6 +2194,7 @@
             state.quiz.revealed = true;
             state.quiz.answeredCount += 1;
             if (ok) state.quiz.correctCount += 1;
+            else state.quiz.wrongItems.push({ item, selected: idx });
             state.progress.quizAnswers[item.id] = { selected: idx, correct: ok };
             saveProgress();
             slideQzSub(false);
@@ -2144,6 +2211,14 @@
           sfxClick();
           buildQuiz();
           slideQzSub("backward");
+        });
+        document.getElementById("qz-retry-wrong-btn")?.addEventListener("click", () => {
+          sfxClick();
+          const retryPool = (state.quiz.wrongItems || []).map((w) => w.item);
+          if (retryPool.length > 0) {
+            buildQuiz(retryPool);
+            slideQzSub("backward");
+          }
         });
         document.getElementById("qz-all-mode-btn")?.addEventListener("click", () => {
           sfxClick();
@@ -2169,6 +2244,11 @@
       });
       document.getElementById("qz-mode-filter")?.addEventListener("change", (e) => {
         state.quiz.modeFilter = e.target.value;
+        buildQuiz();
+        slideQzSub("forward");
+      });
+      document.getElementById("qz-limit-filter")?.addEventListener("change", (e) => {
+        state.quiz.limit = e.target.value;
         buildQuiz();
         slideQzSub("forward");
       });
@@ -2522,7 +2602,30 @@
       document.getElementById("ios-guide-btn")?.style.setProperty("display", "none");
       document.getElementById("mobile-ios-btn")?.style.setProperty("display", "none");
     } else if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-      navigator.serviceWorker.register("./sw.js").catch(() => {});
+      const hadController = Boolean(navigator.serviceWorker.controller);
+      let lastUpdateCheck = 0;
+      navigator.serviceWorker.register("./sw.js").then((reg) => {
+        document.addEventListener("visibilitychange", () => {
+          if (document.visibilityState === "visible" && Date.now() - lastUpdateCheck > 300000) {
+            lastUpdateCheck = Date.now();
+            reg.update().catch(() => {});
+          }
+        });
+      }).catch(() => {});
+
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        if (!hadController) return;
+        const pill = document.getElementById("sw-update-pill");
+        if (pill) {
+          pill.hidden = false;
+          requestAnimationFrame(() => pill.classList.add("show"));
+        }
+      });
+
+      document.getElementById("sw-update-pill")?.addEventListener("click", () => {
+        sfxClick();
+        location.reload();
+      });
     }
 
     document.getElementById("reset-btn")?.addEventListener("click", () => {

@@ -1243,6 +1243,63 @@ button, input, select, textarea {
   transform: translate3d(0, 0, 0);
 }
 
+/* SW Update Pill */
+.sw-update-pill {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 96;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-pill-border);
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px) saturate(185%);
+  -webkit-backdrop-filter: blur(20px) saturate(185%);
+  color: var(--text);
+  font-weight: 800;
+  font-size: 0.85rem;
+  box-shadow: var(--glass-shadow);
+  cursor: pointer;
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition: opacity 0.22s ease, transform 0.28s cubic-bezier(0.32, 1.18, 0.44, 1);
+}
+
+.sw-update-pill.show {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Quiz Review Summary */
+.quiz-review-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+  text-align: left;
+}
+
+.quiz-review-item {
+  background: var(--surface-2);
+  border: 1.5px solid var(--border);
+  border-left: 4px solid var(--danger);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.oral-notes-details {
+  margin-top: 6px;
+  font-size: 0.86rem;
+  color: var(--text-soft);
+}
+
+.oral-notes-details summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--primary);
+}
+
 /* Modals */
 .modal-overlay {
   position: fixed;
@@ -1358,6 +1415,22 @@ button, .btn, .nav-btn, .q-nav-item, .opt-btn, .fc-card, .bottom-tab-btn {
     border-radius: 12px;
     border: 1px solid var(--glass-border);
     background: rgba(255, 255, 255, 0.12);
+    transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+  }
+  .topbar-mobile .icon-btn.active {
+    background: var(--primary-soft);
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .sw-update-pill {
+    left: 50%;
+    right: auto;
+    bottom: calc(84px + env(safe-area-inset-bottom));
+    transform: translate3d(-50%, 14px, 0);
+    white-space: nowrap;
+  }
+  .sw-update-pill.show {
+    transform: translate3d(-50%, 0, 0);
   }
   .main {
     margin-left: 0;
