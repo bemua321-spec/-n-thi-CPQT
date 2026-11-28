@@ -148,6 +148,7 @@
     },
     quiz: {
       dayFilter: "all",
+      modeFilter: "all", // all | review
       questions: [],
       index: 0,
       selected: null,
@@ -158,7 +159,7 @@
     customize: {
       tab: "theme",     // theme | questions | quiz
       selectedQNum: 1,
-      selectedQuizId: BASE_PACK.quickQuiz?.[0]?.id || "qz1",
+      selectedQuizId: BASE_PACK.quickQuiz?.[0]?.id || "qz_d1_01",
       statusMsg: ""
     }
   };
@@ -238,6 +239,17 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#39;");
+  }
+
+  function formatOutlineHtml(raw) {
+    const text = String(raw || "").trim();
+    const colonIdx = text.indexOf(":");
+    if (colonIdx > 0 && colonIdx <= 60) {
+      const head = text.slice(0, colonIdx + 1);
+      const rest = text.slice(colonIdx + 1);
+      return `<strong>${escapeHtml(head)}</strong>${escapeHtml(rest)}`;
+    }
+    return escapeHtml(text);
   }
 
   function saveProgress() {
@@ -661,6 +673,7 @@
     const daysHtml = DATA.days
       .map((d) => {
         const dayQuestions = DATA.questions.filter((q) => q.day === d.day);
+        const dayQuizCount = DATA.quickQuiz.filter((x) => x.day === d.day).length;
         const dayMastered = dayQuestions.filter((q) => getMastery(q.num) === "mastered").length;
         const dayVague = dayQuestions.filter((q) => getMastery(q.num) === "vague").length;
         const pct = dayQuestions.length ? Math.round((dayMastered / dayQuestions.length) * 100) : 0;
@@ -697,7 +710,7 @@
                 🗂️ Thẻ lật
               </button>
               <button class="btn btn-soft btn-sm" data-quiz-day="${d.day}">
-                ⚡ Test 3 câu
+                ⚡ Test ${dayQuizCount} câu
               </button>
               ${dayVague > 0 ? `<span class="badge badge-warning">${dayVague} mơ hồ</span>` : ""}
             </div>
@@ -867,7 +880,7 @@
               <span style="font-size:0.78rem; font-weight:600; color:var(--text-soft);">${escapeHtml(dayObj?.subtitle || "")}</span>
             </div>
             <ul class="outline-list">
-              ${current.outline.map((o) => `<li>${escapeHtml(o)}</li>`).join("")}
+              ${current.outline.map((o) => `<li>${formatOutlineHtml(o)}</li>`).join("")}
             </ul>
             ${
               current.keywords.length
@@ -992,8 +1005,8 @@
                 <span class="badge badge-primary">Khung ý — Câu ${q.num}</span>
                 <button class="btn btn-sm btn-outline" id="fc-open-full" data-fc-q="${q.num}">Mở bài đầy đủ ↗</button>
               </div>
-              <ul class="outline-list" style="margin:auto 0;">
-                ${q.outline.map((o) => `<li>${escapeHtml(o)}</li>`).join("")}
+              <ul class="outline-list">
+                ${q.outline.map((o) => `<li>${formatOutlineHtml(o)}</li>`).join("")}
               </ul>
               ${
                 q.keywords.length
@@ -1179,7 +1192,7 @@
             </div>
             ${
               hintOpen
-                ? `<div class="memory-box" style="margin-top:12px; margin-bottom:0;"><ul class="outline-list">${q.outline.map((o) => `<li>${escapeHtml(o)}</li>`).join("")}</ul></div>`
+                ? `<div class="memory-box" style="margin-top:12px; margin-bottom:0;"><ul class="outline-list">${q.outline.map((o) => `<li>${formatOutlineHtml(o)}</li>`).join("")}</ul></div>`
                 : ""
             }
             ${
@@ -1209,7 +1222,10 @@
 
   // ==================== VIEW 5: QUICK QUIZ ====================
   function buildQuiz() {
-    const pool = DATA.quickQuiz.filter((x) => state.quiz.dayFilter === "all" || x.day === Number(state.quiz.dayFilter));
+    let pool = DATA.quickQuiz.filter((x) => state.quiz.dayFilter === "all" || x.day === Number(state.quiz.dayFilter));
+    if (state.quiz.modeFilter === "review") {
+      pool = pool.filter((x) => !state.progress.quizAnswers[x.id]?.correct);
+    }
     state.quiz.questions = shuffle(pool);
     state.quiz.index = 0;
     state.quiz.selected = null;
@@ -1223,6 +1239,15 @@
     const list = state.quiz.questions;
 
     if (list.length === 0) {
+      if (state.quiz.modeFilter === "review") {
+        return `
+          <div class="card" style="max-width:700px; text-align:center; padding:30px 20px;">
+            <h3 style="margin-top:0;">🎉 Bạn đã trả lời đúng toàn bộ câu trong mục này!</h3>
+            <p class="page-sub">Chuyển sang "Tất cả câu" để ôn luyện lại toàn bộ ngân hàng câu hỏi.</p>
+            <button class="btn btn-primary" id="qz-all-mode-btn">Xem tất cả câu</button>
+          </div>
+        `;
+      }
       return `<div class="card">Chưa có câu test cho bộ lọc này.</div>`;
     }
     if (state.quiz.index >= list.length) {
@@ -1277,20 +1302,27 @@
   function renderQuiz() {
     if (state.quiz.questions.length === 0) buildQuiz();
     const dayOpts = DATA.days
-      .map((d) => `<option value="${d.day}" ${state.quiz.dayFilter === String(d.day) ? "selected" : ""}>Ngày ${d.day}</option>`)
+      .map((d) => {
+        const cnt = DATA.quickQuiz.filter((x) => x.day === d.day).length;
+        return `<option value="${d.day}" ${state.quiz.dayFilter === String(d.day) ? "selected" : ""}>Ngày ${d.day} (${cnt} câu)</option>`;
+      })
       .join("");
 
     return `
       <div class="page-head">
         <div>
-          <h1 class="page-title">Test nhanh củng cố (${DATA.quickQuiz.length} câu)</h1>
-          <p class="page-sub">Kiểm tra phản xạ nhanh sau mỗi ngày học.</p>
+          <h1 class="page-title">Test nhanh Active Recall (${DATA.quickQuiz.length} câu)</h1>
+          <p class="page-sub">Câu hỏi tư duy tình huống &amp; phân biệt bẫy khái niệm sát tài liệu.</p>
         </div>
       </div>
       <div class="toolbar">
         <select class="select" id="qz-day-filter">
-          <option value="all" ${state.quiz.dayFilter === "all" ? "selected" : ""}>Tổng hợp cả 10 ngày</option>
+          <option value="all" ${state.quiz.dayFilter === "all" ? "selected" : ""}>Tổng hợp cả 10 ngày (${DATA.quickQuiz.length} câu)</option>
           ${dayOpts}
+        </select>
+        <select class="select" id="qz-mode-filter">
+          <option value="all" ${state.quiz.modeFilter === "all" ? "selected" : ""}>Tất cả câu</option>
+          <option value="review" ${state.quiz.modeFilter === "review" ? "selected" : ""}>Chưa đúng / Chưa làm</option>
         </select>
         <button class="btn btn-outline btn-sm" id="qz-shuffle-btn">🔀 Trộn lại</button>
       </div>
@@ -2113,6 +2145,14 @@
           buildQuiz();
           slideQzSub("backward");
         });
+        document.getElementById("qz-all-mode-btn")?.addEventListener("click", () => {
+          sfxClick();
+          state.quiz.modeFilter = "all";
+          const modeSel = document.getElementById("qz-mode-filter");
+          if (modeSel) modeSel.value = "all";
+          buildQuiz();
+          slideQzSub("forward");
+        });
       };
 
       const slideQzSub = (dir) => {
@@ -2124,6 +2164,11 @@
       bindQzSubEvents();
       document.getElementById("qz-day-filter")?.addEventListener("change", (e) => {
         state.quiz.dayFilter = e.target.value;
+        buildQuiz();
+        slideQzSub("forward");
+      });
+      document.getElementById("qz-mode-filter")?.addEventListener("change", (e) => {
+        state.quiz.modeFilter = e.target.value;
         buildQuiz();
         slideQzSub("forward");
       });

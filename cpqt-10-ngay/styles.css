@@ -852,10 +852,16 @@ button, input, select, textarea {
   margin: 0;
   padding-left: 20px;
   font-size: 0.91rem;
+  line-height: 1.56;
 }
 
 .outline-list li {
-  margin-bottom: 5px;
+  margin-bottom: 6px;
+}
+
+.outline-list li strong {
+  color: var(--text);
+  font-weight: 760;
 }
 
 .kw-row {
@@ -965,7 +971,7 @@ button, input, select, textarea {
 
 .fc-card {
   position: relative;
-  min-height: 340px;
+  min-height: clamp(395px, 56vh, 480px);
   transform-style: preserve-3d;
   transition: transform 0.44s cubic-bezier(0.22, 1, 0.36, 1);
   cursor: pointer;
@@ -990,11 +996,18 @@ button, input, select, textarea {
   flex-direction: column;
   justify-content: space-between;
   overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .fc-back {
   transform: rotateY(180deg);
   background: var(--surface-solid);
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.fc-back .outline-list {
+  margin: 2px 0 auto;
 }
 
 .fc-front-title {
@@ -1352,6 +1365,12 @@ button, .btn, .nav-btn, .q-nav-item, .opt-btn, .fc-card, .bottom-tab-btn {
   }
   .study-reader {
     padding: 16px 14px;
+  }
+  .fc-card {
+    min-height: clamp(355px, 50vh, 450px);
+  }
+  .fc-face {
+    padding: 18px 16px;
   }
   .input, .select, .textarea {
     font-size: 16px;
