@@ -1,0 +1,7 @@
+node_modules/
+www/
+ios/
+build_ios/
+ipa_out/
+*.ipa
+.DS_Store
