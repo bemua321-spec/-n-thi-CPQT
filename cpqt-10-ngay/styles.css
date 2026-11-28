@@ -1469,17 +1469,47 @@ button, .btn, .nav-btn, .q-nav-item, .opt-btn, .fc-card, .bottom-tab-btn {
     margin-left: 0;
     padding: calc(70px + env(safe-area-inset-top)) 14px calc(102px + env(safe-area-inset-bottom));
   }
+  .page-head {
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    gap: 10px;
+  }
+  .page-title {
+    font-size: 1.2rem;
+  }
+  .page-sub {
+    font-size: 0.8rem;
+    line-height: 1.35;
+    margin-top: 2px;
+  }
+  .toolbar {
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .toolbar .select {
+    min-width: 0;
+    flex: 1 1 130px;
+    padding: 7px 10px;
+  }
   .study-reader {
     padding: 16px 14px;
   }
   .fc-stage {
-    margin: 10px 0 14px;
+    margin: 8px 0 10px;
   }
   .fc-card {
-    min-height: clamp(275px, 39vh, 365px);
+    min-height: clamp(210px, 29vh, 275px);
   }
   .fc-face {
-    padding: 18px 16px;
+    padding: 16px 15px;
+  }
+  .fc-wrap .fc-actions {
+    gap: 7px;
+  }
+  .fc-wrap .fc-actions .btn {
+    padding: 7px 10px;
+    font-size: 0.82rem;
+    border-radius: 10px;
   }
   .input, .select, .textarea {
     font-size: 16px;
@@ -1586,4 +1616,11 @@ button, .btn, .nav-btn, .q-nav-item, .opt-btn, .fc-card, .bottom-tab-btn {
   .bottom-tab-btn.active .bt-ico {
     transform: translate3d(0, -1px, 0) scale(1.16);
   }
+}
+
+.fc-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
 }

@@ -1023,7 +1023,7 @@
           </div>
         </div>
 
-        <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:10px;">
+        <div class="fc-actions">
           <button class="btn btn-outline" id="fc-prev-btn" ${state.flashcards.index === 0 ? "disabled" : ""}>← Trước</button>
           <button class="btn btn-warning" id="fc-vague-btn">🤔 Mơ hồ</button>
           <button class="btn btn-success" id="fc-master-btn">✅ Thuộc (+10 XP)</button>
