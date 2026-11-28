@@ -1,0 +1,86 @@
+name: Build CPQT Quest iOS (.ipa)
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+defaults:
+  run:
+    working-directory: cpqt-10-ngay
+
+jobs:
+  build-ios-ipa:
+    name: Build Unsigned iOS IPA (WKWebView Optimized)
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install Capacitor & iOS Plugins
+        run: npm install
+
+      - name: Prepare web bundle (www/)
+        run: npm run prepare:www
+
+      - name: Add iOS Native Project (Capacitor)
+        run: npx cap add ios
+
+      - name: Configure iOS AppIcon (1024x1024) & Display Settings
+        run: |
+          ICON_DIR="ios/App/App/Assets.xcassets/AppIcon.appiconset"
+          mkdir -p "$ICON_DIR"
+          cp assets/icon-1024.png "$ICON_DIR/AppIcon-512@2x.png"
+          node -e '
+            const fs = require("fs");
+            const json = {
+              images: [{ filename: "AppIcon-512@2x.png", idiom: "universal", platform: "ios", size: "1024x1024" }],
+              info: { author: "xcode", version: 1 }
+            };
+            fs.writeFileSync(process.argv[1], JSON.stringify(json, null, 2));
+          ' "$ICON_DIR/Contents.json"
+
+          PLIST="ios/App/App/Info.plist"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName CPQT Quest" "$PLIST" || true
+          /usr/libexec/PlistBuddy -c "Add :UIViewControllerBasedStatusBarAppearance bool false" "$PLIST" || \
+            /usr/libexec/PlistBuddy -c "Set :UIViewControllerBasedStatusBarAppearance false" "$PLIST"
+
+      - name: Sync Capacitor iOS
+        run: npx cap sync ios
+
+      - name: Build Release iOS App (Unsigned)
+        run: |
+          xcodebuild \
+            -workspace ios/App/App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build_ios \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            ENABLE_BITCODE=NO \
+            SWIFT_OPTIMIZATION_LEVEL="-O" \
+            build
+
+      - name: Package CPQT-Quest-iOS.ipa
+        run: |
+          mkdir -p ipa_out/Payload
+          cp -R build_ios/Build/Products/Release-iphoneos/App.app ipa_out/Payload/
+          cd ipa_out
+          zip -qry ../CPQT-Quest-iOS.ipa Payload
+          cd ..
+          ls -lh CPQT-Quest-iOS.ipa
+
+      - name: Upload CPQT-Quest-iOS.ipa Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CPQT-Quest-iOS-IPA
+          path: cpqt-10-ngay/CPQT-Quest-iOS.ipa
+          retention-days: 30
