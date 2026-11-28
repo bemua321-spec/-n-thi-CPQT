@@ -1,4 +1,4 @@
-const CACHE_NAME = "cpqt-10-ngay-v10";
+const CACHE_NAME = "cpqt-10-ngay-v11";
 const PRECACHE_URLS = [
   "./",
   "./index.html",

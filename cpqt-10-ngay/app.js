@@ -1708,7 +1708,7 @@
     const html = getActiveViewMarkup();
     let stage = main.querySelector(":scope > .view-stage");
     if (!stage) {
-      main.innerHTML = `<div class="view-stage"><div class="view-pane is-incoming is-settled">${html}</div></div>`;
+      main.innerHTML = `<div class="view-stage"><div class="view-pane is-incoming is-settled">${html}</div></div><footer class="mobile-copyright">© Bản quyền thuộc về <strong>Lê Xuân Kiên</strong></footer>`;
       bindViewEvents();
       return;
     }
