@@ -1,12 +1,14 @@
-const CACHE_NAME = "cpqt-10-ngay-v13";
+const CACHE_NAME = "cpqt-10-ngay-v17";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
   "./styles.css",
   "./pixel-bg.js",
+  "./motion-engine.js",
   "./app.js",
   "./manifest.webmanifest",
   "./data/study_pack.js",
+  "./data/study_extras.js",
   "./assets/apple-touch-icon.png",
   "./assets/icon-192.png",
   "./assets/icon-512.png",

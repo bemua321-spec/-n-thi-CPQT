@@ -2,6 +2,7 @@
   "use strict";
 
   const BASE_PACK = window.CPQT_STUDY_PACK || { meta: {}, days: [], questions: [], quickQuiz: [] };
+  const EXTRAS = window.CPQT_STUDY_EXTRAS || { daySummaries: [], practicalByQuestion: {}, studyGuide: {} };
   const STORAGE_KEY = "cpqt_quest_state_v2";
   const LEGACY_KEY = "cpqt_10ngay_progress_v1";
 
@@ -28,7 +29,8 @@
     pixelMotion: true,
     skySpeed: 1.0,        // 0.4 .. 2.0
     animStyle: "push",    // push | dissolve | vertical
-    animDur: 420,         // 0 | 300 | 420 | 550
+    animDur: 420,         // 0 | 280 | 420 | 550
+    hzMode: "auto",       // auto | 60 | 120 | 240 (desktop only for 240Hz)
     soundFx: true,
     showHud: true
   });
@@ -37,32 +39,65 @@
     mastery: {},
     starred: [],
     lastQuestionNum: 1,
+    lastStudiedAt: 0,
+    lastStudiedMode: "study",
     quizAnswers: {},
     oralHistory: [],
+    streak: { current: 0, best: 0, lastDate: "" },
+    dailyQuest: { date: "", studyNums: [], quizIds: [], bonusClaimed: false },
+    questBonusXp: 0,
+    blitzBest: 0,
+    unlockedBadges: [],
     settings: defaultSettings(),
     customQuestions: {}, // { [num]: { title, day, type, outline, keywords, html } }
     extraQuestions: [],  // [ { num, title, day, type, outline, keywords, html } ]
     customQuiz: {}       // { [id]: { day, q, opts, ans, exp } }
   });
 
+  function mergeLoadedProgress(parsed) {
+    const base = defaultProgress();
+    const safe = parsed && typeof parsed === "object" ? parsed : {};
+    const mergedSettings = { ...defaultSettings(), ...(safe.settings || {}) };
+    if (mergedSettings.animDur === 240) mergedSettings.animDur = 420;
+    if (mergedSettings.animDur === 140) mergedSettings.animDur = 280;
+    const legacyStudied =
+      safe.lastStudiedAt === undefined &&
+      (Number(safe.lastQuestionNum) > 1 || Object.keys(safe.mastery || {}).length > 0);
+    const rawStreak = safe.streak && typeof safe.streak === "object" ? safe.streak : {};
+    const rawQuest = safe.dailyQuest && typeof safe.dailyQuest === "object" ? safe.dailyQuest : {};
+    return {
+      ...base,
+      ...safe,
+      lastQuestionNum: Number(safe.lastQuestionNum) || 1,
+      lastStudiedAt: Number(safe.lastStudiedAt) || (legacyStudied ? 1 : 0),
+      lastStudiedMode: safe.lastStudiedMode === "flashcards" ? "flashcards" : "study",
+      starred: Array.isArray(safe.starred) ? safe.starred : [],
+      oralHistory: Array.isArray(safe.oralHistory) ? safe.oralHistory : [],
+      extraQuestions: Array.isArray(safe.extraQuestions) ? safe.extraQuestions : [],
+      streak: {
+        current: Number(rawStreak.current) || 0,
+        best: Number(rawStreak.best) || 0,
+        lastDate: typeof rawStreak.lastDate === "string" ? rawStreak.lastDate : ""
+      },
+      dailyQuest: {
+        date: typeof rawQuest.date === "string" ? rawQuest.date : "",
+        studyNums: Array.isArray(rawQuest.studyNums) ? rawQuest.studyNums : [],
+        quizIds: Array.isArray(rawQuest.quizIds) ? rawQuest.quizIds : [],
+        bonusClaimed: Boolean(rawQuest.bonusClaimed)
+      },
+      questBonusXp: Number(safe.questBonusXp) || 0,
+      blitzBest: Number(safe.blitzBest) || 0,
+      unlockedBadges: Array.isArray(safe.unlockedBadges) ? safe.unlockedBadges : [],
+      settings: mergedSettings
+    };
+  }
+
   function loadProgress() {
     try {
       let raw = localStorage.getItem(STORAGE_KEY);
       if (!raw) raw = localStorage.getItem(LEGACY_KEY);
       if (!raw) return defaultProgress();
-      const parsed = JSON.parse(raw);
-      const base = defaultProgress();
-      const mergedSettings = { ...defaultSettings(), ...(parsed.settings || {}) };
-      if (mergedSettings.animDur === 240) mergedSettings.animDur = 420;
-      if (mergedSettings.animDur === 140) mergedSettings.animDur = 280;
-      return {
-        ...base,
-        ...parsed,
-        starred: Array.isArray(parsed.starred) ? parsed.starred : [],
-        oralHistory: Array.isArray(parsed.oralHistory) ? parsed.oralHistory : [],
-        extraQuestions: Array.isArray(parsed.extraQuestions) ? parsed.extraQuestions : [],
-        settings: mergedSettings
-      };
+      return mergeLoadedProgress(JSON.parse(raw));
     } catch {
       return defaultProgress();
     }
@@ -147,6 +182,7 @@
       timerId: null
     },
     quiz: {
+      tab: "normal",     // normal | blitz
       dayFilter: "all",
       modeFilter: "all", // all | review
       limit: "20",       // 10 | 20 | all
@@ -156,19 +192,58 @@
       revealed: false,
       correctCount: 0,
       answeredCount: 0,
-      wrongItems: []     // [{ item, selected }]
+      wrongItems: [],    // [{ item, selected }]
+      blitz: {
+        status: "ready", // ready | playing | done
+        secondsLeft: 60,
+        timerId: null,
+        questions: [],
+        index: 0,
+        score: 0,
+        combo: 0,
+        maxCombo: 0,
+        correctCount: 0,
+        answeredCount: 0,
+        wrongItems: [],
+        lastFlash: null,
+        isNewRecord: false
+      }
+    },
+    summary: {
+      day: 1
+    },
+    guide: {
+      pomoSeconds: 25 * 60,
+      pomoRunning: false,
+      pomoTimerId: null
     },
     customize: {
       tab: "theme",     // theme | questions | quiz
       selectedQNum: 1,
       selectedQuizId: BASE_PACK.quickQuiz?.[0]?.id || "qz_d1_01",
       statusMsg: ""
+    },
+    session: {
+      resumePromptEligible: false,
+      resumePromptDismissed: false
     }
   };
 
   state.progress = loadProgress();
   rebuildMergedData();
   state.flashcards.order = DATA.questions.map((q) => q.num);
+  {
+    const initialLastQ = DATA.questions.find((q) => q.num === Number(state.progress.lastQuestionNum));
+    if (initialLastQ) {
+      state.study.activeNum = initialLastQ.num;
+      state.study.dayFilter = String(initialLastQ.day);
+    }
+    state.session.resumePromptEligible = Boolean(
+      Number(state.progress.lastStudiedAt) > 0 ||
+      Number(state.progress.lastQuestionNum) > 1 ||
+      Object.keys(state.progress.mastery || {}).length > 0
+    );
+  }
 
   // ==================== SOFT 8-BIT AUDIO SFX ====================
   let audioCtx = null;
@@ -265,6 +340,39 @@
 
   function getQuestion(num) {
     return DATA.questions.find((q) => q.num === Number(num));
+  }
+
+  function hasSavedStudyProgress() {
+    return Boolean(
+      Number(state.progress.lastStudiedAt) > 0 ||
+      Number(state.progress.lastQuestionNum) > 1 ||
+      Object.keys(state.progress.mastery || {}).length > 0
+    );
+  }
+
+  function recordLastStudied(num, mode) {
+    const q = getQuestion(num);
+    if (!q) return;
+    state.progress.lastQuestionNum = q.num;
+    state.progress.lastStudiedAt = Date.now();
+    if (mode) state.progress.lastStudiedMode = mode;
+  }
+
+  function resumeLastStudy() {
+    state.session.resumePromptDismissed = true;
+    const q = getQuestion(state.progress.lastQuestionNum) || DATA.questions[0];
+    if (!q) return;
+    if (state.progress.lastStudiedMode === "flashcards") {
+      state.flashcards.dayFilter = String(q.day);
+      state.flashcards.modeFilter = "all";
+      state.flashcards.flipped = false;
+      const cards = getFilteredFlashcards();
+      const idx = cards.findIndex((c) => c.num === q.num);
+      state.flashcards.index = idx >= 0 ? idx : 0;
+      setView("flashcards");
+      return;
+    }
+    setView("study", { dayFilter: q.day, activeNum: q.num, scrollToReader: true });
   }
 
   function getBaseQuestion(num) {
@@ -381,6 +489,7 @@
     root.style.setProperty("--radius-sm", `${Math.max(0, s.radius - 2)}px`);
     root.style.setProperty("--anim-dur", `${s.animDur}ms`);
     root.classList.toggle("no-motion", Number(s.animDur) === 0);
+    root.classList.toggle("sky-static", !s.pixelMotion);
 
     const themeMeta = document.querySelector('meta[name="theme-color"]');
     if (themeMeta) {
@@ -398,6 +507,13 @@
         preset: s.preset,
         animated: Boolean(s.pixelMotion),
         speed: Number(s.skySpeed) || 1
+      });
+    }
+
+    if (window.CPQT_MOTION) {
+      window.CPQT_MOTION.updateSettings({
+        animDur: Number(s.animDur) || 0,
+        hzMode: s.hzMode || "auto"
       });
     }
 
@@ -424,6 +540,197 @@
     if (state.view === "customize") render(false);
   }
 
+  // ==================== STREAK, QUESTS, BADGES, SUGGESTIONS & TTS ====================
+  function getLocalDateStr(dateObj) {
+    const d = dateObj || new Date();
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function getYesterdayDateStr() {
+    const d = new Date();
+    d.setDate(d.getDate() - 1);
+    return getLocalDateStr(d);
+  }
+
+  function ensureTodayQuest() {
+    const today = getLocalDateStr();
+    if (!state.progress.streak || typeof state.progress.streak !== "object") {
+      state.progress.streak = { current: 0, best: 0, lastDate: "" };
+    }
+    const st = state.progress.streak;
+    if (st.lastDate && st.lastDate !== today && st.lastDate !== getYesterdayDateStr()) {
+      st.current = 0;
+    }
+    if (!state.progress.dailyQuest || state.progress.dailyQuest.date !== today) {
+      state.progress.dailyQuest = { date: today, studyNums: [], quizIds: [], bonusClaimed: false };
+    }
+    if (!Array.isArray(state.progress.dailyQuest.studyNums)) state.progress.dailyQuest.studyNums = [];
+    if (!Array.isArray(state.progress.dailyQuest.quizIds)) state.progress.dailyQuest.quizIds = [];
+    return state.progress.dailyQuest;
+  }
+
+  function touchDailyActivity(kind, itemId, originEl) {
+    const today = getLocalDateStr();
+    const yest = getYesterdayDateStr();
+    const st = state.progress.streak || (state.progress.streak = { current: 0, best: 0, lastDate: "" });
+    if (st.lastDate !== today) {
+      st.current = st.lastDate === yest ? (Number(st.current) || 0) + 1 : 1;
+      st.best = Math.max(Number(st.best) || 0, st.current);
+      st.lastDate = today;
+    }
+    const quest = ensureTodayQuest();
+    if (kind === "study" && itemId !== undefined && itemId !== null) {
+      const n = Number(itemId);
+      if (n && !quest.studyNums.includes(n)) quest.studyNums.push(n);
+    } else if (kind === "quiz" && itemId !== undefined && itemId !== null) {
+      const sid = String(itemId);
+      if (sid && !quest.quizIds.includes(sid)) quest.quizIds.push(sid);
+    }
+    if (!quest.bonusClaimed && quest.studyNums.length >= 3 && quest.quizIds.length >= 10) {
+      quest.bonusClaimed = true;
+      state.progress.questBonusXp = (Number(state.progress.questBonusXp) || 0) + 30;
+      sfxWin();
+      showXpToast("🔥 Hoàn thành Nhiệm vụ ngày: +30 XP thưởng chuỗi!");
+      window.CPQT_MOTION?.burstConfetti(originEl || document.getElementById("hud-box"));
+    }
+  }
+
+  function isDayMastered(dayNum) {
+    const dayQs = DATA.questions.filter((q) => q.day === dayNum);
+    return dayQs.length > 0 && dayQs.every((q) => getMastery(q.num) === "mastered");
+  }
+
+  function evaluateAchievements(originEl) {
+    const defs = EXTRAS.achievements || [];
+    if (!defs.length) return;
+    if (!Array.isArray(state.progress.unlockedBadges)) state.progress.unlockedBadges = [];
+    const st = computeStats();
+    const streakNow = Number(state.progress.streak?.current) || 0;
+    const streakBest = Number(state.progress.streak?.best) || 0;
+    const blitzBest = Number(state.progress.blitzBest) || 0;
+
+    const checks = {
+      first_step: st.mastered >= 1,
+      streak_3: streakNow >= 3 || streakBest >= 3,
+      unclos_pro: isDayMastered(6) && isDayMastered(7),
+      vienna_ambassador: isDayMastered(2) && isDayMastered(3) && isDayMastered(8),
+      jus_cogens_keeper: isDayMastered(4) && isDayMastered(10),
+      quiz_gladiator: blitzBest >= 100 || st.quizCorrect >= 25,
+      master_50: st.total > 0 && st.mastered >= Math.ceil(st.total * 0.5),
+      grandmaster_100: st.total > 0 && st.mastered >= st.total
+    };
+
+    const newlyUnlocked = [];
+    defs.forEach((b) => {
+      if (checks[b.id] && !state.progress.unlockedBadges.includes(b.id)) {
+        state.progress.unlockedBadges.push(b.id);
+        newlyUnlocked.push(b);
+      }
+    });
+
+    if (newlyUnlocked.length > 0) {
+      const badge = newlyUnlocked[0];
+      sfxWin();
+      showXpToast(`🏅 Mở khóa huy hiệu: ${badge.icon} ${badge.title}!`);
+      window.CPQT_MOTION?.burstConfetti(originEl || document.getElementById("hud-box"));
+    }
+  }
+
+  function getForgettableSuggestions() {
+    const picked = new Map();
+    DATA.questions.forEach((q) => {
+      if (picked.size < 3 && getMastery(q.num) === "vague") {
+        picked.set(q.num, { q, reason: "🤔 Đang mơ hồ", badgeCls: "badge-warning" });
+      }
+    });
+
+    if (picked.size < 3) {
+      const wrongDayOrder = [];
+      const wrongAnswers = state.progress.quizAnswers || {};
+      DATA.quickQuiz.forEach((qz) => {
+        if (wrongAnswers[qz.id] && wrongAnswers[qz.id].correct === false && !wrongDayOrder.includes(qz.day)) {
+          wrongDayOrder.push(qz.day);
+        }
+      });
+      wrongDayOrder.forEach((dayNum) => {
+        if (picked.size >= 3) return;
+        const candidates = DATA.questions.filter((q) => q.day === dayNum && !picked.has(q.num));
+        const pick = candidates.find((q) => getMastery(q.num) !== "mastered") || candidates[0];
+        if (pick) {
+          picked.set(pick.num, { q: pick, reason: `❌ Từng sai Test Ngày ${dayNum}`, badgeCls: "badge-primary" });
+        }
+      });
+    }
+
+    if (picked.size < 3) {
+      (state.progress.starred || []).forEach((num) => {
+        if (picked.size >= 3 || picked.has(num)) return;
+        const q = getQuestion(num);
+        if (q && getMastery(num) !== "mastered") {
+          picked.set(num, { q, reason: "⭐ Đã gắn sao", badgeCls: "" });
+        }
+      });
+    }
+
+    return Array.from(picked.values()).slice(0, 3);
+  }
+
+  const CPQT_TTS = {
+    activeKey: "",
+    stop() {
+      this.activeKey = "";
+      try {
+        window.speechSynthesis?.cancel();
+      } catch {
+        // ignore
+      }
+      document.querySelectorAll(".tts-btn.is-speaking").forEach((btn) => {
+        btn.classList.remove("is-speaking");
+        btn.textContent = btn.dataset.idleLabel || "🔊 Nghe";
+      });
+    },
+    toggle(key, text, btnEl) {
+      if (this.activeKey === key) {
+        this.stop();
+        return false;
+      }
+      this.stop();
+      const clean = String(text || "")
+        .replace(/<[^>]+>/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+      if (!clean) return false;
+      if (!("speechSynthesis" in window) || typeof window.SpeechSynthesisUtterance !== "function") {
+        showXpToast("Trình duyệt hiện tại chưa hỗ trợ giọng đọc Text-to-Speech.");
+        return false;
+      }
+      try {
+        const utter = new SpeechSynthesisUtterance(clean);
+        const voices = window.speechSynthesis.getVoices() || [];
+        const viVoice = voices.find((v) => /^vi/i.test(v.lang)) || voices.find((v) => /vietnam/i.test(v.name || ""));
+        if (viVoice) utter.voice = viVoice;
+        utter.lang = viVoice?.lang || "vi-VN";
+        utter.rate = 1.02;
+        this.activeKey = key;
+        if (btnEl) {
+          btnEl.classList.add("is-speaking");
+          btnEl.textContent = "⏹️ Dừng đọc";
+        }
+        utter.onend = () => { if (this.activeKey === key) this.stop(); };
+        utter.onerror = () => { if (this.activeKey === key) this.stop(); };
+        window.speechSynthesis.speak(utter);
+        return true;
+      } catch {
+        this.stop();
+        showXpToast("Không thể khởi động giọng đọc trên thiết bị này.");
+        return false;
+      }
+    }
+  };
+
   function computeStats() {
     const total = DATA.questions.length;
     let mastered = 0;
@@ -434,7 +741,8 @@
       else if (m === "vague") vague += 1;
     });
     const quizCorrect = Object.values(state.progress.quizAnswers).filter((x) => x.correct).length;
-    const xp = mastered * 10 + quizCorrect * 5;
+    const bonusXp = Number(state.progress.questBonusXp) || 0;
+    const xp = mastered * 10 + quizCorrect * 5 + bonusXp;
     const level = Math.min(10, Math.floor(xp / 150) + 1);
     const rank = LEVEL_TITLES[level - 1] || "TẬP SỰ";
     const pct = total ? Math.round((mastered / total) * 100) : 0;
@@ -451,15 +759,20 @@
     const barEl = document.getElementById("sb-mastered-bar");
     const legEl = document.getElementById("sb-legend");
     const mobTitle = document.getElementById("mobile-hud-title");
+    const streakNow = Number(state.progress.streak?.current) || 0;
 
     if (lvEl) lvEl.textContent = `LV.${st.level} · ${st.rank}`;
     if (pctEl) pctEl.textContent = `${st.pct}%`;
     if (barEl) barEl.style.width = `${st.pct}%`;
-    if (legEl) legEl.textContent = `${st.mastered}/${st.total} đã thuộc · ${st.xp} XP`;
+    if (legEl) {
+      legEl.textContent = streakNow > 0
+        ? `${st.mastered}/${st.total} thuộc · ${st.xp} XP · 🔥 ${streakNow}d`
+        : `${st.mastered}/${st.total} đã thuộc · ${st.xp} XP`;
+    }
     if (mobTitle) mobTitle.textContent = state.progress.settings.showHud ? `CPQT · LV.${st.level}` : "CPQT QUEST";
   }
 
-  const VIEW_ORDER = ["roadmap", "study", "flashcards", "oral", "quiz", "customize"];
+  const VIEW_ORDER = ["roadmap", "study", "summary", "flashcards", "oral", "quiz", "guide", "customize"];
   const activeTransitions = new WeakMap();
 
   function getSlideVectors(styleMode, dir) {
@@ -557,35 +870,43 @@
 
   function updateLiquidPills(animate) {
     requestAnimationFrame(() => {
+      const motion = window.CPQT_MOTION;
+      const canAnimate = Boolean(animate && state.progress.settings.animDur > 0);
+
       const navPill = document.getElementById("nav-liquid-pill");
       const activeNav = document.querySelector("#nav-list .nav-btn.active");
       if (navPill && activeNav && activeNav.offsetHeight > 0) {
-        if (!animate) navPill.style.transition = "none";
-        navPill.style.transform = `translate3d(0, ${activeNav.offsetTop}px, 0)`;
-        navPill.style.height = `${activeNav.offsetHeight}px`;
-        if (!animate) {
-          void navPill.offsetWidth;
-          navPill.style.transition = "";
+        if (motion?.springMovePill) {
+          motion.springMovePill(navPill, { x: 0, y: activeNav.offsetTop, h: activeNav.offsetHeight }, canAnimate);
+        } else {
+          if (!canAnimate) navPill.style.transition = "none";
+          navPill.style.transform = `translate3d(0, ${activeNav.offsetTop}px, 0)`;
+          navPill.style.height = `${activeNav.offsetHeight}px`;
+          if (!canAnimate) { void navPill.offsetWidth; navPill.style.transition = ""; }
         }
       }
 
       const bottomPill = document.getElementById("bottom-liquid-pill");
+      const activeBottom = document.querySelector("#bottom-tabbar .bottom-tab-btn.active");
       if (bottomPill) {
         const bIdx = BOTTOM_VIEWS.indexOf(state.view);
-        if (bIdx >= 0) {
+        if (bIdx >= 0 && activeBottom && activeBottom.offsetWidth > 0) {
           bottomPill.style.opacity = "1";
-          if (!animate) bottomPill.style.transition = "none";
-          bottomPill.style.setProperty("--tab-idx", String(bIdx));
-          if (!animate) {
-            void bottomPill.offsetWidth;
-            bottomPill.style.transition = "";
+          const targetX = Math.max(0, activeBottom.offsetLeft - 6);
+          if (motion?.springMovePill) {
+            motion.springMovePill(bottomPill, { x: targetX, y: 0, w: activeBottom.offsetWidth }, canAnimate);
+          } else {
+            if (!canAnimate) bottomPill.style.transition = "none";
+            bottomPill.style.transform = `translate3d(${targetX}px, 0, 0)`;
+            bottomPill.style.width = `${activeBottom.offsetWidth}px`;
+            if (!canAnimate) { void bottomPill.offsetWidth; bottomPill.style.transition = ""; }
           }
         } else {
           bottomPill.style.opacity = "0";
         }
       }
 
-      if (animate) {
+      if (canAnimate && !motion?.springMovePill) {
         clearTimeout(pillGlideTimer);
         navPill?.classList.add("is-gliding");
         bottomPill?.classList.add("is-gliding");
@@ -604,17 +925,27 @@
     const czPill = document.getElementById("cz-liquid-pill");
     const activeSub = document.querySelector("#cz-subtabs .subtab-btn.active");
     if (czPill && activeSub && activeSub.offsetWidth > 0) {
-      if (!animate) czPill.style.transition = "none";
-      czPill.style.transform = `translate3d(${activeSub.offsetLeft}px, ${activeSub.offsetTop}px, 0)`;
-      czPill.style.width = `${activeSub.offsetWidth}px`;
-      czPill.style.height = `${activeSub.offsetHeight}px`;
-      if (!animate) {
-        void czPill.offsetWidth;
-        czPill.style.transition = "";
+      const motion = window.CPQT_MOTION;
+      const canAnimate = Boolean(animate && state.progress.settings.animDur > 0);
+      if (motion?.springMovePill) {
+        motion.springMovePill(
+          czPill,
+          { x: activeSub.offsetLeft, y: activeSub.offsetTop, w: activeSub.offsetWidth, h: activeSub.offsetHeight },
+          canAnimate
+        );
       } else {
-        clearTimeout(czGlideTimer);
-        czPill.classList.add("is-gliding");
-        czGlideTimer = setTimeout(() => czPill.classList.remove("is-gliding"), 260);
+        if (!canAnimate) czPill.style.transition = "none";
+        czPill.style.transform = `translate3d(${activeSub.offsetLeft}px, ${activeSub.offsetTop}px, 0)`;
+        czPill.style.width = `${activeSub.offsetWidth}px`;
+        czPill.style.height = `${activeSub.offsetHeight}px`;
+        if (!canAnimate) {
+          void czPill.offsetWidth;
+          czPill.style.transition = "";
+        } else {
+          clearTimeout(czGlideTimer);
+          czPill.classList.add("is-gliding");
+          czGlideTimer = setTimeout(() => czPill.classList.remove("is-gliding"), 260);
+        }
       }
     }
   }
@@ -625,18 +956,38 @@
     const nextIdx = VIEW_ORDER.indexOf(viewName);
     const dir = prevView === viewName ? false : nextIdx >= prevIdx ? "forward" : "backward";
 
+    CPQT_TTS.stop();
+    if (prevView === "quiz" && viewName !== "quiz") {
+      stopBlitzTimer();
+    }
+
     state.view = viewName;
     if (opts) {
       if (opts.dayFilter !== undefined) state.study.dayFilter = String(opts.dayFilter);
       if (opts.activeNum !== undefined) {
         state.study.activeNum = Number(opts.activeNum);
-        state.progress.lastQuestionNum = state.study.activeNum;
+        recordLastStudied(state.study.activeNum, "study");
+        touchDailyActivity("study", state.study.activeNum);
         state.study.answerRevealed = !state.study.recallMode;
+        evaluateAchievements();
         saveProgress();
+      } else if (viewName === "study") {
+        const list = getFilteredStudyQuestions();
+        const cur = list.find((q) => q.num === state.study.activeNum) || list[0];
+        if (cur) {
+          state.study.activeNum = cur.num;
+          recordLastStudied(cur.num, "study");
+          touchDailyActivity("study", cur.num);
+          evaluateAchievements();
+          saveProgress();
+        }
       }
       if (opts.quizDay !== undefined) {
         state.quiz.dayFilter = String(opts.quizDay);
         buildQuiz();
+      }
+      if (opts.summaryDay !== undefined) {
+        state.summary.day = Number(opts.summaryDay) || 1;
       }
       if (opts.customizeTab !== undefined) {
         state.customize.tab = opts.customizeTab;
@@ -645,11 +996,23 @@
         state.customize.tab = "questions";
         state.customize.selectedQNum = Number(opts.customizeQNum);
       }
+    } else if (viewName === "study") {
+      const list = getFilteredStudyQuestions();
+      const cur = list.find((q) => q.num === state.study.activeNum) || list[0];
+      if (cur) {
+        state.study.activeNum = cur.num;
+        recordLastStudied(cur.num, "study");
+        touchDailyActivity("study", cur.num);
+        evaluateAchievements();
+        saveProgress();
+      }
     }
 
     document.querySelectorAll(".nav-btn, .bottom-tab-btn").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.view === viewName);
     });
+    document.getElementById("mobile-summary-btn")?.classList.toggle("active", viewName === "summary");
+    document.getElementById("mobile-guide-btn")?.classList.toggle("active", viewName === "guide");
     document.getElementById("mobile-quiz-btn")?.classList.toggle("active", viewName === "quiz");
     updateLiquidPills(true);
     closeMobileMenu();
@@ -657,6 +1020,11 @@
       window.scrollTo({ top: 0, behavior: "instant" });
     }
     render(dir);
+    if (opts?.scrollToReader && window.innerWidth <= 980) {
+      requestAnimationFrame(() => {
+        document.getElementById("reader-stage")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
   }
 
   function openMobileMenu() {
@@ -673,7 +1041,130 @@
   // ==================== VIEW 1: 10-DAY ROADMAP ====================
   function renderRoadmap() {
     const st = computeStats();
+    const quest = ensureTodayQuest();
+    const streakNow = Number(state.progress.streak?.current) || 0;
+    const streakBest = Number(state.progress.streak?.best) || 0;
+    const qStudyCnt = quest.studyNums.length;
+    const qQuizCnt = quest.quizIds.length;
+    const qStudyPct = Math.min(100, Math.round((qStudyCnt / 3) * 100));
+    const qQuizPct = Math.min(100, Math.round((qQuizCnt / 10) * 100));
+
+    const streakQuestHtml = `
+      <section class="card streak-quest-card" id="streak-quest-card">
+        <div class="streak-badge-box">
+          <div class="streak-num">🔥 ${streakNow}</div>
+          <div class="streak-label">Chuỗi ngày · Kỷ lục ${streakBest}</div>
+        </div>
+        <div>
+          <div class="quest-head">
+            <strong>🎯 Nhiệm vụ hôm nay (Thưởng +30 XP chuỗi)</strong>
+            <span class="badge ${quest.bonusClaimed ? "badge-success" : "badge-warning"}">
+              ${quest.bonusClaimed ? "✅ Đã nhận +30 XP" : "Chưa hoàn thành"}
+            </span>
+          </div>
+          <div class="quest-prog-row">
+            <div class="quest-task-pill ${qStudyCnt >= 3 ? "done" : ""}">
+              <div>📖 Học / Lật thẻ: <strong>${Math.min(3, qStudyCnt)}/3</strong> câu</div>
+              <div class="quest-mini-bar"><div class="quest-mini-fill" style="width:${qStudyPct}%"></div></div>
+            </div>
+            <div class="quest-task-pill ${qQuizCnt >= 10 ? "done" : ""}">
+              <div>⚡ Trả lời Test nhanh: <strong>${Math.min(10, qQuizCnt)}/10</strong> câu</div>
+              <div class="quest-mini-bar"><div class="quest-mini-fill" style="width:${qQuizPct}%"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    `;
+
+    const forgotItems = getForgettableSuggestions();
+    const forgotHtml = forgotItems.length
+      ? `
+        <section class="card forgot-review-card" id="forgot-review-card">
+          <div class="quest-head">
+            <strong>🧠 Gợi ý ôn câu hay quên đầu phiên (${forgotItems.length} câu ưu tiên)</strong>
+            <span class="page-sub" style="margin:0; font-size:0.8rem;">Lọc tự động từ câu 🤔 Mơ hồ, ngày từng sai Test &amp; câu gắn sao</span>
+          </div>
+          <div class="review-suggest-grid">
+            ${forgotItems
+              .map(
+                ({ q, reason, badgeCls }) => `
+                <div class="review-suggest-item">
+                  <div>
+                    <div style="display:flex; justify-content:space-between; gap:6px; flex-wrap:wrap; margin-bottom:6px;">
+                      <span class="badge badge-primary">Câu ${q.num} · Ngày ${q.day}</span>
+                      <span class="badge ${badgeCls}">${escapeHtml(reason)}</span>
+                    </div>
+                    <div class="review-suggest-title">${escapeHtml(q.title)}</div>
+                  </div>
+                  <div style="display:flex; gap:6px;">
+                    <button type="button" class="btn btn-primary btn-sm" data-review-study="${q.num}" style="flex:1;">📖 Ôn ngay</button>
+                    <button type="button" class="btn btn-outline btn-sm" data-review-fc="${q.num}" style="flex:1;">🗂️ Lật thẻ</button>
+                  </div>
+                </div>
+              `
+              )
+              .join("")}
+          </div>
+        </section>
+      `
+      : "";
+
+    const badgeDefs = EXTRAS.achievements || [];
+    const unlockedIds = state.progress.unlockedBadges || [];
+    const badgesHtml = badgeDefs.length
+      ? `
+        <section class="card badges-card" id="badges-shelf-card">
+          <div class="quest-head">
+            <h3 style="margin:0;">🏅 Huy hiệu Thành tựu Pixel (${unlockedIds.length}/${badgeDefs.length})</h3>
+            <span class="badge ${unlockedIds.length === badgeDefs.length ? "badge-success" : "badge-primary"}">Kỷ lục Blitz: ${Number(state.progress.blitzBest) || 0} điểm</span>
+          </div>
+          <div class="badges-grid">
+            ${badgeDefs
+              .map((b) => {
+                const ok = unlockedIds.includes(b.id);
+                return `
+                  <div class="badge-tile ${ok ? "unlocked" : "locked"}" title="${escapeHtml(b.desc)}">
+                    <div class="badge-icon">${b.icon}</div>
+                    <div class="badge-meta">
+                      <div class="badge-name">${escapeHtml(b.title)}</div>
+                      <div class="badge-desc">${escapeHtml(b.desc)}</div>
+                    </div>
+                  </div>
+                `;
+              })
+              .join("")}
+          </div>
+        </section>
+      `
+      : "";
+
     const lastQ = getQuestion(state.progress.lastQuestionNum) || DATA.questions[0];
+    const showPrompt =
+      state.session.resumePromptEligible &&
+      !state.session.resumePromptDismissed &&
+      hasSavedStudyProgress() &&
+      Boolean(lastQ);
+    const resumeModeLabel = state.progress.lastStudiedMode === "flashcards" ? "🗂️ Thẻ lật" : "📖 Học bài";
+    const resumePromptHtml = showPrompt
+      ? `
+        <section class="card resume-prompt-card anim-soft-reveal" id="resume-prompt-card" aria-live="polite">
+          <div class="resume-prompt-body">
+            <div class="resume-prompt-badges">
+              <span class="badge badge-primary">📌 Tiếp tục buổi học</span>
+              <span class="badge">${resumeModeLabel}</span>
+            </div>
+            <h2 class="resume-prompt-title">
+              Bạn đang học đến <strong>Câu ${lastQ.num} Ngày ${lastQ.day}</strong>, bạn có muốn tiếp tục không?
+            </h2>
+            <p class="resume-prompt-sub">${escapeHtml(lastQ.title)}</p>
+          </div>
+          <div class="resume-prompt-actions">
+            <button type="button" class="btn btn-primary" id="resume-yes-btn">✅ Có</button>
+            <button type="button" class="btn btn-outline" id="resume-no-btn">Không</button>
+          </div>
+        </section>
+      `
+      : "";
 
     const daysHtml = DATA.days
       .map((d) => {
@@ -711,6 +1202,9 @@
               <button class="btn btn-primary btn-sm" data-open-day="${d.day}" data-first-q="${firstNum}">
                 📖 Vào học
               </button>
+              <button class="btn btn-outline btn-sm" data-summary-day="${d.day}">
+                📋 Tóm tắt
+              </button>
               <button class="btn btn-outline btn-sm" data-fc-day="${d.day}">
                 🗂️ Thẻ lật
               </button>
@@ -725,24 +1219,32 @@
       .join("");
 
     return `
+      ${resumePromptHtml}
       <div class="hero-banner">
         <div style="max-width:650px;">
           <div class="badge badge-primary" style="margin-bottom:8px;">
             ⚔️ ${st.rank} · LV.${st.level} · ${st.xp} XP
           </div>
           <h1 class="page-title">Lộ trình 10 ngày chinh phục Công pháp quốc tế</h1>
-          <p class="page-sub">${st.total} câu hỏi chuẩn vấn đáp ĐH Luật Hà Nội — học từng chặng, tích XP và tùy biến mọi câu hỏi theo ý bạn.</p>
+          <p class="page-sub">${st.total} câu hỏi chuẩn vấn đáp ĐH Luật Hà Nội — học từng chặng, tóm tắt theo ngày, ví dụ thực tiễn quốc tế &amp; tùy biến câu hỏi.</p>
         </div>
-        <div style="display:flex; flex-direction:column; gap:8px; min-width:215px;">
+        <div style="display:flex; flex-direction:column; gap:8px; min-width:230px;">
           <button class="btn btn-primary" id="hero-continue-btn">
             ▶ Tiếp tục: Câu ${lastQ?.num || 1} (Ngày ${lastQ?.day || 1})
           </button>
+          <div style="display:flex; gap:8px;">
+            <button class="btn btn-outline btn-sm" id="hero-summary-btn" style="flex:1;">📋 Tóm tắt</button>
+            <button class="btn btn-outline btn-sm" id="hero-guide-btn" style="flex:1;">🧭 Hướng dẫn</button>
+          </div>
           <div style="display:flex; gap:8px;">
             <button class="btn btn-outline btn-sm" id="hero-oral-btn" style="flex:1;">🎙️ Thi Vấn đáp</button>
             <button class="btn btn-outline btn-sm" id="hero-custom-btn" style="flex:1;">🎛️ Tinh chỉnh</button>
           </div>
         </div>
       </div>
+
+      ${streakQuestHtml}
+      ${forgotHtml}
 
       <div class="kpi-grid">
         <div class="card kpi-card">
@@ -768,6 +1270,8 @@
       </div>
 
       <div class="days-grid">${daysHtml}</div>
+
+      ${badgesHtml}
     `;
   }
 
@@ -847,6 +1351,34 @@
   }
 
   function renderStudyReaderCard(current, currIdx, totalLen, currMastery, isStarred, dayObj, showAnswer, enhancedHtml) {
+    const practicalList = (EXTRAS.practicalByQuestion && EXTRAS.practicalByQuestion[current.num]) || [];
+    const practicalHtml =
+      showAnswer && practicalList.length
+        ? `
+          <div class="realworld-section anim-soft-reveal">
+            <div class="realworld-head">
+              <span>🌍 Ví dụ thực tiễn quốc tế liên hệ (Lấy điểm cộng Vấn đáp)</span>
+              <span class="badge">${practicalList.length} vụ việc</span>
+            </div>
+            <div class="realworld-grid">
+              ${practicalList
+                .map(
+                  (ex) => `
+                  <div class="realworld-card">
+                    <div class="realworld-card-top">
+                      <span class="realworld-title">${escapeHtml(ex.title)}</span>
+                      <span class="badge badge-primary">${escapeHtml(ex.tag)}</span>
+                    </div>
+                    <p class="realworld-body">${escapeHtml(ex.summary)}</p>
+                  </div>
+                `
+                )
+                .join("")}
+            </div>
+          </div>
+        `
+        : "";
+
     return `
       <article class="study-reader">
           <div class="reader-meta">
@@ -865,6 +1397,9 @@
             </div>
 
             <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-sm btn-outline tts-btn" id="study-tts-btn" data-idle-label="🔊 Nghe" title="Nghe khung ý bằng giọng đọc tiếng Việt">
+                🔊 Nghe
+              </button>
               <button class="btn btn-sm btn-outline" id="study-edit-this" data-edit-q="${current.num}" title="Sửa câu hỏi & đáp án này">
                 ✏️ Sửa câu này
               </button>
@@ -907,6 +1442,7 @@
                 </div>
               `
           }
+          ${practicalHtml}
 
           <div class="study-footer-bar">
             <div class="mastery-pills">
@@ -990,9 +1526,10 @@
 
     return `
       <div class="fc-wrap">
-        <div style="text-align:center; color:var(--text-soft); font-size:0.9rem;">
-          Thẻ <strong>${state.flashcards.index + 1} / ${cards.length}</strong> · Ngày ${q.day}
-          ${m === "mastered" ? ` · <span class="badge badge-success">✓ Đã thuộc</span>` : m === "vague" ? ` · <span class="badge badge-warning">🤔 Mơ hồ</span>` : ""}
+        <div style="text-align:center; color:var(--text-soft); font-size:0.9rem; display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:6px;">
+          <span>Thẻ <strong>${state.flashcards.index + 1} / ${cards.length}</strong> · Ngày ${q.day}</span>
+          ${m === "mastered" ? `<span class="badge badge-success">✓ Đã thuộc</span>` : m === "vague" ? `<span class="badge badge-warning">🤔 Mơ hồ</span>` : ""}
+          <button type="button" class="btn btn-sm btn-outline tts-btn" id="fc-tts-btn" data-idle-label="🔊 Nghe" style="padding:2px 9px; font-size:0.75rem;">🔊 Nghe</button>
         </div>
 
         <div class="fc-stage">
@@ -1244,7 +1781,189 @@
     `;
   }
 
-  // ==================== VIEW 5: QUICK QUIZ ====================
+  // ==================== VIEW 5: QUICK QUIZ & SPEED BLITZ ====================
+  function getBlitzMultiplier(combo) {
+    if (combo >= 10) return 5;
+    if (combo >= 6) return 3;
+    if (combo >= 3) return 2;
+    return 1;
+  }
+
+  function stopBlitzTimer() {
+    if (state.quiz.blitz.timerId) {
+      clearInterval(state.quiz.blitz.timerId);
+      state.quiz.blitz.timerId = null;
+    }
+  }
+
+  function resetBlitz(autoplay) {
+    stopBlitzTimer();
+    let pool = DATA.quickQuiz.filter((x) => state.quiz.dayFilter === "all" || x.day === Number(state.quiz.dayFilter));
+    if (!pool.length) pool = DATA.quickQuiz.slice();
+    state.quiz.blitz = {
+      status: autoplay ? "playing" : "ready",
+      secondsLeft: 60,
+      timerId: null,
+      questions: shuffle(pool),
+      index: 0,
+      score: 0,
+      combo: 0,
+      maxCombo: 0,
+      correctCount: 0,
+      answeredCount: 0,
+      wrongItems: [],
+      lastFlash: null,
+      isNewRecord: false
+    };
+  }
+
+  function finishBlitz(originEl) {
+    stopBlitzTimer();
+    const b = state.quiz.blitz;
+    if (b.status === "done") return;
+    b.status = "done";
+    const prevBest = Number(state.progress.blitzBest) || 0;
+    b.isNewRecord = b.score > prevBest && b.score > 0;
+    if (b.score > prevBest) state.progress.blitzBest = b.score;
+    evaluateAchievements(originEl);
+    saveProgress();
+    updateHud();
+    if (b.isNewRecord || b.score >= 80) {
+      sfxWin();
+      if (b.isNewRecord) showXpToast(`🏆 Kỷ lục Đấu trường mới: ${b.score} điểm!`);
+      window.CPQT_MOTION?.burstConfetti(originEl || document.getElementById("qz-sub-stage"));
+    }
+    if (state.view === "quiz" && state.quiz.tab === "blitz") {
+      const st = document.getElementById("qz-sub-stage");
+      if (st) {
+        runCanvaSlide(st, "sub-pane", renderQuizBody(), false, state.quiz.rebindSubFn);
+      } else {
+        render(false);
+      }
+    }
+  }
+
+  function startBlitz() {
+    resetBlitz(true);
+    state.quiz.blitz.timerId = setInterval(() => {
+      if (state.view !== "quiz" || state.quiz.tab !== "blitz" || state.quiz.blitz.status !== "playing") {
+        stopBlitzTimer();
+        return;
+      }
+      state.quiz.blitz.secondsLeft = Math.max(0, state.quiz.blitz.secondsLeft - 1);
+      const clockEl = document.getElementById("blitz-clock");
+      if (clockEl) {
+        clockEl.textContent = `${state.quiz.blitz.secondsLeft}s`;
+        clockEl.classList.toggle("urgent", state.quiz.blitz.secondsLeft <= 10);
+      }
+      if (state.quiz.blitz.secondsLeft <= 0) {
+        finishBlitz(document.getElementById("qz-sub-stage"));
+      }
+    }, 1000);
+  }
+
+  function renderBlitzBody() {
+    const b = state.quiz.blitz;
+    const best = Number(state.progress.blitzBest) || 0;
+    const letters = ["A", "B", "C", "D"];
+
+    if (b.status === "ready") {
+      return `
+        <div class="card" style="max-width:760px; text-align:center; padding:30px 22px;">
+          <div style="display:flex; justify-content:center; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+            <span class="badge badge-primary">⚡ Đấu trường phản xạ 60 giây</span>
+            <span class="badge badge-warning">🏆 Kỷ lục cá nhân: ${best} điểm</span>
+          </div>
+          <h2 style="margin:6px 0 8px;">Sẵn sàng bứt tốc Active Recall?</h2>
+          <p class="page-sub" style="max-width:560px; margin:0 auto 16px;">
+            Trả lời liên tiếp càng nhanh Combo càng cao: <strong>3 câu x2 (20đ)</strong> · <strong>6 câu x3 (30đ)</strong> · <strong>10 câu x5 (50đ)</strong>. Trả lời sai sẽ ngắt chuỗi Combo.
+          </p>
+          <button type="button" class="btn btn-primary" id="blitz-start-btn">⚡ Bắt đầu 60 giây ngay</button>
+        </div>
+      `;
+    }
+
+    if (b.status === "done") {
+      const reviewHtml = b.wrongItems.length
+        ? `
+          <div class="quiz-review-list">
+            <h3 style="margin:8px 0 4px; font-size:1rem;">📌 Điểm lại ${b.wrongItems.length} câu chưa đúng</h3>
+            ${b.wrongItems
+              .map(
+                ({ item, selected }) => `
+                  <div class="quiz-review-item">
+                    <div style="font-weight:750; margin-bottom:5px;">[Ngày ${item.day}] ${escapeHtml(item.q)}</div>
+                    <div style="color:var(--danger);">✗ Bạn chọn (${letters[selected]}): ${escapeHtml(item.opts[selected] || "")}</div>
+                    <div style="color:var(--success); margin-top:2px;">✓ Đáp án đúng (${letters[item.ans]}): ${escapeHtml(item.opts[item.ans] || "")}</div>
+                    <div style="color:var(--text-soft); margin-top:4px;">💡 ${escapeHtml(item.exp)}</div>
+                  </div>
+                `
+              )
+              .join("")}
+          </div>
+        `
+        : "";
+
+      return `
+        <div class="card" style="max-width:760px; text-align:center; padding:30px 22px;">
+          <div style="display:flex; justify-content:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
+            <span class="badge ${b.isNewRecord ? "badge-success" : "badge-primary"}">${b.isNewRecord ? "🏆 KỶ LỤC MỚI!" : "⚡ Hết 60 giây!"}</span>
+            <span class="badge">Kỷ lục: ${best} điểm</span>
+          </div>
+          <h2 style="margin:6px 0 8px;">Tổng kết: ${b.score} điểm</h2>
+          <p class="page-sub" style="margin-bottom:16px;">
+            Đúng <strong>${b.correctCount}/${b.answeredCount}</strong> câu · Combo tối đa <strong>${b.maxCombo}x</strong> (hệ số x${getBlitzMultiplier(b.maxCombo)})
+          </p>
+          <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:10px;">
+            <button type="button" class="btn btn-primary" id="blitz-restart-btn">⚡ Đấu lại 60 giây</button>
+          </div>
+          ${reviewHtml}
+        </div>
+      `;
+    }
+
+    if (!b.questions.length || b.index >= b.questions.length) {
+      let pool = DATA.quickQuiz.filter((x) => state.quiz.dayFilter === "all" || x.day === Number(state.quiz.dayFilter));
+      if (!pool.length) pool = DATA.quickQuiz.slice();
+      b.questions = shuffle(pool);
+      b.index = 0;
+    }
+    const item = b.questions[b.index];
+    const mult = getBlitzMultiplier(b.combo);
+
+    return `
+      <div class="card" style="max-width:760px;">
+        <div class="blitz-hud">
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <span class="blitz-timer ${b.secondsLeft <= 10 ? "urgent" : ""}" id="blitz-clock">${b.secondsLeft}s</span>
+            <span class="badge badge-primary">Điểm: ${b.score}</span>
+            <span class="combo-pill ${mult >= 2 ? "hot" : ""}">🔥 ${b.combo} chuỗi · x${mult}</span>
+            <span class="badge">Đúng: ${b.correctCount}/${b.answeredCount}</span>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="blitz-stop-btn">🏁 Kết thúc</button>
+        </div>
+        ${
+          b.lastFlash
+            ? `<div style="margin-bottom:10px; font-size:0.84rem; font-weight:800; color:${b.lastFlash.ok ? "var(--success)" : "var(--danger)"};">${
+                b.lastFlash.ok
+                  ? `✅ +${b.lastFlash.pts} điểm (x${b.lastFlash.mult})!`
+                  : `❌ Chưa đúng — Đáp án: ${escapeHtml(b.lastFlash.answerText)}`
+              }</div>`
+            : ""
+        }
+        <div style="margin-bottom:8px;">
+          <span class="badge">Câu #${b.answeredCount + 1} · Ngày ${item.day}</span>
+        </div>
+        <h3 style="margin:0 0 14px; font-size:1.08rem;">${escapeHtml(item.q)}</h3>
+        <div>
+          ${item.opts
+            .map((opt, idx) => `<button type="button" class="opt-btn" data-blitz-opt="${idx}"><span class="opt-letter">${letters[idx]}</span><span>${escapeHtml(opt)}</span></button>`)
+            .join("")}
+        </div>
+      </div>
+    `;
+  }
+
   function buildQuiz(customPool) {
     let pool = Array.isArray(customPool)
       ? customPool.slice()
@@ -1267,6 +1986,9 @@
   }
 
   function renderQuizBody() {
+    if (state.quiz.tab === "blitz") {
+      return renderBlitzBody();
+    }
     if (state.quiz.questions.length === 0) buildQuiz();
     const list = state.quiz.questions;
 
@@ -1364,32 +2086,318 @@
         return `<option value="${d.day}" ${state.quiz.dayFilter === String(d.day) ? "selected" : ""}>Ngày ${d.day} (${cnt} câu)</option>`;
       })
       .join("");
+    const isBlitz = state.quiz.tab === "blitz";
 
     return `
       <div class="page-head">
         <div>
           <h1 class="page-title">Test nhanh Active Recall (${DATA.quickQuiz.length} câu)</h1>
-          <p class="page-sub">Câu hỏi tư duy tình huống &amp; phân biệt bẫy khái niệm sát tài liệu.</p>
+          <p class="page-sub">Luyện theo lượt hoặc thử thách phản xạ Đấu trường 60 giây với Combo nhân điểm.</p>
         </div>
+      </div>
+      <div class="quiz-mode-tabs">
+        <button type="button" class="quiz-mode-tab ${!isBlitz ? "active" : ""}" id="qz-tab-normal">📝 Test theo lượt</button>
+        <button type="button" class="quiz-mode-tab ${isBlitz ? "active" : ""}" id="qz-tab-blitz">⚡ Đấu trường 60s</button>
       </div>
       <div class="toolbar">
         <select class="select" id="qz-day-filter">
           <option value="all" ${state.quiz.dayFilter === "all" ? "selected" : ""}>Tổng hợp cả 10 ngày (${DATA.quickQuiz.length} câu)</option>
           ${dayOpts}
         </select>
-        <select class="select" id="qz-mode-filter">
-          <option value="all" ${state.quiz.modeFilter === "all" ? "selected" : ""}>Tất cả câu</option>
-          <option value="review" ${state.quiz.modeFilter === "review" ? "selected" : ""}>Chưa đúng / Chưa làm</option>
-        </select>
-        <select class="select" id="qz-limit-filter">
-          <option value="10" ${state.quiz.limit === "10" ? "selected" : ""}>10 câu / lượt</option>
-          <option value="20" ${state.quiz.limit === "20" ? "selected" : ""}>20 câu / lượt</option>
-          <option value="all" ${state.quiz.limit === "all" ? "selected" : ""}>Tất cả câu trong mục</option>
-        </select>
-        <button class="btn btn-outline btn-sm" id="qz-shuffle-btn">🔀 Trộn lại</button>
+        ${
+          !isBlitz
+            ? `
+              <select class="select" id="qz-mode-filter">
+                <option value="all" ${state.quiz.modeFilter === "all" ? "selected" : ""}>Tất cả câu</option>
+                <option value="review" ${state.quiz.modeFilter === "review" ? "selected" : ""}>Chưa đúng / Chưa làm</option>
+              </select>
+              <select class="select" id="qz-limit-filter">
+                <option value="10" ${state.quiz.limit === "10" ? "selected" : ""}>10 câu / lượt</option>
+                <option value="20" ${state.quiz.limit === "20" ? "selected" : ""}>20 câu / lượt</option>
+                <option value="all" ${state.quiz.limit === "all" ? "selected" : ""}>Tất cả câu trong mục</option>
+              </select>
+              <button class="btn btn-outline btn-sm" id="qz-shuffle-btn">🔀 Trộn lại</button>
+            `
+            : ""
+        }
       </div>
       <div class="sub-stage" id="qz-sub-stage">
         <div class="sub-pane is-incoming is-settled">${renderQuizBody()}</div>
+      </div>
+    `;
+  }
+
+  // ==================== VIEW 5B: DAILY SUMMARY ====================
+  function renderSummaryBody() {
+    const dayNum = Number(state.summary.day) || 1;
+    const sum = (EXTRAS.daySummaries || []).find((x) => x.day === dayNum) || (EXTRAS.daySummaries || [])[0];
+    if (!sum) {
+      return `<div class="card"><p style="margin:0;">Đang cập nhật dữ liệu tóm tắt cho ngày ${dayNum}.</p></div>`;
+    }
+
+    const dayQuestions = DATA.questions.filter((q) => q.day === sum.day);
+    const dayMastered = dayQuestions.filter((q) => getMastery(q.num) === "mastered").length;
+    const firstQ = dayQuestions[0]?.num || 1;
+
+    const cmpHtml = sum.comparisons
+      ? `
+        <div class="card summary-card-hover">
+          <h3 style="margin-top:0;">⚖️ ${escapeHtml(sum.comparisons.title)}</h3>
+          <div style="overflow-x:auto;">
+            <table class="cmp-table">
+              <thead>
+                <tr>
+                  <th style="width:24%;">Tiêu chí</th>
+                  <th>${escapeHtml(sum.comparisons.leftLabel)}</th>
+                  <th>${escapeHtml(sum.comparisons.rightLabel)}</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${sum.comparisons.rows
+                  .map(
+                    (row) => `
+                      <tr>
+                        <td><strong>${escapeHtml(row[0])}</strong></td>
+                        <td>${escapeHtml(row[1])}</td>
+                        <td>${escapeHtml(row[2])}</td>
+                      </tr>
+                    `
+                  )
+                  .join("")}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `
+      : "";
+
+    const realWorldHtml = (sum.realWorldExamples || []).length
+      ? `
+        <div class="card summary-card-hover">
+          <h3 style="margin-top:0;">🌍 Ví dụ thực tiễn quốc tế hiện đại áp dụng cho Ngày ${sum.day}</h3>
+          <div class="realworld-grid">
+            ${sum.realWorldExamples
+              .map(
+                (ex) => `
+                  <div class="realworld-card">
+                    <div class="realworld-card-top">
+                      <span class="realworld-title">${escapeHtml(ex.title)}</span>
+                      <span class="badge badge-primary">${escapeHtml(ex.year)}</span>
+                    </div>
+                    <div class="realworld-meta">📌 CSPL: ${escapeHtml(ex.legalBasis)}</div>
+                    <p class="realworld-body">${escapeHtml(ex.summary)}</p>
+                    ${
+                      (ex.applyToQuestions || []).length
+                        ? `<div style="display:flex; flex-wrap:wrap; gap:6px; margin-top:8px;">
+                            ${ex.applyToQuestions
+                              .map((qn) => `<button type="button" class="summary-q-jump" data-jump-q="${qn}">Xem Câu ${qn} ↗</button>`)
+                              .join("")}
+                          </div>`
+                        : ""
+                    }
+                  </div>
+                `
+              )
+              .join("")}
+          </div>
+        </div>
+      `
+      : "";
+
+    return `
+      <div class="summary-grid">
+        <div class="card summary-hero summary-card-hover">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+            <div>
+              <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:6px;">
+                <span class="badge badge-primary">${escapeHtml(sum.rangeLabel)}</span>
+                <span class="badge badge-success">${dayMastered}/${dayQuestions.length} câu đã thuộc</span>
+              </div>
+              <h2 style="margin:0; font-size:1.22rem;">${escapeHtml(sum.title)}</h2>
+              <p class="page-sub">${escapeHtml(sum.headline)}</p>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              <button type="button" class="btn btn-outline btn-sm tts-btn" id="sum-tts-btn" data-idle-label="🔊 Nghe tóm tắt">🔊 Nghe tóm tắt</button>
+              <button type="button" class="btn btn-primary btn-sm" id="sum-open-study" data-open-day="${sum.day}" data-first-q="${firstQ}">📖 Học Ngày ${sum.day}</button>
+              <button type="button" class="btn btn-outline btn-sm" id="sum-open-fc" data-fc-day="${sum.day}">🗂️ Thẻ lật</button>
+              <button type="button" class="btn btn-soft btn-sm" id="sum-open-quiz" data-quiz-day="${sum.day}">⚡ Test nhanh</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card summary-card-hover">
+          <h3 style="margin-top:0;">⚡ Bản học nhanh chắt lọc (${escapeHtml(sum.rangeLabel)})</h3>
+          <ul class="summary-fast-list">
+            ${(sum.fastSummary || [])
+              .map(
+                (item) => `
+                  <li class="summary-fast-item">
+                    <button type="button" class="summary-q-jump" data-jump-q="${item.q}">Câu ${item.q} ↗</button>
+                    <div>${item.text}</div>
+                  </li>
+                `
+              )
+              .join("")}
+          </ul>
+        </div>
+
+        <div class="summary-two-col">
+          <div class="card summary-card-hover">
+            <h3 style="margin-top:0;">🧠 Mẹo nhớ nhanh &amp; ⚠️ Bẫy cần tránh</h3>
+            <div class="trick-list">
+              ${(sum.memoryHooks || []).map((hook) => `<div class="trick-item">${hook}</div>`).join("")}
+            </div>
+          </div>
+
+          <div class="card summary-card-hover">
+            <h3 style="margin-top:0;">🔑 Từ khóa vàng cần nhớ</h3>
+            <p class="page-sub" style="margin-bottom:10px;">Bấm vào từ khóa để mở thẳng câu hỏi gốc:</p>
+            <div class="kw-chips-grid">
+              ${(sum.keywords || [])
+                .map(
+                  (kw) => `
+                    <button type="button" class="kw-chip-btn" data-jump-q="${kw.q}">
+                      <span class="kw-chip-term">${escapeHtml(kw.term)} (C${kw.q})</span>
+                      <span class="kw-chip-note">${escapeHtml(kw.note)}</span>
+                    </button>
+                  `
+                )
+                .join("")}
+            </div>
+          </div>
+        </div>
+
+        ${cmpHtml}
+        ${realWorldHtml}
+
+        <div style="display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+          <button type="button" class="btn btn-outline btn-sm" id="sum-prev-day" ${sum.day <= 1 ? "disabled" : ""}>← Tóm tắt Ngày ${sum.day - 1}</button>
+          <button type="button" class="btn btn-primary btn-sm" id="sum-next-day" ${sum.day >= 10 ? "disabled" : ""}>Tóm tắt Ngày ${sum.day + 1} →</button>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderSummary() {
+    const dayPillsHtml = DATA.days
+      .map(
+        (d) => `
+          <button type="button" class="summary-pill-btn ${Number(state.summary.day) === d.day ? "active" : ""}" data-sum-day="${d.day}">
+            Ngày ${d.day} (C${d.range[0]}–${d.range[d.range.length - 1]})
+          </button>
+        `
+      )
+      .join("");
+
+    return `
+      <div class="page-head">
+        <div>
+          <h1 class="page-title">📋 Tóm tắt học nhanh theo từng ngày</h1>
+          <p class="page-sub">Chắt lọc tinh gọn toàn bộ 91 câu, mẹo nhớ nhanh, từ khóa vàng và ví dụ thực tiễn quốc tế hiện đại.</p>
+        </div>
+      </div>
+
+      <div class="summary-day-pills" id="summary-day-pills">${dayPillsHtml}</div>
+
+      <div class="sub-stage" id="summary-sub-stage">
+        <div class="sub-pane is-incoming is-settled">${renderSummaryBody()}</div>
+      </div>
+    `;
+  }
+
+  // ==================== VIEW 5C: FAST STUDY GUIDE ====================
+  function renderGuide() {
+    const g = EXTRAS.studyGuide || {};
+    const pomoFormatted = formatTime(state.guide.pomoSeconds);
+
+    return `
+      <div class="page-head">
+        <div>
+          <h1 class="page-title">🧭 Hướng dẫn học nhanh &amp; hiệu quả (Chuẩn Vấn đáp HLU)</h1>
+          <p class="page-sub">Phương pháp 4 vòng khoa học, khung trả lời 3 lớp đạt điểm tối đa và bảng tra bẫy/án lệ 2023–2026.</p>
+        </div>
+      </div>
+
+      <div class="card pomodoro-card summary-card-hover" style="margin-bottom:16px;">
+        <div>
+          <div class="badge badge-primary" style="margin-bottom:6px;">⏱️ Đồng hồ Tập trung Deep Focus</div>
+          <h3 style="margin:0;">Phiên ôn tập 25 phút không xao nhãng</h3>
+          <p class="page-sub">Bật hẹn giờ, tắt thông báo ngoài và hoàn thành trọn vẹn 1 ngày ôn tập.</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <div class="pomo-timer-display" id="pomo-clock">${pomoFormatted}</div>
+          <button type="button" class="btn btn-primary btn-sm" id="pomo-toggle-btn">${state.guide.pomoRunning ? "⏸ Tạm dừng" : "▶ Bắt đầu"}</button>
+          <button type="button" class="btn btn-outline btn-sm" id="pomo-reset-btn">↺ Đặt lại</button>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:16px;">
+        <h3 style="margin-top:0;">1. Quy trình học 1 Ngày chỉ trong 30–45 phút</h3>
+        <div class="guide-grid">
+          ${(g.roadmapSteps || [])
+            .map(
+              (st) => `
+                <div class="card guide-step-card" style="padding:14px;">
+                  <span class="badge badge-primary" style="align-self:flex-start;">${escapeHtml(st.step)}</span>
+                  <strong>${escapeHtml(st.title)}</strong>
+                  <p class="page-sub" style="margin:0; line-height:1.5;">${escapeHtml(st.desc)}</p>
+                </div>
+              `
+            )
+            .join("")}
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:16px;">
+        <h3 style="margin-top:0;">2. Công thức trình bày Vấn đáp ăn điểm 9–10</h3>
+        <div class="guide-grid">
+          ${(g.oralFormula || [])
+            .map(
+              (f) => `
+                <div class="card guide-step-card" style="padding:14px;">
+                  <span class="badge badge-success" style="align-self:flex-start;">${escapeHtml(f.phase)}</span>
+                  <strong>${escapeHtml(f.title)}</strong>
+                  <p class="page-sub" style="margin:0; line-height:1.55;">${escapeHtml(f.tips)}</p>
+                </div>
+              `
+            )
+            .join("")}
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:16px;">
+        <h3 style="margin-top:0;">3. Top 6 câu bẫy thầy cô hay hỏi xoáy khi chấm thi</h3>
+        <div class="trap-grid">
+          ${(g.classicTraps || [])
+            .map(
+              (t) => `
+                <div class="trap-card">
+                  <p class="trap-q">⚠️ ${escapeHtml(t.trap)}</p>
+                  <p class="trap-a">✅ ${escapeHtml(t.fix)}</p>
+                </div>
+              `
+            )
+            .join("")}
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:12px;">
+          <h3 style="margin:0;">4. Bảng tra nhanh Con số Vàng &amp; Mốc Thực tiễn 2023–2026</h3>
+          <button type="button" class="btn btn-primary btn-sm" id="guide-jump-summary">📋 Mở Tóm tắt theo ngày →</button>
+        </div>
+        <div class="numbers-grid">
+          ${(g.goldenNumbers || [])
+            .map(
+              (n) => `
+                <div class="num-pill-card">
+                  <div class="num-pill-label">${escapeHtml(n.label)}</div>
+                  <div class="num-pill-val">${escapeHtml(n.value)}</div>
+                </div>
+              `
+            )
+            .join("")}
+        </div>
       </div>
     `;
   }
@@ -1487,7 +2495,20 @@
             </div>
 
             <div class="ctrl-field">
-              <div class="ctrl-label"><span>Hoạt ảnh mây &amp; sao 60fps</span></div>
+              <div class="ctrl-label"><span>Tần số quét (PC 240Hz / Auto Mobile)</span></div>
+              <select class="select" id="cz-hz-mode">
+                <option value="auto" ${(s.hzMode || "auto") === "auto" ? "selected" : ""}>Tự động theo màn hình (Khuyên dùng)</option>
+                <option value="240" ${s.hzMode === "240" ? "selected" : ""}>PC 240Hz Ultra (Chỉ áp dụng PC)</option>
+                <option value="120" ${s.hzMode === "120" ? "selected" : ""}>Ưu tiên 120Hz (nếu màn hỗ trợ)</option>
+                <option value="60" ${s.hzMode === "60" ? "selected" : ""}>Tiết kiệm pin 60Hz</option>
+              </select>
+              <div class="hz-status-pill" id="cz-hz-info-badge">
+                ${escapeHtml(window.CPQT_MOTION ? window.CPQT_MOTION.getInfo().label : "Đang nhận diện màn hình...")}
+              </div>
+            </div>
+
+            <div class="ctrl-field">
+              <div class="ctrl-label"><span>Hoạt ảnh bầu trời &amp; sao băng</span></div>
               <label style="display:flex; align-items:center; gap:8px; cursor:pointer; font-size:0.9rem;">
                 <input type="checkbox" id="cz-pixel-motion" ${s.pixelMotion ? "checked" : ""} /> Bật bầu trời pixel chuyển động
               </label>
@@ -1690,9 +2711,11 @@
   function getActiveViewMarkup() {
     if (state.view === "roadmap") return renderRoadmap();
     if (state.view === "study") return renderStudy();
+    if (state.view === "summary") return renderSummary();
     if (state.view === "flashcards") return renderFlashcards();
     if (state.view === "oral") return renderOral();
     if (state.view === "quiz") return renderQuiz();
+    if (state.view === "guide") return renderGuide();
     if (state.view === "customize") return renderCustomize();
     return "";
   }
@@ -1718,24 +2741,28 @@
     runCanvaSlide(stage, "view-pane", html, direction, bindViewEvents);
   }
 
-  function handleMasteryChange(num, val, autoAdvanceList) {
+  function handleMasteryChange(num, val, autoAdvanceList, originEl) {
     const prev = getMastery(num);
     state.progress.mastery[num] = val;
+    touchDailyActivity("study", num, originEl);
 
     if (val === "mastered" && prev !== "mastered") {
       sfxWin();
       const st = computeStats();
       showXpToast(`+10 XP! (${st.mastered}/${st.total} · LV.${st.level})`);
+      window.CPQT_MOTION?.burstConfetti(originEl);
     } else {
       sfxClick();
     }
+    evaluateAchievements(originEl);
 
     let moved = false;
     if (val === "mastered" && Array.isArray(autoAdvanceList)) {
       const idx = autoAdvanceList.findIndex((q) => q.num === num);
       if (idx >= 0 && idx + 1 < autoAdvanceList.length) {
+        CPQT_TTS.stop();
         state.study.activeNum = autoAdvanceList[idx + 1].num;
-        state.progress.lastQuestionNum = state.study.activeNum;
+        recordLastStudied(state.study.activeNum, "study");
         state.study.answerRevealed = !state.study.recallMode;
         moved = true;
       }
@@ -1745,15 +2772,30 @@
     return moved;
   }
 
+  function formatQuestionSpeech(q) {
+    if (!q) return "";
+    const parts = [`Câu ${q.num}: ${q.title}.`];
+    if (Array.isArray(q.outline) && q.outline.length) {
+      parts.push("Khung ý cần nhớ: " + q.outline.join(". ") + ".");
+    }
+    if (Array.isArray(q.keywords) && q.keywords.length) {
+      parts.push("Từ khóa: " + q.keywords.join(", ") + ".");
+    }
+    return parts.join(" ");
+  }
+
   function bindStudyBodyEvents() {
     document.querySelectorAll("[data-select-q]").forEach((btn) => {
       btn.addEventListener("click", () => {
         sfxClick();
+        CPQT_TTS.stop();
         const prevNum = state.study.activeNum;
         const nextNum = Number(btn.dataset.selectQ);
         const dir = nextNum > prevNum ? "forward" : nextNum < prevNum ? "backward" : false;
         state.study.activeNum = nextNum;
-        state.progress.lastQuestionNum = state.study.activeNum;
+        recordLastStudied(state.study.activeNum, "study");
+        touchDailyActivity("study", state.study.activeNum, btn);
+        evaluateAchievements(btn);
         state.study.answerRevealed = !state.study.recallMode;
         saveProgress();
         updateStudyReaderOnly(dir, true);
@@ -1761,88 +2803,25 @@
     });
 
     document.getElementById("study-reset-filters")?.addEventListener("click", () => {
+      CPQT_TTS.stop();
       state.study.dayFilter = "all";
       state.study.statusFilter = "all";
       state.study.search = "";
       render(false);
     });
 
-    document.getElementById("study-edit-this")?.addEventListener("click", (e) => {
-      sfxClick();
-      setView("customize", { customizeQNum: Number(e.currentTarget.dataset.editQ) });
-    });
-
-    document.getElementById("study-star-btn")?.addEventListener("click", () => {
-      sfxClick();
-      const n = state.study.activeNum;
-      if (state.progress.starred.includes(n)) state.progress.starred = state.progress.starred.filter((x) => x !== n);
-      else state.progress.starred.push(n);
-      saveProgress();
-      updateStudyReaderOnly(false, false);
-    });
-
-    document.getElementById("study-recall-toggle")?.addEventListener("click", () => {
-      sfxFlip();
-      state.study.recallMode = !state.study.recallMode;
-      state.study.answerRevealed = !state.study.recallMode;
-      updateStudyReaderOnly(false, false);
-    });
-
-    document.getElementById("study-reveal-btn")?.addEventListener("click", () => {
-      sfxFlip();
-      state.study.answerRevealed = true;
-      updateStudyReaderOnly(false, false);
-    });
-
-    document.querySelectorAll("[data-set-mastery]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const list = getFilteredStudyQuestions();
-        const moved = handleMasteryChange(state.study.activeNum, btn.dataset.setMastery, list);
-        updateStudyReaderOnly(moved ? "forward" : false, moved);
-      });
-    });
-
-    document.getElementById("study-prev-btn")?.addEventListener("click", () => {
-      const list = getFilteredStudyQuestions();
-      const idx = list.findIndex((q) => q.num === state.study.activeNum);
-      if (idx > 0) {
-        sfxClick();
-        state.study.activeNum = list[idx - 1].num;
-        state.progress.lastQuestionNum = state.study.activeNum;
-        state.study.answerRevealed = !state.study.recallMode;
-        saveProgress();
-        updateStudyReaderOnly("backward", true);
-      }
-    });
-
-    document.getElementById("study-next-btn")?.addEventListener("click", () => {
-      const list = getFilteredStudyQuestions();
-      const idx = list.findIndex((q) => q.num === state.study.activeNum);
-      if (idx >= 0 && idx + 1 < list.length) {
-        sfxClick();
-        state.study.activeNum = list[idx + 1].num;
-        state.progress.lastQuestionNum = state.study.activeNum;
-        state.study.answerRevealed = !state.study.recallMode;
-        saveProgress();
-        updateStudyReaderOnly("forward", true);
-      }
-    });
-
-    document.querySelectorAll(".doc-diagram").forEach((img) => {
-      img.addEventListener("click", () => {
-        const modal = document.getElementById("img-modal");
-        const modalImg = document.getElementById("img-modal-src");
-        if (modal && modalImg) {
-          modalImg.src = img.src;
-          modal.hidden = false;
-        }
-      });
-    });
+    bindReaderPaneEvents();
   }
 
   function bindReaderPaneEvents() {
+    document.getElementById("study-tts-btn")?.addEventListener("click", (e) => {
+      sfxClick();
+      const q = getQuestion(state.study.activeNum);
+      CPQT_TTS.toggle(`q_${state.study.activeNum}`, formatQuestionSpeech(q), e.currentTarget);
+    });
     document.getElementById("study-edit-this")?.addEventListener("click", (e) => {
       sfxClick();
+      CPQT_TTS.stop();
       setView("customize", { customizeQNum: Number(e.currentTarget.dataset.editQ) });
     });
     document.getElementById("study-star-btn")?.addEventListener("click", () => {
@@ -1867,29 +2846,35 @@
     document.querySelectorAll("[data-set-mastery]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const list = getFilteredStudyQuestions();
-        const moved = handleMasteryChange(state.study.activeNum, btn.dataset.setMastery, list);
+        const moved = handleMasteryChange(state.study.activeNum, btn.dataset.setMastery, list, btn);
         updateStudyReaderOnly(moved ? "forward" : false, moved);
       });
     });
-    document.getElementById("study-prev-btn")?.addEventListener("click", () => {
+    document.getElementById("study-prev-btn")?.addEventListener("click", (e) => {
       const list = getFilteredStudyQuestions();
       const idx = list.findIndex((q) => q.num === state.study.activeNum);
       if (idx > 0) {
         sfxClick();
+        CPQT_TTS.stop();
         state.study.activeNum = list[idx - 1].num;
-        state.progress.lastQuestionNum = state.study.activeNum;
+        recordLastStudied(state.study.activeNum, "study");
+        touchDailyActivity("study", state.study.activeNum, e.currentTarget);
+        evaluateAchievements(e.currentTarget);
         state.study.answerRevealed = !state.study.recallMode;
         saveProgress();
         updateStudyReaderOnly("backward", true);
       }
     });
-    document.getElementById("study-next-btn")?.addEventListener("click", () => {
+    document.getElementById("study-next-btn")?.addEventListener("click", (e) => {
       const list = getFilteredStudyQuestions();
       const idx = list.findIndex((q) => q.num === state.study.activeNum);
       if (idx >= 0 && idx + 1 < list.length) {
         sfxClick();
+        CPQT_TTS.stop();
         state.study.activeNum = list[idx + 1].num;
-        state.progress.lastQuestionNum = state.study.activeNum;
+        recordLastStudied(state.study.activeNum, "study");
+        touchDailyActivity("study", state.study.activeNum, e.currentTarget);
+        evaluateAchievements(e.currentTarget);
         state.study.answerRevealed = !state.study.recallMode;
         saveProgress();
         updateStudyReaderOnly("forward", true);
@@ -1957,21 +2942,183 @@
 
   function bindViewEvents() {
     // Roadmap
+    document.getElementById("resume-yes-btn")?.addEventListener("click", () => {
+      sfxClick();
+      resumeLastStudy();
+    });
+    document.getElementById("resume-no-btn")?.addEventListener("click", () => {
+      sfxClick();
+      state.session.resumePromptDismissed = true;
+      const card = document.getElementById("resume-prompt-card");
+      const dur = Number(state.progress.settings.animDur) || 0;
+      if (card && dur > 0) {
+        card.classList.add("is-dismissing");
+        setTimeout(() => { if (card.isConnected) card.remove(); }, Math.round(dur * 0.65));
+      } else {
+        card?.remove();
+      }
+    });
     document.getElementById("hero-continue-btn")?.addEventListener("click", () => {
       sfxClick();
-      const q = getQuestion(state.progress.lastQuestionNum) || DATA.questions[0];
-      setView("study", { dayFilter: q.day, activeNum: q.num });
+      resumeLastStudy();
     });
+    document.getElementById("hero-summary-btn")?.addEventListener("click", () => { sfxClick(); setView("summary"); });
+    document.getElementById("hero-guide-btn")?.addEventListener("click", () => { sfxClick(); setView("guide"); });
     document.getElementById("hero-oral-btn")?.addEventListener("click", () => { sfxClick(); setView("oral"); });
     document.getElementById("hero-custom-btn")?.addEventListener("click", () => { sfxClick(); setView("customize"); });
 
-    document.querySelectorAll("[data-open-day]").forEach((btn) => {
+    document.querySelectorAll("[data-review-study]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        sfxClick();
+        const num = Number(btn.dataset.reviewStudy);
+        const q = getQuestion(num);
+        if (q) setView("study", { dayFilter: q.day, activeNum: q.num, scrollToReader: true });
+      });
+    });
+    document.querySelectorAll("[data-review-fc]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        sfxClick();
+        const num = Number(btn.dataset.reviewFc);
+        const q = getQuestion(num);
+        if (q) {
+          state.flashcards.dayFilter = String(q.day);
+          state.flashcards.modeFilter = "all";
+          state.flashcards.order = DATA.questions.map((x) => x.num);
+          const cards = getFilteredFlashcards();
+          const idx = cards.findIndex((x) => x.num === num);
+          state.flashcards.index = idx >= 0 ? idx : 0;
+          state.flashcards.flipped = false;
+          setView("flashcards");
+        }
+      });
+    });
+
+    document.querySelectorAll("[data-summary-day]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        sfxClick();
+        setView("summary", { summaryDay: btn.dataset.summaryDay });
+      });
+    });
+
+    const bindSummaryJumpEvents = () => {
+      document.getElementById("sum-tts-btn")?.addEventListener("click", (e) => {
+        sfxClick();
+        const dayNum = Number(state.summary.day) || 1;
+        const sum = (EXTRAS.daySummaries || []).find((x) => x.day === dayNum);
+        if (!sum) return;
+        const text = [
+          `${sum.title}. ${sum.headline}.`,
+          (sum.fastSummary || []).map((it) => `Câu ${it.q}: ${it.text}`).join(" "),
+          sum.tips?.length ? `Mẹo ghi nhớ: ${sum.tips.join(". ")}` : ""
+        ].join(" ");
+        CPQT_TTS.toggle(`sum_${dayNum}`, text, e.currentTarget);
+      });
+      document.querySelectorAll("[data-jump-q]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          sfxClick();
+          const num = Number(btn.dataset.jumpQ);
+          const q = getQuestion(num);
+          if (q) setView("study", { dayFilter: q.day, activeNum: q.num, scrollToReader: true });
+        });
+      });
+      document.querySelectorAll("#summary-sub-stage [data-open-day]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          sfxClick();
+          setView("study", { dayFilter: btn.dataset.openDay, activeNum: btn.dataset.firstQ });
+        });
+      });
+      document.querySelectorAll("#summary-sub-stage [data-fc-day]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          sfxClick();
+          state.flashcards.dayFilter = btn.dataset.fcDay;
+          state.flashcards.index = 0;
+          state.flashcards.flipped = false;
+          setView("flashcards");
+        });
+      });
+      document.querySelectorAll("#summary-sub-stage [data-quiz-day]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          sfxClick();
+          setView("quiz", { quizDay: btn.dataset.quizDay });
+        });
+      });
+      document.getElementById("sum-prev-day")?.addEventListener("click", () => switchSummaryDay(Number(state.summary.day) - 1, "backward"));
+      document.getElementById("sum-next-day")?.addEventListener("click", () => switchSummaryDay(Number(state.summary.day) + 1, "forward"));
+    };
+
+    const switchSummaryDay = (nextDay, dir) => {
+      const clamped = Math.max(1, Math.min(10, Number(nextDay) || 1));
+      if (clamped === Number(state.summary.day)) return;
+      sfxClick();
+      CPQT_TTS.stop();
+      const autoDir = dir || (clamped > Number(state.summary.day) ? "forward" : "backward");
+      state.summary.day = clamped;
+      document.querySelectorAll("#summary-day-pills .summary-pill-btn").forEach((b) => {
+        b.classList.toggle("active", Number(b.dataset.sumDay) === clamped);
+      });
+      const st = document.getElementById("summary-sub-stage");
+      if (st) runCanvaSlide(st, "sub-pane", renderSummaryBody(), autoDir, bindSummaryJumpEvents);
+    };
+
+    if (state.view === "summary") {
+      bindSummaryJumpEvents();
+      document.querySelectorAll("#summary-day-pills .summary-pill-btn").forEach((btn) => {
+        btn.addEventListener("click", () => switchSummaryDay(Number(btn.dataset.sumDay)));
+      });
+    }
+
+    if (state.view === "guide") {
+      document.getElementById("guide-jump-summary")?.addEventListener("click", () => {
+        sfxClick();
+        setView("summary");
+      });
+      document.getElementById("pomo-toggle-btn")?.addEventListener("click", () => {
+        sfxClick();
+        if (state.guide.pomoRunning) {
+          clearInterval(state.guide.pomoTimerId);
+          state.guide.pomoTimerId = null;
+          state.guide.pomoRunning = false;
+        } else {
+          state.guide.pomoRunning = true;
+          state.guide.pomoTimerId = setInterval(() => {
+            state.guide.pomoSeconds = Math.max(0, state.guide.pomoSeconds - 1);
+            const clock = document.getElementById("pomo-clock");
+            if (clock) clock.textContent = formatTime(state.guide.pomoSeconds);
+            if (state.guide.pomoSeconds === 0) {
+              clearInterval(state.guide.pomoTimerId);
+              state.guide.pomoTimerId = null;
+              state.guide.pomoRunning = false;
+              const btn = document.getElementById("pomo-toggle-btn");
+              if (btn) btn.textContent = "▶ Bắt đầu";
+              sfxWin();
+              showXpToast("🎉 Hoàn thành phiên tập trung 25 phút!");
+              window.CPQT_MOTION?.burstConfetti(clock || btn);
+            }
+          }, 1000);
+        }
+        const btn = document.getElementById("pomo-toggle-btn");
+        if (btn) btn.textContent = state.guide.pomoRunning ? "⏸ Tạm dừng" : "▶ Bắt đầu";
+      });
+      document.getElementById("pomo-reset-btn")?.addEventListener("click", () => {
+        sfxClick();
+        clearInterval(state.guide.pomoTimerId);
+        state.guide.pomoTimerId = null;
+        state.guide.pomoRunning = false;
+        state.guide.pomoSeconds = 25 * 60;
+        const clock = document.getElementById("pomo-clock");
+        if (clock) clock.textContent = formatTime(state.guide.pomoSeconds);
+        const btn = document.getElementById("pomo-toggle-btn");
+        if (btn) btn.textContent = "▶ Bắt đầu";
+      });
+    }
+
+    document.querySelectorAll(".days-grid [data-open-day]").forEach((btn) => {
       btn.addEventListener("click", () => {
         sfxClick();
         setView("study", { dayFilter: btn.dataset.openDay, activeNum: btn.dataset.firstQ });
       });
     });
-    document.querySelectorAll("[data-fc-day]").forEach((btn) => {
+    document.querySelectorAll(".days-grid [data-fc-day]").forEach((btn) => {
       btn.addEventListener("click", () => {
         sfxClick();
         state.flashcards.dayFilter = btn.dataset.fcDay;
@@ -1980,7 +3127,7 @@
         setView("flashcards");
       });
     });
-    document.querySelectorAll("[data-quiz-day]").forEach((btn) => {
+    document.querySelectorAll(".days-grid [data-quiz-day]").forEach((btn) => {
       btn.addEventListener("click", () => {
         sfxClick();
         setView("quiz", { quizDay: btn.dataset.quizDay });
@@ -1990,10 +3137,19 @@
     // Study
     if (state.view === "study") {
       bindStudyBodyEvents();
+      const qSidebar = document.querySelector(".q-sidebar");
+      const activeNavQ = qSidebar?.querySelector(".q-nav-item.active");
+      if (qSidebar && activeNavQ) {
+        qSidebar.scrollTop = Math.max(0, activeNavQ.offsetTop - Math.floor(qSidebar.clientHeight / 2));
+      }
       document.getElementById("study-day-filter")?.addEventListener("change", (e) => {
         state.study.dayFilter = e.target.value;
         const first = getFilteredStudyQuestions()[0];
-        if (first) state.study.activeNum = first.num;
+        if (first) {
+          state.study.activeNum = first.num;
+          recordLastStudied(first.num, "study");
+          saveProgress();
+        }
         updateStudyBodyOnly(false);
       });
       document.getElementById("study-status-filter")?.addEventListener("change", (e) => {
@@ -2010,10 +3166,19 @@
     if (state.view === "flashcards") {
       const bindFcSubEvents = () => {
         document.getElementById("fc-reset-btn")?.addEventListener("click", () => {
+          CPQT_TTS.stop();
           state.flashcards.dayFilter = "all";
           state.flashcards.modeFilter = "all";
           state.flashcards.index = 0;
           slideFcSub("forward");
+        });
+
+        document.getElementById("fc-tts-btn")?.addEventListener("click", (e) => {
+          e.stopPropagation();
+          sfxClick();
+          const curr = getFilteredFlashcards()[state.flashcards.index];
+          if (!curr) return;
+          CPQT_TTS.toggle(`fc_${curr.num}`, formatQuestionSpeech(curr), e.currentTarget);
         });
 
         const fcCardEl = document.getElementById("fc-card-el");
@@ -2036,52 +3201,89 @@
             }
           }, { passive: true });
           fcCardEl.addEventListener("click", (e) => {
-            if (swiped || e.target.closest("#fc-open-full")) return;
+            if (swiped || e.target.closest("#fc-open-full, #fc-tts-btn")) return;
             sfxFlip();
             state.flashcards.flipped = !state.flashcards.flipped;
             fcCardEl.classList.toggle("flipped", state.flashcards.flipped);
+            const curr = getFilteredFlashcards()[state.flashcards.index];
+            if (curr) {
+              recordLastStudied(curr.num, "flashcards");
+              touchDailyActivity("study", curr.num, fcCardEl);
+              evaluateAchievements(fcCardEl);
+              saveProgress();
+              updateHud();
+            }
           });
         }
 
         document.getElementById("fc-open-full")?.addEventListener("click", (e) => {
           e.stopPropagation();
+          CPQT_TTS.stop();
           const num = Number(e.currentTarget.dataset.fcQ);
           const q = getQuestion(num);
           setView("study", { dayFilter: q?.day || "all", activeNum: num });
         });
-        document.getElementById("fc-prev-btn")?.addEventListener("click", () => {
+        document.getElementById("fc-prev-btn")?.addEventListener("click", (e) => {
           if (state.flashcards.index > 0) {
             sfxClick();
+            CPQT_TTS.stop();
             state.flashcards.index -= 1;
             state.flashcards.flipped = false;
+            const curr = getFilteredFlashcards()[state.flashcards.index];
+            if (curr) {
+              recordLastStudied(curr.num, "flashcards");
+              touchDailyActivity("study", curr.num, e.currentTarget);
+              evaluateAchievements(e.currentTarget);
+              saveProgress();
+            }
             slideFcSub("backward");
           }
         });
-        document.getElementById("fc-next-btn")?.addEventListener("click", () => {
+        document.getElementById("fc-next-btn")?.addEventListener("click", (e) => {
           const cards = getFilteredFlashcards();
           if (state.flashcards.index < cards.length - 1) {
             sfxClick();
+            CPQT_TTS.stop();
             state.flashcards.index += 1;
             state.flashcards.flipped = false;
+            const curr = cards[state.flashcards.index];
+            if (curr) {
+              recordLastStudied(curr.num, "flashcards");
+              touchDailyActivity("study", curr.num, e.currentTarget);
+              evaluateAchievements(e.currentTarget);
+              saveProgress();
+            }
             slideFcSub("forward");
           }
         });
-        document.getElementById("fc-master-btn")?.addEventListener("click", () => {
+        document.getElementById("fc-master-btn")?.addEventListener("click", (e) => {
           const cards = getFilteredFlashcards();
           const curr = cards[state.flashcards.index];
           if (!curr) return;
-          handleMasteryChange(curr.num, "mastered", null);
+          CPQT_TTS.stop();
+          handleMasteryChange(curr.num, "mastered", null, e.currentTarget);
           if (state.flashcards.index < cards.length - 1) state.flashcards.index += 1;
           state.flashcards.flipped = false;
+          const nextCard = cards[state.flashcards.index];
+          if (nextCard) {
+            recordLastStudied(nextCard.num, "flashcards");
+            saveProgress();
+          }
           slideFcSub("forward");
         });
-        document.getElementById("fc-vague-btn")?.addEventListener("click", () => {
+        document.getElementById("fc-vague-btn")?.addEventListener("click", (e) => {
           const cards = getFilteredFlashcards();
           const curr = cards[state.flashcards.index];
           if (!curr) return;
-          handleMasteryChange(curr.num, "vague", null);
+          CPQT_TTS.stop();
+          handleMasteryChange(curr.num, "vague", null, e.currentTarget);
           if (state.flashcards.index < cards.length - 1) state.flashcards.index += 1;
           state.flashcards.flipped = false;
+          const nextCard = cards[state.flashcards.index];
+          if (nextCard) {
+            recordLastStudied(nextCard.num, "flashcards");
+            saveProgress();
+          }
           slideFcSub("forward");
         });
       };
@@ -2094,12 +3296,14 @@
 
       bindFcSubEvents();
       document.getElementById("fc-day-filter")?.addEventListener("change", (e) => {
+        CPQT_TTS.stop();
         state.flashcards.dayFilter = e.target.value;
         state.flashcards.index = 0;
         state.flashcards.flipped = false;
         slideFcSub("forward");
       });
       document.getElementById("fc-mode-filter")?.addEventListener("change", (e) => {
+        CPQT_TTS.stop();
         state.flashcards.modeFilter = e.target.value;
         state.flashcards.index = 0;
         state.flashcards.flipped = false;
@@ -2107,6 +3311,7 @@
       });
       document.getElementById("fc-shuffle-btn")?.addEventListener("click", () => {
         sfxClick();
+        CPQT_TTS.stop();
         state.flashcards.order = shuffle(DATA.questions.map((q) => q.num));
         state.flashcards.index = 0;
         state.flashcards.flipped = false;
@@ -2146,7 +3351,7 @@
       });
       document.querySelectorAll("[data-oral-rate]").forEach((btn) => {
         btn.addEventListener("click", () => {
-          handleMasteryChange(Number(btn.dataset.qnum), btn.dataset.oralRate, null);
+          handleMasteryChange(Number(btn.dataset.qnum), btn.dataset.oralRate, null, btn);
           render(false);
         });
       });
@@ -2180,7 +3385,7 @@
       });
     }
 
-    // Quiz
+    // Quiz & Speed Blitz
     if (state.view === "quiz") {
       const bindQzSubEvents = () => {
         document.querySelectorAll("[data-qz-opt]").forEach((btn) => {
@@ -2198,16 +3403,24 @@
             if (ok) state.quiz.correctCount += 1;
             else state.quiz.wrongItems.push({ item, selected: idx });
             state.progress.quizAnswers[item.id] = { selected: idx, correct: ok };
+            touchDailyActivity("quiz", item.id, btn);
+            evaluateAchievements(btn);
             saveProgress();
+            updateHud();
             slideQzSub(false);
           });
         });
-        document.getElementById("qz-next-btn")?.addEventListener("click", () => {
+        document.getElementById("qz-next-btn")?.addEventListener("click", (e) => {
           sfxClick();
           state.quiz.index += 1;
           state.quiz.selected = null;
           state.quiz.revealed = false;
+          const finished = state.quiz.index >= state.quiz.questions.length;
           slideQzSub("forward");
+          if (finished && state.quiz.answeredCount > 0 && (state.quiz.correctCount / state.quiz.answeredCount) >= 0.8) {
+            sfxWin();
+            window.CPQT_MOTION?.burstConfetti(document.getElementById("qz-sub-stage") || e.currentTarget);
+          }
         });
         document.getElementById("qz-restart-btn")?.addEventListener("click", () => {
           sfxClick();
@@ -2230,7 +3443,56 @@
           buildQuiz();
           slideQzSub("forward");
         });
+
+        document.getElementById("blitz-start-btn")?.addEventListener("click", () => {
+          sfxClick();
+          startBlitz();
+          slideQzSub("forward");
+        });
+        document.getElementById("blitz-restart-btn")?.addEventListener("click", () => {
+          sfxClick();
+          startBlitz();
+          slideQzSub("forward");
+        });
+        document.getElementById("blitz-stop-btn")?.addEventListener("click", (e) => {
+          sfxClick();
+          finishBlitz(e.currentTarget);
+        });
+        document.querySelectorAll("[data-blitz-opt]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const b = state.quiz.blitz;
+            if (b.status !== "playing") return;
+            const item = b.questions[b.index];
+            if (!item) return;
+            const idx = Number(btn.dataset.blitzOpt);
+            const ok = idx === item.ans;
+            b.answeredCount += 1;
+            if (ok) {
+              b.combo += 1;
+              b.maxCombo = Math.max(b.maxCombo, b.combo);
+              const mult = getBlitzMultiplier(b.combo);
+              const pts = 10 * mult;
+              b.score += pts;
+              b.correctCount += 1;
+              b.lastFlash = { ok: true, pts, mult, answerText: "" };
+              sfxWin();
+            } else {
+              b.combo = 0;
+              b.wrongItems.push({ item, selected: idx });
+              b.lastFlash = { ok: false, pts: 0, mult: 1, answerText: item.opts[item.ans] || "" };
+              sfxWrong();
+            }
+            state.progress.quizAnswers[item.id] = { selected: idx, correct: ok };
+            touchDailyActivity("quiz", item.id, btn);
+            evaluateAchievements(btn);
+            saveProgress();
+            updateHud();
+            b.index += 1;
+            slideQzSub(false);
+          });
+        });
       };
+      state.quiz.rebindSubFn = bindQzSubEvents;
 
       const slideQzSub = (dir) => {
         const st = document.getElementById("qz-sub-stage");
@@ -2239,10 +3501,29 @@
       };
 
       bindQzSubEvents();
+      document.getElementById("qz-tab-normal")?.addEventListener("click", () => {
+        if (state.quiz.tab === "normal") return;
+        sfxClick();
+        stopBlitzTimer();
+        state.quiz.tab = "normal";
+        render(false);
+      });
+      document.getElementById("qz-tab-blitz")?.addEventListener("click", () => {
+        if (state.quiz.tab === "blitz") return;
+        sfxClick();
+        resetBlitz(false);
+        state.quiz.tab = "blitz";
+        render(false);
+      });
       document.getElementById("qz-day-filter")?.addEventListener("change", (e) => {
         state.quiz.dayFilter = e.target.value;
-        buildQuiz();
-        slideQzSub("forward");
+        if (state.quiz.tab === "blitz") {
+          resetBlitz(false);
+          slideQzSub("forward");
+        } else {
+          buildQuiz();
+          slideQzSub("forward");
+        }
       });
       document.getElementById("qz-mode-filter")?.addEventListener("change", (e) => {
         state.quiz.modeFilter = e.target.value;
@@ -2324,6 +3605,11 @@
         });
         document.getElementById("cz-anim-dur")?.addEventListener("change", (e) => {
           state.progress.settings.animDur = Number(e.target.value);
+          applyVisualSettings();
+          saveProgress();
+        });
+        document.getElementById("cz-hz-mode")?.addEventListener("change", (e) => {
+          state.progress.settings.hzMode = e.target.value;
           applyVisualSettings();
           saveProgress();
         });
@@ -2528,14 +3814,18 @@
           reader.onload = () => {
             try {
               const parsed = JSON.parse(String(reader.result || "{}"));
-              const base = defaultProgress();
-              state.progress = {
-                ...base,
-                ...parsed,
-                settings: { ...defaultSettings(), ...(parsed.settings || {}) }
-              };
+              state.progress = mergeLoadedProgress(parsed);
               rebuildMergedData();
               state.flashcards.order = DATA.questions.map((q) => q.num);
+              {
+                const restoredQ = getQuestion(state.progress.lastQuestionNum);
+                if (restoredQ) {
+                  state.study.activeNum = restoredQ.num;
+                  state.study.dayFilter = String(restoredQ.day);
+                }
+                state.session.resumePromptEligible = hasSavedStudyProgress();
+                state.session.resumePromptDismissed = false;
+              }
               buildQuiz();
               applyVisualSettings();
               saveProgress();
@@ -2577,6 +3867,14 @@
     updateHud();
     buildQuiz();
 
+    if (window.CPQT_MOTION) {
+      window.CPQT_MOTION.init();
+      window.addEventListener("cpqt-hz-updated", (e) => {
+        const badge = document.getElementById("cz-hz-info-badge");
+        if (badge && e.detail?.label) badge.textContent = e.detail.label;
+      });
+    }
+
     if (window.CPQT_PIXEL_BG) {
       window.CPQT_PIXEL_BG.start();
     }
@@ -2589,6 +3887,8 @@
     });
 
     document.getElementById("theme-btn")?.addEventListener("click", cyclePreset);
+    document.getElementById("mobile-summary-btn")?.addEventListener("click", () => { sfxClick(); setView("summary"); });
+    document.getElementById("mobile-guide-btn")?.addEventListener("click", () => { sfxClick(); setView("guide"); });
     document.getElementById("mobile-quiz-btn")?.addEventListener("click", () => { sfxClick(); setView("quiz"); });
     document.getElementById("menu-open-btn")?.addEventListener("click", openMobileMenu);
     document.getElementById("backdrop")?.addEventListener("click", closeMobileMenu);
@@ -2632,6 +3932,8 @@
 
     document.getElementById("reset-btn")?.addEventListener("click", () => {
       if (window.confirm("Bạn muốn đặt lại tiến độ thuộc bài & XP? (Các câu hỏi bạn tự chỉnh sửa sẽ được giữ nguyên)")) {
+        CPQT_TTS.stop();
+        stopBlitzTimer();
         const keepSettings = state.progress.settings;
         const keepCustomQ = state.progress.customQuestions;
         const keepExtraQ = state.progress.extraQuestions;
@@ -2641,6 +3943,11 @@
         state.progress.customQuestions = keepCustomQ;
         state.progress.extraQuestions = keepExtraQ;
         state.progress.customQuiz = keepCustomQz;
+        state.study.dayFilter = "1";
+        state.study.activeNum = 1;
+        state.session.resumePromptEligible = false;
+        state.session.resumePromptDismissed = false;
+        resetBlitz(false);
         saveProgress();
         buildQuiz();
         render(false);
@@ -2662,7 +3969,16 @@
         e.preventDefault();
         sfxFlip();
         state.flashcards.flipped = !state.flashcards.flipped;
-        document.getElementById("fc-card-el")?.classList.toggle("flipped", state.flashcards.flipped);
+        const cardEl = document.getElementById("fc-card-el");
+        cardEl?.classList.toggle("flipped", state.flashcards.flipped);
+        const curr = getFilteredFlashcards()[state.flashcards.index];
+        if (curr) {
+          recordLastStudied(curr.num, "flashcards");
+          touchDailyActivity("study", curr.num, cardEl);
+          evaluateAchievements(cardEl);
+          saveProgress();
+          updateHud();
+        }
       } else if (e.code === "ArrowRight") {
         document.getElementById("fc-next-btn")?.click();
       } else if (e.code === "ArrowLeft") {

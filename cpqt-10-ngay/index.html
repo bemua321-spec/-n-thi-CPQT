@@ -16,8 +16,10 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- 60fps Pixel Twilight Sky & Grass Canvas -->
+  <!-- Adaptive 60-240fps Pixel Twilight Sky & Grass Canvas -->
   <canvas id="pixel-sky-canvas" aria-hidden="true"></canvas>
+  <canvas id="fx-240hz-canvas" aria-hidden="true"></canvas>
+  <canvas id="confetti-240hz-canvas" aria-hidden="true"></canvas>
   <div class="sky-scrim" aria-hidden="true"></div>
 
   <div class="app-shell">
@@ -41,6 +43,10 @@
           <span class="nav-ico">📖</span>
           <span>Học 91 câu</span>
         </button>
+        <button class="nav-btn" data-view="summary">
+          <span class="nav-ico">📋</span>
+          <span>Tóm tắt ngày</span>
+        </button>
         <button class="nav-btn" data-view="flashcards">
           <span class="nav-ico">🗂️</span>
           <span>Thẻ lật</span>
@@ -52,6 +58,10 @@
         <button class="nav-btn" data-view="quiz">
           <span class="nav-ico">⚡</span>
           <span>Test nhanh</span>
+        </button>
+        <button class="nav-btn" data-view="guide">
+          <span class="nav-ico">🧭</span>
+          <span>Hướng dẫn học</span>
         </button>
         <button class="nav-btn" data-view="customize">
           <span class="nav-ico">🎛️</span>
@@ -87,8 +97,10 @@
     <!-- Mobile Topbar -->
     <header class="topbar-mobile">
       <button class="icon-btn" id="menu-open-btn" aria-label="Mở menu">☰</button>
-      <div class="topbar-title" id="mobile-hud-title">CPQT QUEST · LV.1</div>
-      <div style="display:flex; gap:6px;">
+      <div class="topbar-title" id="mobile-hud-title">CPQT · LV.1</div>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="mobile-summary-btn" aria-label="Tóm tắt ngày" title="Tóm tắt ngày">📋</button>
+        <button class="icon-btn" id="mobile-guide-btn" aria-label="Hướng dẫn học" title="Hướng dẫn học">🧭</button>
         <button class="icon-btn" id="mobile-quiz-btn" aria-label="Test nhanh" title="Test nhanh">⚡</button>
         <button class="icon-btn" id="mobile-ios-btn" aria-label="Cài lên iPhone" title="Cài lên iPhone">📲</button>
       </div>
@@ -160,7 +172,9 @@
   </div>
 
   <script defer src="data/study_pack.js"></script>
+  <script defer src="data/study_extras.js"></script>
   <script defer src="pixel-bg.js"></script>
+  <script defer src="motion-engine.js"></script>
   <script defer src="app.js"></script>
 </body>
 </html>

@@ -59,6 +59,10 @@
 
   let canvas = null;
   let ctx = null;
+  let fxCanvas = null;
+  let fxCtx = null;
+  let fxW = 0;
+  let fxH = 0;
   let staticLayer = null;
   let staticKey = "";
   let rafId = null;
@@ -68,8 +72,21 @@
   const config = {
     preset: "sunset",
     animated: true,
-    speed: 1.0
+    speed: 1.0,
+    maxFps: 60,
+    highRefreshFx: false
   };
+
+  const meteors = [];
+  let nextMeteorAt = 1.2;
+  const ambientMotes = Array.from({ length: 24 }, (_, i) => ({
+    x: hash(i + 911),
+    y: 0.08 + hash(i + 947) * 0.68,
+    vx: (hash(i + 977) - 0.3) * 0.008,
+    vy: -0.004 - hash(i + 997) * 0.008,
+    size: hash(i + 1013) > 0.7 ? 3 : 2,
+    phase: hash(i + 1031) * Math.PI * 2
+  }));
 
   // Deterministic pseudo-random helper for crisp dither patterns & grass blades
   function hash(n) {
@@ -208,18 +225,97 @@
     g.fillRect(ix + Math.floor(w * 0.34), iy, Math.floor(w * 0.32), 3);
   }
 
+  function syncFxCanvasSize() {
+    if (!fxCanvas) fxCanvas = document.getElementById("fx-240hz-canvas");
+    if (!fxCanvas) return;
+    if (!config.highRefreshFx || !config.animated) {
+      if (fxCtx) fxCtx.clearRect(0, 0, fxW, fxH);
+      return;
+    }
+    const targetW = Math.min(1920, Math.max(320, window.innerWidth));
+    const targetH = Math.min(1080, Math.max(240, window.innerHeight));
+    if (targetW !== fxW || targetH !== fxH || !fxCtx) {
+      fxW = targetW;
+      fxH = targetH;
+      fxCanvas.width = fxW;
+      fxCanvas.height = fxH;
+      fxCtx = fxCanvas.getContext("2d");
+    }
+  }
+
+  function renderHighRefreshOverlay(dt, t, pal) {
+    syncFxCanvasSize();
+    if (!fxCtx || !config.highRefreshFx || !config.animated) return;
+    fxCtx.clearRect(0, 0, fxW, fxH);
+
+    // 1. Sub-pixel ambient starlight motes running at full 120-240fps
+    for (let i = 0; i < ambientMotes.length; i++) {
+      const m = ambientMotes[i];
+      m.x = (m.x + m.vx * config.speed * dt + 1) % 1;
+      m.y = (m.y + m.vy * config.speed * dt + 0.72) % 0.72;
+      const alpha = 0.22 + 0.48 * ((Math.sin(t * 2.2 + m.phase) + 1) * 0.5);
+      fxCtx.globalAlpha = alpha;
+      fxCtx.fillStyle = pal.star;
+      fxCtx.fillRect(m.x * fxW, m.y * fxH, m.size, m.size);
+    }
+
+    // 2. Silky 240fps diagonal shooting stars
+    if (t >= nextMeteorAt && meteors.length < 2) {
+      nextMeteorAt = t + 3.2 + hash(Math.floor(t * 10) + meteors.length) * 4.5;
+      meteors.push({
+        x: (0.25 + hash(t * 31.7) * 0.7) * fxW,
+        y: (0.04 + hash(t * 19.3) * 0.24) * fxH,
+        vx: -(420 + hash(t * 11.1) * 260) * config.speed,
+        vy: (180 + hash(t * 7.3) * 110) * config.speed,
+        life: 0,
+        maxLife: 0.55 + hash(t * 5.9) * 0.35
+      });
+    }
+
+    for (let i = meteors.length - 1; i >= 0; i--) {
+      const m = meteors[i];
+      m.life += dt;
+      m.x += m.vx * dt;
+      m.y += m.vy * dt;
+      if (m.life >= m.maxLife || m.x < -80 || m.y > fxH + 80) {
+        meteors.splice(i, 1);
+        continue;
+      }
+      const fade = Math.sin((m.life / m.maxLife) * Math.PI);
+      const grad = fxCtx.createLinearGradient(m.x, m.y, m.x - m.vx * 0.11, m.y - m.vy * 0.11);
+      grad.addColorStop(0, pal.star);
+      grad.addColorStop(1, "rgba(255,255,255,0)");
+      fxCtx.globalAlpha = Math.max(0, Math.min(0.9, fade * 0.9));
+      fxCtx.strokeStyle = grad;
+      fxCtx.lineWidth = 2.2;
+      fxCtx.beginPath();
+      fxCtx.moveTo(m.x, m.y);
+      fxCtx.lineTo(m.x - m.vx * 0.11, m.y - m.vy * 0.11);
+      fxCtx.stroke();
+      fxCtx.fillStyle = "#ffffff";
+      fxCtx.fillRect(m.x - 1.5, m.y - 1.5, 3, 3);
+    }
+    fxCtx.globalAlpha = 1;
+  }
+
   function renderFrame(ts) {
     if (!ctx) return;
     if (document.hidden) {
       rafId = null;
       return;
     }
-    if (config.animated && lastDraw && ts - lastDraw < 32) {
+
+    // Adaptive refresh rate policy:
+    // - Desktop >=120Hz (highRefreshFx): 0ms throttle -> full native 120-240fps
+    // - Mobile 120Hz: ~8ms interval (~120fps)
+    // - Mobile 60Hz / fallback: ~32ms eco-smooth interval
+    const minInterval = config.highRefreshFx ? 0 : config.maxFps >= 100 ? 7.5 : 32;
+    if (config.animated && minInterval > 0 && lastDraw && ts - lastDraw < minInterval) {
       rafId = requestAnimationFrame(renderFrame);
       return;
     }
     lastDraw = ts;
-    const dt = lastFrame ? Math.min(0.08, (ts - lastFrame) / 1000) : 0.032;
+    const dt = lastFrame ? Math.min(0.08, (ts - lastFrame) / 1000) : 0.016;
     lastFrame = ts;
     const t = ts / 1000;
 
@@ -274,6 +370,8 @@
       ctx.globalAlpha = 1;
     }
 
+    renderHighRefreshOverlay(dt, t, pal);
+
     if (config.animated) {
       rafId = requestAnimationFrame(renderFrame);
     } else {
@@ -289,6 +387,7 @@
       canvas.height = H;
       ctx = canvas.getContext("2d", { alpha: false });
       ctx.imageSmoothingEnabled = false;
+      fxCanvas = document.getElementById("fx-240hz-canvas");
       document.addEventListener("visibilitychange", () => {
         if (!document.hidden && config.animated && !rafId) {
           lastFrame = 0;
@@ -300,6 +399,7 @@
     if (rafId) cancelAnimationFrame(rafId);
     lastFrame = 0;
     lastDraw = 0;
+    syncFxCanvasSize();
     rafId = requestAnimationFrame(renderFrame);
   }
 
@@ -307,6 +407,9 @@
     if (opts.preset) config.preset = opts.preset;
     if (typeof opts.animated === "boolean") config.animated = opts.animated;
     if (typeof opts.speed === "number") config.speed = opts.speed;
+    if (typeof opts.maxFps === "number") config.maxFps = opts.maxFps;
+    if (typeof opts.highRefreshFx === "boolean") config.highRefreshFx = opts.highRefreshFx;
+    syncFxCanvasSize();
     if (config.animated) {
       if (!rafId) start();
     } else {
