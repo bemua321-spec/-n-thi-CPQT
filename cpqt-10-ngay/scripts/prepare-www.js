@@ -8,10 +8,12 @@ const copyItems = [
   "index.html",
   "styles.css",
   "app.js",
+  "motion-engine.js",
   "pixel-bg.js",
   "manifest.webmanifest",
   "data",
-  "assets"
+  "assets",
+  "audio"
 ];
 
 fs.rmSync(outDir, { recursive: true, force: true });

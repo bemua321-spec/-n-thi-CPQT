@@ -678,10 +678,110 @@
     return Array.from(picked.values()).slice(0, 3);
   }
 
+  function normalizeViSpeechText(raw) {
+    if (!raw) return "";
+    let t = String(raw)
+      .replace(/<[^>]+>/g, " ")
+      .replace(/&amp;/gi, " và ")
+      .replace(/&nbsp;/gi, " ")
+      .replace(/\s*&\s*/g, " và ")
+      .replace(/\s*\+\s*/g, " cộng ")
+      .replace(/[↔→←↗↘·•|–—]+/g, ", ")
+      .replace(/\b(\d{1,2})\/(\d{1,2})\/(\d{4})\b/g, "ngày $1 tháng $2 năm $3")
+      .replace(/\b(\d{1,2})\/(\d{4})\b/g, "tháng $1 năm $2")
+      .replace(/\bvs\.?\b/gi, " đối chiếu với ")
+      .replace(/\bJus\s+cogens\b/gi, "quy phạm mệnh lệnh chung giút cô gien")
+      .replace(/\bDe\s+jure\b/gi, "công nhận chính thức đơ giu rê")
+      .replace(/\bDe\s+facto\b/gi, "công nhận thực tế đơ phắc tô")
+      .replace(/\bAd\s+hoc\b/gi, "công nhận vụ việc át hốc")
+      .replace(/\bMontevideo\b/gi, "Mông tê vi đê ô")
+      .replace(/([\p{L}])\s*\/\s*([\p{L}])/gu, "$1 hoặc $2")
+      .replace(/\bUNCLOS\s*1982\b/g, "Công ước Luật Biển năm 1982")
+      .replace(/\bUNCLOS\b/g, "Công ước Luật Biển")
+      .replace(/\bVCLT\s*1969\b/g, "Công ước Viên năm 1969")
+      .replace(/\bVCLT\b/g, "Công ước Viên")
+      .replace(/\bTTQT\s*2020\b/g, "Thỏa thuận quốc tế năm 2020")
+      .replace(/\bĐ\.(\s*\d+)/g, "Điều $1")
+      .replace(/\bK\.(\s*\d+)/g, "Khoản $1")
+      .replace(/(\d+)\s*nm\b/g, "$1 hải lý")
+      .replace(/\bC(\d+)\b/g, "Câu $1");
+    const abbr = [
+      ["VPPLQT", "vi phạm pháp luật quốc tế"],
+      ["TNPLQT", "trách nhiệm pháp lý quốc tế"],
+      ["CQTPQT", "cơ quan tài phán quốc tế"],
+      ["PLQT", "pháp luật quốc tế"],
+      ["PLQG", "pháp luật quốc gia"],
+      ["ĐƯQT", "Điều ước quốc tế"],
+      ["TTQT", "Thỏa thuận quốc tế"],
+      ["TQQT", "tập quán quốc tế"],
+      ["TCQT", "tổ chức quốc tế"],
+      ["CPQT", "Công pháp quốc tế"],
+      ["QPPL", "quy phạm pháp luật"],
+      ["TNPL", "trách nhiệm pháp lý"],
+      ["CSPL", "cơ sở pháp lý"],
+      ["HĐBA", "Hội đồng Bảo an"],
+      ["ITLOS", "Tòa án Luật Biển Quốc tế"],
+      ["CLCS", "Ủy ban Ranh giới Thềm lục địa"],
+      ["EVFTA", "Hiệp định thương mại tự do Việt Nam và Liên minh Châu Âu"],
+      ["CPTPP", "Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương"],
+      ["BBNJ", "Hiệp định đa dạng sinh học biển cả"],
+      ["LQT", "Luật Quốc tế"],
+      ["LQG", "Luật Quốc gia"],
+      ["LHQ", "Liên Hợp Quốc"],
+      ["ICJ", "Tòa án Công lý Quốc tế"],
+      ["PCA", "Tòa Trọng tài Thường trực"],
+      ["ICC", "Tòa án Hình sự Quốc tế"],
+      ["EEZ", "vùng đặc quyền kinh tế"],
+      ["IGO", "tổ chức liên chính phủ"],
+      ["WTO", "Tổ chức Thương mại Thế giới"],
+      ["MFN", "đãi ngộ tối huệ quốc"],
+      ["EU", "Liên minh Châu Âu"],
+      ["QG", "quốc gia"],
+      ["VN", "Việt Nam"]
+    ];
+    for (let i = 0; i < abbr.length; i++) {
+      const k = abbr[i][0];
+      const v = abbr[i][1];
+      t = t.replace(new RegExp(`(^|[^\\p{L}\\p{N}_])${k}(?=[^\\p{L}\\p{N}_]|$)`, "gu"), `$1${v}`);
+    }
+    return t.replace(/\s+/g, " ").trim();
+  }
+
   const CPQT_TTS = {
     activeKey: "",
+    audioEl: null,
+    initVoices() {
+      try {
+        window.speechSynthesis?.getVoices?.();
+      } catch {
+        // ignore
+      }
+    },
+    findStrictViVoice() {
+      try {
+        const voices = window.speechSynthesis?.getVoices?.() || [];
+        return (
+          voices.find((v) => /^vi([-_]|$)/i.test(v.lang || "")) ||
+          voices.find((v) => /tiếng\s*việt|vietnam|hoaimy|namminh|linh/i.test(v.name || "")) ||
+          null
+        );
+      } catch {
+        return null;
+      }
+    },
     stop() {
       this.activeKey = "";
+      if (this.audioEl) {
+        try {
+          this.audioEl.onended = null;
+          this.audioEl.onerror = null;
+          this.audioEl.pause();
+          this.audioEl.currentTime = 0;
+        } catch {
+          // ignore
+        }
+        this.audioEl = null;
+      }
       try {
         window.speechSynthesis?.cancel();
       } catch {
@@ -692,27 +792,24 @@
         btn.textContent = btn.dataset.idleLabel || "🔊 Nghe";
       });
     },
-    toggle(key, text, btnEl) {
-      if (this.activeKey === key) {
-        this.stop();
-        return false;
-      }
-      this.stop();
-      const clean = String(text || "")
-        .replace(/<[^>]+>/g, " ")
-        .replace(/\s+/g, " ")
-        .trim();
+    speakStrictVietnamese(key, text, btnEl) {
+      const clean = normalizeViSpeechText(text);
       if (!clean) return false;
       if (!("speechSynthesis" in window) || typeof window.SpeechSynthesisUtterance !== "function") {
-        showXpToast("Trình duyệt hiện tại chưa hỗ trợ giọng đọc Text-to-Speech.");
+        this.stop();
+        showXpToast("Trình duyệt hiện tại không có bộ đọc Tiếng Việt cho văn bản này.");
+        return false;
+      }
+      const viVoice = this.findStrictViVoice();
+      if (!viVoice) {
+        this.stop();
+        showXpToast("Trình duyệt chưa có giọng Tiếng Việt cho câu tự sửa (hãy dùng Edge/Safari hoặc khôi phục câu gốc).");
         return false;
       }
       try {
         const utter = new SpeechSynthesisUtterance(clean);
-        const voices = window.speechSynthesis.getVoices() || [];
-        const viVoice = voices.find((v) => /^vi/i.test(v.lang)) || voices.find((v) => /vietnam/i.test(v.name || ""));
-        if (viVoice) utter.voice = viVoice;
-        utter.lang = viVoice?.lang || "vi-VN";
+        utter.voice = viVoice;
+        utter.lang = viVoice.lang || "vi-VN";
         utter.rate = 1.02;
         this.activeKey = key;
         if (btnEl) {
@@ -725,9 +822,47 @@
         return true;
       } catch {
         this.stop();
-        showXpToast("Không thể khởi động giọng đọc trên thiết bị này.");
+        showXpToast("Không thể khởi động giọng đọc Tiếng Việt trên thiết bị này.");
         return false;
       }
+    },
+    toggle(key, text, btnEl, opts) {
+      if (this.activeKey === key) {
+        this.stop();
+        return false;
+      }
+      this.stop();
+      const audioUrl = opts?.audioUrl || "";
+      if (audioUrl) {
+        try {
+          const audio = new Audio(audioUrl);
+          this.activeKey = key;
+          this.audioEl = audio;
+          if (btnEl) {
+            btnEl.classList.add("is-speaking");
+            btnEl.textContent = "⏹️ Dừng đọc";
+          }
+          audio.onended = () => { if (this.activeKey === key) this.stop(); };
+          audio.onerror = () => {
+            if (this.activeKey !== key) return;
+            this.audioEl = null;
+            this.speakStrictVietnamese(key, text, btnEl);
+          };
+          const playPromise = audio.play();
+          if (playPromise && typeof playPromise.catch === "function") {
+            playPromise.catch(() => {
+              if (this.activeKey === key) {
+                this.audioEl = null;
+                this.speakStrictVietnamese(key, text, btnEl);
+              }
+            });
+          }
+          return true;
+        } catch {
+          this.audioEl = null;
+        }
+      }
+      return this.speakStrictVietnamese(key, text, btnEl);
     }
   };
 
@@ -2772,6 +2907,10 @@
     return moved;
   }
 
+  function getQuestionAudioUrl(q) {
+    return q && !q.isEdited && !q.isCustom ? `./audio/q/${q.num}.mp3` : "";
+  }
+
   function formatQuestionSpeech(q) {
     if (!q) return "";
     const parts = [`Câu ${q.num}: ${q.title}.`];
@@ -2817,7 +2956,7 @@
     document.getElementById("study-tts-btn")?.addEventListener("click", (e) => {
       sfxClick();
       const q = getQuestion(state.study.activeNum);
-      CPQT_TTS.toggle(`q_${state.study.activeNum}`, formatQuestionSpeech(q), e.currentTarget);
+      CPQT_TTS.toggle(`q_${state.study.activeNum}`, formatQuestionSpeech(q), e.currentTarget, { audioUrl: getQuestionAudioUrl(q) });
     });
     document.getElementById("study-edit-this")?.addEventListener("click", (e) => {
       sfxClick();
@@ -3009,9 +3148,9 @@
         const text = [
           `${sum.title}. ${sum.headline}.`,
           (sum.fastSummary || []).map((it) => `Câu ${it.q}: ${it.text}`).join(" "),
-          sum.tips?.length ? `Mẹo ghi nhớ: ${sum.tips.join(". ")}` : ""
+          sum.memoryHooks?.length ? `Mẹo ghi nhớ: ${sum.memoryHooks.join(". ")}` : ""
         ].join(" ");
-        CPQT_TTS.toggle(`sum_${dayNum}`, text, e.currentTarget);
+        CPQT_TTS.toggle(`sum_${dayNum}`, text, e.currentTarget, { audioUrl: `./audio/s/${dayNum}.mp3` });
       });
       document.querySelectorAll("[data-jump-q]").forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -3178,7 +3317,7 @@
           sfxClick();
           const curr = getFilteredFlashcards()[state.flashcards.index];
           if (!curr) return;
-          CPQT_TTS.toggle(`fc_${curr.num}`, formatQuestionSpeech(curr), e.currentTarget);
+          CPQT_TTS.toggle(`fc_${curr.num}`, formatQuestionSpeech(curr), e.currentTarget, { audioUrl: getQuestionAudioUrl(curr) });
         });
 
         const fcCardEl = document.getElementById("fc-card-el");
@@ -3866,6 +4005,7 @@
     applyVisualSettings();
     updateHud();
     buildQuiz();
+    CPQT_TTS.initVoices();
 
     if (window.CPQT_MOTION) {
       window.CPQT_MOTION.init();
